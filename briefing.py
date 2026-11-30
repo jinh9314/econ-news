@@ -1667,7 +1667,8 @@ JOBS_NEED = ["채용", "공채", "인턴", "서포터즈", "신입행원", "신�
 # 채용 비리·논란과 관계없는 잡음 기사는 뺍니다.
 JOBS_SKIP = ["비리", "논란", "의혹", "부정", "특혜", "청탁", "불법", "재판", "기소", "수사", "징역", "압수수색", "고발",
              "혐의", "위반", "갑질", "유죄", "무죄", "검찰", "조작", "사칭",
-             "주가", "실적", "노조", "파업", "임원 인사", "승진", "신상품", "봉사", "후원", "기부", "이벤트", "금리", "대출"]
+             "주가", "실적", "노조", "파업", "임원 인사", "승진", "신상품", "봉사", "후원", "기부", "이벤트", "금리", "대출",
+             "사회공헌", "표창", "수상", "포상", "시상", "금융위원장", "협약", "MOU", "우대", "모의해킹", "대회", "공모전", "청년채용 투자"]
 JOBS_KIND_KEYS = [   # 위에서부터 먼저 맞는 분류를 씁니다.
     ("인턴", ["인턴"]),
     ("서포터즈", ["서포터즈", "앰배서더", "기자단"]),
@@ -1698,6 +1699,8 @@ def jobs_ok(title, bank):
         return False
     if not any(w in title for w in JOBS_NEED):
         return False
+    if any(w in title for o in JOBS_BANKS if o["key"] != bank["key"] for w in o["words"]):
+        return False   # 다른 은행 이름도 함께 나온 묶음 기사는 뺍니다.
     return not any(w in title for w in JOBS_SKIP)
 
 
@@ -1760,6 +1763,9 @@ def jobs_collect(now):
                           "date": ts.strftime("%Y-%m-%d"), "kind": jobs_kind(it["title"])})
             kept += 1
         print(f"[채용] {b['name']}: 검색 {len(items or [])}건 → 채용 기사 {kept}건 ({via})")
+        if kept == 0 and items:   # 왜 0건인지 알 수 있게 검색된 제목 몇 개를 적어 둡니다.
+            for it in items[:5]:
+                print(f"    (제외된 검색 결과) {it['title'][:60]}")
         time.sleep(1)
     return found
 
@@ -1823,7 +1829,9 @@ def jobs_list_html(recs, bank_names=None):
 def rebuild_jobs(now, collect=True):
     """채용 소식 기사를 모아(collect) 은행별 페이지와 전체 페이지를 다시 만듭니다."""
     JOBS_DIR.mkdir(exist_ok=True)
-    stored = jobs_load()
+    bank_by_key = {b["key"]: b for b in JOBS_BANKS}
+    # 이미 저장된 기사도 지금의 기준으로 다시 거릅니다(기준을 고치면 옛 기사에도 적용).
+    stored = [r for r in jobs_load() if r.get("bank") in bank_by_key and jobs_ok(r["title"], bank_by_key[r["bank"]])]
     if collect:
         merged = {(r["bank"], r["link"]): r for r in stored}
         for r in jobs_collect(now):
