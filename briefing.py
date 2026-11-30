@@ -1027,6 +1027,12 @@ body {
 .menu-links-list { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 14px; }
 .menu .menu-links-list a { display: inline-flex; min-height: 30px; padding: 0 12px; border-radius: 999px; background: var(--surface); font-size: 13px; font-weight: 600; color: var(--text2); }
 .menu .menu-links-list a:hover { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); }
+.grp-links { display: none; }
+.links-body { padding: 4px 0 6px; }
+@media (max-width: 860px) {
+  .grp-links { display: block; }
+  .menu-links { display: none; }
+}
 h2.sec { margin: 14px 0 0; padding: 0 4px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; color: var(--fg); }
 h2.sec:first-child { margin-top: 0; }
 .mynote.todo { border: 1px dashed var(--line); background: transparent; }
@@ -1159,7 +1165,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 <div class="page">
   <div class="layout">
     <aside class="side">
-      <p class="brand"><a href="__HOME__"><span>경제</span> 뉴스 브리핑 및 분석</a></p>
+      <p class="brand"><a href="__HOME__"><span>금융·경제</span> 소식</a></p>
 __MENU__
     </aside>
     <div class="wrap">
@@ -1265,7 +1271,7 @@ def filter_buttons(tags, counts=None):
     return '  <div class="filter" role="group" aria-label="분야 고르기">' + "".join(buttons) + "</div>"
 
 
-BRAND = "경제 뉴스 브리핑 및 분석"
+BRAND = "금융·경제 소식"
 
 
 def rec_section(r):
@@ -1644,7 +1650,7 @@ FX_SCRIPT = """<script>
 
 JOBS_DIR = HERE / "jobs"
 JOBS_DATA = JOBS_DIR / "data.json"        # 모은 기사 전체(날마다 쌓입니다)
-JOBS_BACKFILL_DAYS = 60                   # 검색할 때 거슬러 올라갈 기간(일). 처음 실행하면 이만큼 채워집니다.
+JOBS_BACKFILL_DAYS = 180                  # 검색할 때 거슬러 올라갈 기간(일). 처음 실행하면 이만큼 채워집니다.
 JOBS_KINDS = ["공채 공고", "전형 소식", "인턴", "서포터즈", "그 밖의 채용"]
 
 # links: 확인된 공식 채용 페이지만 적습니다(없으면 비워 두고, 화면에도 보이지 않습니다).
@@ -1656,6 +1662,7 @@ JOBS_BANKS = [
      "links": [("채용 사이트", "https://hanabank.recruiter.co.kr/career/home")]},
     {"key": "woori", "name": "우리은행", "menu": "우리", "words": ["우리은행"], "links": []},
     {"key": "nh", "name": "NH농협은행", "menu": "NH농협", "words": ["NH농협은행", "농협은행"], "links": []},
+    {"key": "ibk", "name": "IBK기업은행", "menu": "IBK기업", "words": ["IBK기업은행", "기업은행"], "links": []},
     {"key": "kakao", "name": "카카오뱅크", "menu": "카카오뱅크", "words": ["카카오뱅크"], "links": []},
     {"key": "kbank", "name": "케이뱅크", "menu": "케이뱅크", "words": ["케이뱅크"], "links": []},
     {"key": "toss", "name": "토스뱅크", "menu": "토스뱅크", "words": ["토스뱅크"],
@@ -1871,7 +1878,7 @@ def rebuild_jobs(now, collect=True):
         for i, (t, u) in enumerate(b["links"]):
             entries.append((b["menu"] if i == 0 else f'{b["menu"]} {t}', u))
     write("all", "채용 관련 소식", list(by_link.values()),
-          "시중 5대 은행, 인터넷은행, 전북은행, 광주은행의 채용 관련 기사를 날짜순으로 모았습니다. 제목을 누르면 원문으로 이동합니다.",
+          "시중은행, 인터넷은행, 전북은행, 광주은행의 채용 관련 기사를 날짜순으로 모았습니다. 제목을 누르면 원문으로 이동합니다.",
           entries, names)
     return len(stored)
 
@@ -1905,13 +1912,26 @@ MENU_LINKS = [
 ]
 
 
-def menu_links_html():
+def menu_links_inner():
     out = []
     for title, items in MENU_LINKS:
         links = "".join(f'<a href="{escape(u, quote=True)}" target="_blank" rel="noopener">{escape(n)}</a>'
                         for n, u in items)
         out.append(f'<p class="menu-links-h">{escape(title)}</p><div class="menu-links-list">{links}</div>')
-    return f'<div class="menu-links">{"".join(out)}</div>' if out else ""
+    return "".join(out)
+
+
+def menu_links_html():
+    """컴퓨터 화면: 메뉴 맨 아래에 항상 펼쳐 둔 링크 알약."""
+    inner = menu_links_inner()
+    return f'<div class="menu-links">{inner}</div>' if inner else ""
+
+
+def menu_links_group_html():
+    """휴대폰 화면: '링크 모음' 메뉴 항목(누르면 펼쳐짐). 컴퓨터에서는 CSS로 숨깁니다."""
+    inner = menu_links_inner()
+    return (f'<details class="grp grp-links"><summary>링크 모음</summary>'
+            f'<div class="links-body">{inner}</div></details>') if inner else ""
 
 
 def refresh_menu():
@@ -1973,12 +1993,13 @@ def menu_html(depth, active):
                     f'<li>{link("analysis/economy.html", "경제 분석", "analysis-economy")}</li>'
                     f'<li>{link("analysis/local.html", "지역 경제 분석", "analysis-local")}</li></ul></details>')
     return ('<details class="menu" id="menu" open>'
-            '<summary class="menu-bar"><span>경제 뉴스 브리핑·분석</span><span class="btn">메뉴</span></summary>'
+            '<summary class="menu-bar"><span>금융·경제 소식</span><span class="btn">메뉴</span></summary>'
             '<div class="menu-body">'
             + news_group("주요 경제 뉴스", "main", "index.html", MENU_CTX["main"], lambda m: f"archive/month/{m}.html")
             + news_group("전북 경제 뉴스", "jb", "jb/index.html", MENU_CTX["jb"], lambda m: f"jb/month/{m}.html")
             + jobs
             + analysis
+            + menu_links_group_html()
             + menu_links_html()
             + '</div></details>')
 
