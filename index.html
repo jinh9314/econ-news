@@ -86,38 +86,6 @@ body {
 .menu a[aria-current="page"] { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); font-weight: 700; }
 .menu small { font-size: 12px; font-weight: 400; color: var(--muted); }
 .menu-empty { margin: 6px 14px; font-size: 13px; color: var(--muted); }
-.mk { margin-top: 12px; background: var(--surface); border-radius: 16px; padding: 6px 8px 8px; font-size: 13px; }
-.mk > summary { list-style: none; }
-.mk > summary::-webkit-details-marker { display: none; }
-.mk-head { display: flex; justify-content: space-between; align-items: center; min-height: 34px; padding: 0 6px; font-size: 13px; font-weight: 700; color: var(--fg); cursor: pointer; }
-.mk-head::after { content: "▾"; font-size: 10px; color: var(--muted); font-weight: 400; }
-.mk:not([open]) > .mk-head::after { content: "▸"; }
-.mk-sec > summary { list-style: none; display: flex; justify-content: space-between; align-items: center; min-height: 30px; margin: 2px 4px 0; padding: 4px 0 0; border-top: 1px solid var(--line); font-size: 12px; font-weight: 700; color: var(--blue); cursor: pointer; }
-.mk-sec:first-of-type > summary { border-top: 0; }
-.mk-sec > summary::-webkit-details-marker { display: none; }
-.mk-sec > summary::after { content: "▾"; font-size: 9px; color: var(--muted); font-weight: 400; }
-.mk-sec:not([open]) > summary::after { content: "▸"; }
-.mk-item > summary { list-style: none; cursor: pointer; }
-.mk-item > summary::-webkit-details-marker { display: none; }
-.mk-row { display: flex; justify-content: space-between; align-items: center; gap: 6px; min-height: 34px; padding: 0 4px; border-radius: 8px; white-space: nowrap; }
-.mk-item > summary:hover { background: var(--tint); }
-.mk-item[open] > summary { background: var(--tint); }
-.mk-name { display: flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 600; color: var(--text2); }
-.mk-name i { display: inline-block; width: 7px; font-style: normal; font-size: 9px; color: var(--muted); }
-.mk-item > summary .mk-name i::before { content: "▸"; }
-.mk-item[open] > summary .mk-name i::before { content: "▾"; }
-.mk-val { display: flex; align-items: baseline; gap: 6px; }
-.mk-val b { font-size: 13px; font-weight: 700; color: var(--fg); }
-.mk-val small { font-size: 11.5px; font-weight: 700; color: var(--muted); }
-.mk-row > .mk-val small:not([class]) { font-size: 10.5px; font-weight: 500; }
-.mk .up { color: var(--up); }
-.mk .down { color: var(--down); }
-.mk .flat { color: var(--muted); }
-.mk-graph { padding: 8px 6px 10px; background: var(--tint); border-radius: 0 0 8px 8px; margin-top: -2px; }
-.mk-svg { display: block; width: 100%; height: 70px; }
-.mk-axis { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 2px; }
-.mk-sum { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
-.mk-wait { margin: 0; font-size: 12px; color: var(--muted); }
 h2.sec { margin: 14px 0 0; padding: 0 4px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; color: var(--fg); }
 h2.sec:first-child { margin-top: 0; }
 .mynote.todo { border: 1px dashed var(--line); background: transparent; }
@@ -132,6 +100,25 @@ h2.sec:first-child { margin-top: 0; }
 .auto li a { color: var(--fg); text-underline-offset: 3px; }
 .auto summary { cursor: pointer; color: var(--accent); }
 .head { padding: 4px 0 20px; }
+.head-top { display: flex; justify-content: space-between; align-items: center; gap: 8px 16px; flex-wrap: wrap; margin: 0 0 6px; }
+.head-top .date { margin: 0; }
+.fx { position: relative; margin-left: auto; }
+.fx-chips { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.fx-chip { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 12px; border: 0; border-radius: 999px; background: var(--surface); color: var(--text2); font: 600 13px/1.2 var(--font-body); cursor: pointer; white-space: nowrap; }
+.fx-chip b { font-weight: 700; color: var(--fg); }
+.fx-chip small { font-size: 12px; font-weight: 700; }
+.fx-chip:hover, .fx-chip[aria-expanded="true"] { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+.fx .up { color: var(--up); }
+.fx .down { color: var(--down); }
+.fx .flat { color: var(--muted); }
+.fx-panel { position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; width: 320px; padding: 14px 16px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12); }
+.fx-title { margin: 0 0 6px; font-size: 13px; font-weight: 700; color: var(--fg); }
+.fx-title span { font-weight: 500; color: var(--muted); }
+.fx-svg { display: block; width: 100%; height: 90px; }
+.fx-axis { display: flex; justify-content: space-between; margin-top: 4px; font-size: 11.5px; color: var(--muted); }
+.fx-sum { margin: 4px 0 0; font-size: 12.5px; color: var(--text2); }
+.fx-sum b { font-weight: 700; }
+.fx-src { margin: 8px 0 0; font-size: 11px; color: var(--muted); }
 .date { margin: 0 0 6px; font: 500 14px/1.4 var(--font-body); color: var(--muted); }
 h1 { margin: 0 0 8px; font-size: 36px; line-height: 1.3; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
 .lede { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.7; }
@@ -193,6 +180,12 @@ h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .day li a { color: var(--fg); text-underline-offset: 3px; }
 .day li a:hover { color: var(--accent); }
 .counts { margin: 0; padding: 16px 0 4px; font-size: 14px; color: var(--muted); }
+.official { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 18px 0 8px; font-size: 14px; }
+.official b { margin-right: 4px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.official a { padding: 8px 14px; border-radius: 999px; background: var(--tint); color: var(--accent); font-weight: 600; text-decoration: none; }
+.official a:hover { text-decoration: underline; }
+.official + .month { border-top: 0; }
+.jobs-meta { margin: 0 4px; font-size: 13px; color: var(--muted); }
 .mynote { margin: 0 0 8px; padding: 18px 22px; border-radius: 20px; background: var(--tint); }
 .mynote p { margin: 0 0 8px; font-size: 15px; line-height: 1.85; }
 .mynote .mynote-h { font-size: 13px; font-weight: 700; color: var(--accent); }
@@ -206,6 +199,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .side { order: -1; width: 100%; position: static; max-height: none; overflow: visible; margin-bottom: 14px; }
   .menu-bar { display: flex; }
   .menu[open] > .menu-bar { margin-bottom: 8px; }
+  .fx { flex-basis: 100%; margin-left: 0; }
+  .fx-chips { justify-content: flex-start; }
+  .fx-panel { position: static; width: 100%; margin-top: 8px; box-shadow: none; }
 }
 @media (max-width: 720px) {
   .story { grid-template-columns: minmax(0, 1fr); }
@@ -223,95 +219,104 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   <div class="layout">
     <aside class="side">
       <p class="brand"><a href="index.html"><span>경제</span> 뉴스 브리핑 및 분석</a></p>
-<details class="menu" id="menu" open><summary class="menu-bar"><span>경제 뉴스 브리핑·분석</span><span class="btn">메뉴</span></summary><div class="menu-body"><details class="grp" open><summary>주요 경제 뉴스</summary><ul><li><a href="index.html" aria-current="page">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="archive/month/2026-11.html"><span>11월</span><small>7일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>전북 경제 뉴스</summary><ul><li><a href="jb/index.html">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="jb/archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="jb/month/2026-11.html"><span>11월</span><small>6일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>나의 월간 분석</summary><ul><li><a href="analysis/economy.html">경제 분석</a></li><li><a href="analysis/local.html">지역 경제 분석</a></li></ul></details></div></details>
-<details class="mk" id="mk" open><summary class="mk-head"><span>전일 시장 지표</span></summary><details class="mk-sec" open><summary>국제</summary><details class="mk-item"><summary class="mk-row"><span class="mk-name"><i></i>원/달러</span><span class="mk-val"><b>1,334.9원</b><small class="down">▼ 0.73%</small></span></summary><div class="mk-graph"><svg class="mk-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,23.3 9.2,26.7 18.5,28.8 27.7,20.7 36.9,18.9 46.1,25.3 55.4,18.8 64.6,4.0 73.8,16.6 83.0,24.9 92.3,27.1 101.5,30.0 110.7,26.8 120.0,29.2 129.2,27.8 138.4,31.9 147.6,36.0 156.9,24.4 166.1,14.4 175.3,19.0 184.5,18.1 193.8,18.9 203.0,29.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="mk-axis"><span>10.28</span><span>최고 1,358.7 · 최저 1,328.5</span><span>11.27</span></div><div class="mk-sum">30일 전 대비 <b class="down">▼ 0.42%</b></div></div></details></details></details>
+<details class="menu" id="menu" open><summary class="menu-bar"><span>경제 뉴스 브리핑·분석</span><span class="btn">메뉴</span></summary><div class="menu-body"><details class="grp" open><summary>주요 경제 뉴스</summary><ul><li><a href="index.html" aria-current="page">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="archive/month/2026-11.html"><span>11월</span><small>7일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>전북 경제 뉴스</summary><ul><li><a href="jb/index.html">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="jb/archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="jb/month/2026-11.html"><span>11월</span><small>6일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>채용 관련 소식</summary><ul><li><a href="jobs/index.html">전체</a></li><li><a href="jobs/kb.html">KB국민</a></li><li><a href="jobs/shinhan.html">신한</a></li><li><a href="jobs/hana.html">하나</a></li><li><a href="jobs/woori.html">우리</a></li><li><a href="jobs/nh.html">NH농협</a></li><li><a href="jobs/kakao.html">카카오뱅크</a></li><li><a href="jobs/kbank.html">케이뱅크</a></li><li><a href="jobs/toss.html">토스뱅크</a></li><li><a href="jobs/jb.html">전북은행</a></li><li><a href="jobs/kj.html">광주은행</a></li></ul></details></div></details>
     </aside>
     <div class="wrap">
       <header class="head">
-        <p class="date">갱신 2026.11.30 MON 14:00</p>
+        <div class="head-top"><p class="date">갱신 2026.11.30 MON 15:20</p><div class="fx" id="fx"><div class="fx-chips"><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-usd">달러 <b>1,334.9</b><small class="down">▼ 0.73%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-jpy">엔(100엔) <b>836.7</b><small class="down">▼ 0.90%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-eur">유로 <b>1,462.6</b><small class="down">▼ 0.89%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-cny">위안 <b>200.60</b><small class="down">▼ 0.64%</small></button></div><div class="fx-panel" id="fx-usd" hidden><p class="fx-title">달러 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="달러 최근 30일 그래프"><polyline points="0.0,23.3 9.2,26.7 18.5,28.8 27.7,20.7 36.9,18.9 46.1,25.3 55.4,18.8 64.6,4.0 73.8,16.6 83.0,24.9 92.3,27.1 101.5,30.0 110.7,26.8 120.0,29.2 129.2,27.8 138.4,31.9 147.6,36.0 156.9,24.4 166.1,14.4 175.3,19.0 184.5,18.1 193.8,18.9 203.0,29.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 1,358.7 · 최저 1,328.5</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 0.42%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-jpy" hidden><p class="fx-title">엔(100엔) <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="엔(100엔) 최근 30일 그래프"><polyline points="0.0,15.0 9.2,18.0 18.5,14.4 27.7,12.9 36.9,14.1 46.1,18.2 55.4,15.0 64.6,4.0 73.8,10.3 83.0,17.5 92.3,25.4 101.5,30.3 110.7,29.9 120.0,29.1 129.2,26.3 138.4,29.9 147.6,36.0 156.9,20.0 166.1,15.8 175.3,18.9 184.5,19.8 193.8,20.0 203.0,28.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 858.2 · 최저 830.4</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 1.40%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-eur" hidden><p class="fx-title">유로 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="유로 최근 30일 그래프"><polyline points="0.0,17.9 9.2,20.1 18.5,18.2 27.7,10.1 36.9,11.8 46.1,9.0 55.4,8.4 64.6,4.0 73.8,9.4 83.0,12.7 92.3,20.6 101.5,25.8 110.7,26.1 120.0,30.4 129.2,31.4 138.4,35.4 147.6,36.0 156.9,29.3 166.1,27.4 175.3,28.3 184.5,29.8 193.8,27.3 203.0,34.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 1,517.0 · 최저 1,460.2</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 1.99%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-cny" hidden><p class="fx-title">위안 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="위안 최근 30일 그래프"><polyline points="0.0,22.8 9.2,25.2 18.5,25.5 27.7,16.2 36.9,19.6 46.1,26.2 55.4,18.7 64.6,4.0 73.8,17.3 83.0,25.3 92.3,27.7 101.5,30.2 110.7,27.7 120.0,29.0 129.2,27.4 138.4,31.9 147.6,36.0 156.9,26.4 166.1,13.3 175.3,18.0 184.5,19.5 193.8,16.9 203.0,26.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 203.67 · 최저 199.27</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 0.24%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div></div></div>
         <h1>주요 경제 뉴스</h1>
         <p class="lede">주요 언론사의 금융경제 기사를 매일 아침 4건 골라 정리합니다.</p>
         <nav class="nav"></nav>
       </header>
-  <div class="filter" role="group" aria-label="분야 고르기"><button type="button" data-tag="" aria-pressed="true">전체</button><button type="button" data-tag="증시" aria-pressed="false">증시</button><button type="button" data-tag="기업·산업" aria-pressed="false">기업·산업</button><button type="button" data-tag="금융" aria-pressed="false">금융</button><button type="button" data-tag="경제" aria-pressed="false">경제</button></div>
+  <div class="filter" role="group" aria-label="분야 고르기"><button type="button" data-tag="" aria-pressed="true">전체</button><button type="button" data-tag="증시" aria-pressed="false">증시</button><button type="button" data-tag="무역" aria-pressed="false">무역</button><button type="button" data-tag="기업·산업" aria-pressed="false">기업·산업</button><button type="button" data-tag="금융" aria-pressed="false">금융</button></div>
       <main class="sheet">
 
-    <article class="story" data-tags="증시|기업·산업">
+    <article class="story" data-tags="금융|기업·산업">
       <div class="main">
-        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">증시</span><span class="chip-tag">기업·산업</span><span class="when">11.30 12:26</span></div>
-        <h2><span class="t">코스피</span> 급등에 프로그램 매수 <span class="t">사이드카</span> 발동</h2>
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">금융</span><span class="chip-tag">기업·산업</span><span class="when">11.30 15:08</span></div>
+        <h2><a href="https://www.yna.co.kr/view/AKR20261130122800002" target="_blank" rel="noopener">신한은행 베트남법인서 해킹 사고…<span class="t">인터넷뱅킹</span> 일시 중단</a></h2>
         <ul class="pts">
-          <li>30일 낮 12시 16분께 <span class="t">코스피200</span> 선물지수가 5.05% 오르자 유가증권시장에서 프로그램 매수호가의 효력이 5분간 정지됐다.</li>
-          <li>매수 사이드카는 코스피200 선물 가격이 기준 가격보다 5% 이상 오른 상태가 1분간 이어질 때 발동되며, 이날 선물지수는 795.40이었다.</li>
-          <li>낮 12시 21분 현재 코스피는 212.88포인트(4.33%) 오른 5,128.56이며, 삼성전자와 SK하이닉스가 지수 상승을 이끌고 있다.</li>
+          <li>최근 신한은행 베트남 현지 법인에서 해킹 사고가 발생해 인터넷뱅킹 서비스가 일시 중단됐던 것으로 뒤늦게 전해졌다.</li>
+          <li>30일 신한은행에 따르면, 신한베트남은 26일 밤 10시50분 외부의 비정상적 접근 시도를 인지하고, 이튿날 새벽 2시 고객 정보 보호와 시스템 보안 유지를 위해 인터넷뱅킹 서비스를 중단했다.</li>
+          <li>앞서 신한은행 본점에서도 9월 말 인공지능(AI) 에이전트를 활용한 것으로 보이는 해킹 사고가 발생해 약 2만5천명의 고객 정보가 유출됐다.</li>
         </ul>
-        <div class="why"><p class="why-h">왜 중요할까요?</p><p>주가지수가 크게 오르면 주식을 가진 가계의 자산 가치가 늘어나고, 기업의 투자 심리에도 영향을 주는 경우가 많습니다. 사이드카는 급격한 가격 변동이 이어질 때 프로그램 매매의 호가 효력을 잠시 멈춰 시장의 변동 폭을 완화하는 장치입니다.</p></div>
-        <p class="src">연합뉴스 11.30 12:26 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130090000008" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>인터넷뱅킹이 멈추면 고객은 송금과 잔액 확인이 어려워지고, 해킹은 개인 금융정보 유출로 이어질 수 있습니다. 그만큼 금융사의 보안 관리가 중요합니다.</p></div>
+        <p class="src">연합뉴스 11.30 15:08 기사에서 가져온 문장이며, 전체 내용은 <a href="https://www.yna.co.kr/view/AKR20261130122800002" target="_blank" rel="noopener">원문</a>에서 볼 수 있습니다.</p>
       </div>
       <aside class="terms" aria-label="용어 풀이">
         <p class="terms-h">용어 풀이</p>
         <dl>
+          <dt>인터넷뱅킹</dt>
+          <dd>컴퓨터나 스마트폰으로 은행에 가지 않고 조회, 이체, 대출 신청 등을 하는 서비스입니다.</dd>
+        </dl>
+      </aside>
+    </article>
+    <article class="story" data-tags="금융">
+      <div class="main">
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">금융</span><span class="when">11.30 15:00</span></div>
+        <h2><span class="t">한국은행</span> 소장 미술품, 부산 금고 미술관서 첫 외부 전시</h2>
+        <ul class="pts">
+          <li>30일 한국은행과 부산근현대역사관이 기획전 &#x27;해시계&#x27;를 공동으로 준비해 12월 1일부터 내년 3월 28일까지 금고 미술관에서 연다고 알렸다.</li>
+          <li>금고 미술관은 옛 한국은행 부산본부 건물 지하에 있던 금고 시설을 활용해 조성된 공간이다.</li>
+          <li>한국은행이 소장한 미술품과 지역 청년 예술가의 작품 40여 점이 함께 나오며, 한국은행이 외부 장소에서 소장품을 선보이는 첫 기획전이다.</li>
+          <li>한국은행 권민수 부총재는 이번 전시가 부산의 정체성을 다시 생각하는 계기가 되기를 바란다고 말했다.</li>
+        </ul>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>중앙은행과 같은 금융기관이 보유한 자산과 공간이 시민의 문화 생활과 연결되는 사례입니다. 금융기관의 역할이 화폐 발행이나 금융 안정에만 그치지 않고 지역 사회와 맞닿아 있음을 보여 줍니다.</p></div>
+        <p class="src">연합뉴스 11.30 15:00 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130077900051" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
+      </div>
+      <aside class="terms" aria-label="용어 풀이">
+        <p class="terms-h">용어 풀이</p>
+        <dl>
+          <dt>한국은행</dt>
+          <dd>우리나라의 중앙은행입니다. 기준금리를 정하고 화폐를 발행하며 물가와 금융의 안정을 지키는 일을 맡습니다.</dd>
+        </dl>
+      </aside>
+    </article>
+    <article class="story" data-tags="무역|기업·산업">
+      <div class="main">
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">무역</span><span class="chip-tag">기업·산업</span><span class="when">11.30 15:00</span></div>
+        <h2>수출 1조달러 달성 후 성장 전략 논의</h2>
+        <ul class="pts">
+          <li>한국무역협회는 30일 서울 코엑스에서 &#x27;2026 KITA 국제 콘퍼런스&#x27;를 열어 350여명이 참석한 가운데 연 수출 1조달러 달성 이후의 성장 전략을 논의했다.</li>
+          <li>주요국이 지정학적 경쟁과 미국발 관세 장벽 확대에 맞서 새 무역협정을 맺으며 교역 다변화에 나서고 있고, 글로벌 <span class="t">공급망</span>이 재편되면서 경제안보의 중요성도 커졌다.</li>
+          <li>전문가들은 새 수출 품목 발굴과 지식재산·디지털 서비스 접목, <span class="t">HBM</span>·원전 등 민간 주도 분야와 시스템반도체·핵융합 등 정부 지원 분야의 역할 분담, 미국·중견국과의 협력 확대를 제언했다.</li>
+        </ul>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>수출은 한국 경제 성장을 떠받치는 핵심 축이어서, 특정 시장이나 품목에 대한 의존이 흔들리면 기업 실적과 고용, 나아가 국가 경제 성장에 영향을 줄 수 있습니다. 일반적으로 관세 같은 무역 장벽이 높아지면 수출 기업의 가격 경쟁력이 떨어져 수출 감소로 이어질 수 있습니다.</p></div>
+        <p class="src">연합뉴스 11.30 15:00 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130087800003" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
+      </div>
+      <aside class="terms" aria-label="용어 풀이">
+        <p class="terms-h">용어 풀이</p>
+        <dl>
+          <dt>공급망</dt>
+          <dd>원재료 조달부터 생산, 운송, 판매까지 제품이 소비자에게 가는 전 과정의 연결망입니다. 한 곳이 막히면 전체가 흔들립니다.</dd>
+          <dt>HBM</dt>
+          <dd>여러 층의 D램을 쌓아 데이터를 매우 빠르게 주고받게 만든 메모리입니다. AI 가속기 옆에 붙어 대량의 연산을 돕습니다.</dd>
+        </dl>
+      </aside>
+    </article>
+    <article class="story" data-tags="기업·산업|증시">
+      <div class="main">
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">기업·산업</span><span class="chip-tag">증시</span><span class="when">11.30 14:42</span></div>
+        <h2>메디콕스, 약 40억원 규모 제3자배정 <span class="t">유상증자</span> 결정</h2>
+        <ul class="pts">
+          <li><span class="t">코스닥</span> <span class="t">상장</span>사 메디콕스가 운영자금 등을 마련하기 위해 제3자배정 유상증자를 결정했다고 30일 공시했다.</li>
+          <li>주당 998원에 <span class="t">보통주</span> 400만8천16주가 발행되며, 배정 대상자는 씨오홀딩스투자조합이다.</li>
+          <li>이번 증자로 약 40억원을 조달하려는 것이다.</li>
+        </ul>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>기업이 새 주식을 발행해 자금을 모으는 방식을 유상증자라고 합니다. 신주가 늘어나면 기존 주식의 가치가 희석될 수 있어 투자자들이 증자 소식을 눈여겨보는 경우가 많습니다.</p></div>
+        <p class="src">연합뉴스 11.30 14:42 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130111900008" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
+      </div>
+      <aside class="terms" aria-label="용어 풀이">
+        <p class="terms-h">용어 풀이</p>
+        <dl>
+          <dt>유상증자</dt>
+          <dd>기업이 새 주식을 발행해 투자자에게 돈을 받고 파는 것입니다. 회사에 자금이 들어오지만 주식 수가 늘어 기존 주주의 지분 비율은 낮아질 수 있습니다.</dd>
           <dt>주가지수</dt>
           <dd>여러 종목 주가를 하나로 묶어 시장 전체의 흐름을 보여주는 수치입니다. 코스피가 대표적입니다.</dd>
-          <dt>사이드카</dt>
-          <dd>선물 가격이 갑자기 크게 움직일 때 프로그램 매매 호가 효력을 잠시 멈추게 하는 제도입니다. 시장 충격을 줄이려는 안전장치이며 보통 5분간 적용됩니다.</dd>
-          <dt>코스피200</dt>
-          <dd>코스피 시장에서 시가총액이 크고 거래가 활발한 200개 종목으로 만든 대표 지수입니다. 선물·옵션과 ETF의 기준으로도 쓰입니다.</dd>
-        </dl>
-      </aside>
-    </article>
-    <article class="story solo" data-tags="금융|경제">
-      <div class="main">
-        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">금융</span><span class="chip-tag">경제</span><span class="when">11.30 12:07</span></div>
-        <h2>금감원 노조, 금융위에 직접 교섭 요구</h2>
-        <ul class="pts">
-          <li>금감원 노조는 30일 금융위원회에 직접 단체교섭에 응하라고 요구했으며, 금융위가 금감원 직원들에 대해 실질적 지배력을 가진 계약외사용자라는 입장이다.</li>
-          <li>노조는 금융위가 금감원의 연간 예산을 승인하고 직급별 정원을 통해 개별 임금을 통제할 수 있으며, 새 제도 도입 때도 사전협의를 거쳐야 한다고 주장했다.</li>
-          <li>노조는 금융위 사무처가 교섭에 응하면 법적 정당성을 갖춘 절차를 밟아 합의점을 모색할 계획이며, 예산 통제 때문에 경영진과의 교섭이 사실상 어렵다고 보고 있다.</li>
-        </ul>
-        <div class="why"><p class="why-h">왜 중요할까요?</p><p>노동조합이 누구를 상대로 교섭해야 하는지는 사용자가 누구인지에 따라 달라지므로, 노동법상 사용자 판단 기준이 중요해집니다. 교섭 상대가 정해지면 직원의 임금과 처우, 기관 예산 운영 방식이 바뀔 수 있어 금융 공공기관의 운영 구조를 이해하는 데 도움이 됩니다.</p></div>
-        <p class="src">연합뉴스 11.30 12:07 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130087900002" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
-      </div>
-    </article>
-    <article class="story" data-tags="금융|경제">
-      <div class="main">
-        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">금융</span><span class="chip-tag">경제</span><span class="when">11.30 12:00</span></div>
-        <h2>유튜브 보험광고 법 위반 대리점·설계사·유튜버 제재</h2>
-        <ul class="pts">
-          <li>금융위원회에 따르면 유튜브로 보험광고를 하면서 <span class="t">금융소비자보호</span>법을 위반한 보험대리점, 소속 보험설계사, 무등록 유튜버가 과태료 등 제재를 받았다.</li>
-          <li>금소법은 금융상품판매업자가 아닌 자의 보험 업무광고를 금지하고, 소속 설계사가 유튜브나 블로그로 업무광고를 할 때는 준법감시인의 사전 심의를 거치도록 규정하고 있다.</li>
-          <li>금융위는 대리점의 내부통제와 설계사의 광고 절차 준수 교육을 강화하고 보험협회와 신고센터로 광고 실태를 모니터링하며, 법규 위반은 엄정 제재하겠다고 밝혔다.</li>
-        </ul>
-        <div class="why"><p class="why-h">왜 중요할까요?</p><p>보험은 상품 내용과 약관을 꼼꼼히 따져야 하는 금융상품이어서, 광고는 소비자가 가입 여부를 판단하는 데 큰 영향을 줍니다. 필수사항이 빠진 광고는 소비자가 위험이나 조건을 잘못 이해하게 만들 수 있어, 광고 규제는 소비자를 보호하는 기본 장치입니다.</p></div>
-        <p class="src">연합뉴스 11.30 12:00 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130068800002" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
-      </div>
-      <aside class="terms" aria-label="용어 풀이">
-        <p class="terms-h">용어 풀이</p>
-        <dl>
-          <dt>금융소비자보호</dt>
-          <dd>금융회사가 상품을 팔 때 고객이 피해를 보지 않도록 설명 의무 등을 지키게 하고 분쟁을 해결하는 제도와 활동을 말합니다.</dd>
-        </dl>
-      </aside>
-    </article>
-    <article class="story" data-tags="금융|증시">
-      <div class="main">
-        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">금융</span><span class="chip-tag">증시</span><span class="when">11.30 12:00</span></div>
-        <h2>고난도 <span class="t">ELS</span> 원금손실 근접 시 투자자 사전 알림 도입</h2>
-        <ul class="pts">
-          <li>금융감독원은 다음 달부터 고난도 ELS의 기초자산 가격이 원금 손실 구간(낙인배리어)에 10%포인트 이내로 가까워지면 투자자에게 사전 알림을 보내기로 했다.</li>
-          <li>이는 지난 8월 발표한 파생결합상품 투자자 보호 방안의 세부 과제로, 홍콩H지수 ELS <span class="t">불완전판매</span>가 재발하지 않도록 하기 위한 조치다.</li>
-          <li>이번 조치에는 중도상환 방법 안내, 수익 실현 후 기계적 재투자에 대한 유의사항 고지, 투자설명서 개선도 포함됐다.</li>
-        </ul>
-        <div class="why"><p class="why-h">왜 중요할까요?</p><p>ELS는 주가 같은 기초자산 가격에 따라 수익이 달라지는 상품이어서, 가격이 손실 구간에 가까워졌을 때 제때 알림을 받으면 중도상환 여부를 더 신중하게 판단할 수 있습니다. 원금 손실 가능성이 있는 금융상품일수록 위험을 미리 알고 결정하는 것이 투자자 보호의 핵심입니다.</p></div>
-        <p class="src">연합뉴스 11.30 12:00 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130069400002" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
-      </div>
-      <aside class="terms" aria-label="용어 풀이">
-        <p class="terms-h">용어 풀이</p>
-        <dl>
-          <dt>주가연계증권(ELS)</dt>
-          <dd>주가지수나 개별 주식 가격에 따라 수익이 정해지는 증권입니다. 기초자산이 크게 떨어지면 원금을 잃을 수 있습니다.</dd>
-          <dt>불완전판매</dt>
-          <dd>금융회사가 상품의 위험이나 조건을 충분히 설명하지 않거나 잘못 알려 판매하는 일을 말합니다. 손실이 나면 분쟁으로 이어집니다.</dd>
+          <dt>상장</dt>
+          <dd>기업의 주식이 거래소에서 누구나 사고팔 수 있도록 등록되는 것입니다. 기업은 이를 통해 일반 투자자에게서 자금을 모을 수 있습니다.</dd>
+          <dt>보통주</dt>
+          <dd>우리가 흔히 거래하는 일반적인 주식입니다. 주주총회에서 의결권을 행사할 수 있고, 이익이 나면 배당을 받을 수 있습니다.</dd>
         </dl>
       </aside>
     </article>
@@ -369,12 +374,24 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 })();
 </script><script>
 (function () {
-  var mk = document.getElementById("mk");
-  if (!mk) return;
-  // 휴대폰(좁은 화면)에서는 카드를 접어 두고, 컴퓨터에서는 펼쳐 둡니다.
-  var wide = window.matchMedia("(min-width: 861px)");
-  mk.open = wide.matches;
-  if (wide.addEventListener) wide.addEventListener("change", function () { mk.open = wide.matches; });
+  var fx = document.getElementById("fx");
+  if (!fx) return;
+  var btns = fx.querySelectorAll(".fx-chip"), panels = fx.querySelectorAll(".fx-panel");
+  function closeAll() {
+    panels.forEach(function (p) { p.hidden = true; });
+    btns.forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+  }
+  btns.forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var p = document.getElementById(b.getAttribute("aria-controls"));
+      var wasOpen = !p.hidden;
+      closeAll();
+      if (!wasOpen) { p.hidden = false; b.setAttribute("aria-expanded", "true"); }
+    });
+  });
+  document.addEventListener("click", function (e) { if (!fx.contains(e.target)) closeAll(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(); });
 })();
 </script>
 </body>
