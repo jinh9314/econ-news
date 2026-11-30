@@ -1022,6 +1022,11 @@ body {
 .menu a[aria-current="page"] { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); font-weight: 700; }
 .menu small { font-size: 12px; font-weight: 400; color: var(--muted); }
 .menu-empty { margin: 6px 14px; font-size: 13px; color: var(--muted); }
+.menu-links { margin-top: 10px; padding-top: 14px; border-top: 1px solid var(--line); }
+.menu-links-h { margin: 4px 0 8px; padding: 0 16px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.menu-links-list { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 14px; }
+.menu .menu-links-list a { display: inline-flex; min-height: 30px; padding: 0 12px; border-radius: 999px; background: var(--surface); font-size: 13px; font-weight: 600; color: var(--text2); }
+.menu .menu-links-list a:hover { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); }
 h2.sec { margin: 14px 0 0; padding: 0 4px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; color: var(--fg); }
 h2.sec:first-child { margin-top: 0; }
 .mynote.todo { border: 1px dashed var(--line); background: transparent; }
@@ -1874,7 +1879,39 @@ def rebuild_jobs(now, collect=True):
 # ---------- 왼쪽 메뉴 ----------
 
 MENU_CTX = {"main": [], "jb": []}
-ANALYSIS_DIR = HERE / "analysis"
+
+# 왼쪽 메뉴 맨 아래에 알약(태그) 모양으로 모아 두는 바로가기 링크. (제목, [(이름, 주소), ...]) 형태로 더하거나 빼면 됩니다.
+# 자동으로 가져오지 않고 링크만 걸어 둡니다(각 사이트 약관상 자동 수집은 피합니다).
+MENU_LINKS = [
+    ("전북대학교", [
+        ("교내공지", "https://www.jbnu.ac.kr/web/news/notice/sub01.do"),
+        ("경상대학", "https://cbe.jbnu.ac.kr/commerce/index.do"),
+        ("경영학과", "https://business.jbnu.ac.kr/business/index.do"),
+        ("경제학과", "https://econo.jbnu.ac.kr/econo/index.do"),
+        ("회계학과", "https://account.jbnu.ac.kr/account/index.do"),
+        ("국제무역학과", "https://trade.jbnu.ac.kr/trade/index.do"),
+        ("취업진로지원과", "https://career.jbnu.ac.kr/career/index.do"),
+        ("현장실습지원센터", "https://fieldwork.jbnu.ac.kr/"),
+    ]),
+    ("대외활동 및 인턴", [
+        ("링커리어", "https://linkareer.com/"),
+        ("캠퍼스픽", "https://www.campuspick.com/"),
+        ("자소설닷컴", "https://jasoseol.com/"),
+        ("캐치", "https://www.catch.co.kr/"),
+        ("전북청년 직무인턴", "https://www.jbintern.or.kr/"),
+        ("청년인재DB", "https://www.2030db.go.kr/user/youthIntern/selectYouthInternList.do"),
+        ("고용24", "https://www.work24.go.kr/"),
+    ]),
+]
+
+
+def menu_links_html():
+    out = []
+    for title, items in MENU_LINKS:
+        links = "".join(f'<a href="{escape(u, quote=True)}" target="_blank" rel="noopener">{escape(n)}</a>'
+                        for n, u in items)
+        out.append(f'<p class="menu-links-h">{escape(title)}</p><div class="menu-links-list">{links}</div>')
+    return f'<div class="menu-links">{"".join(out)}</div>' if out else ""
 
 
 def refresh_menu():
@@ -1942,6 +1979,7 @@ def menu_html(depth, active):
             + news_group("전북 경제 뉴스", "jb", "jb/index.html", MENU_CTX["jb"], lambda m: f"jb/month/{m}.html")
             + jobs
             + analysis
+            + menu_links_html()
             + '</div></details>')
 
 
