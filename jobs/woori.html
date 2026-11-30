@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>우리은행 채용 소식 · 경제 뉴스 브리핑 및 분석</title>
+<meta name="description" content="시중은행·인터넷은행·전북은행·광주은행의 채용 관련 기사 모음">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f2f4f6;
+  --surface: #ffffff;
+  --tint: #f2f4f6;
+  --fg: #191f28;
+  --text2: #4e5968;
+  --muted: #6b7684;
+  --line: #e5e8eb;
+  --accent: #1b64da;
+  --blue: #1b64da;
+  --up: #d92d20;
+  --down: #1b64da;
+  --font-body: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #000000;
+    --surface: #121212;
+    --tint: #1c1c1c;
+    --fg: #f2f2f2;
+    --text2: #cfcfcf;
+    --muted: #a6a6a6;
+    --line: #333333;
+    --accent: #ffffff;
+    --blue: #ffffff;
+    --up: #ff6b5e;
+    --down: #6ea8ff;
+    --mark: #4a4a4a;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  padding: 28px max(16px, env(safe-area-inset-right, 0px)) 48px max(16px, env(safe-area-inset-left, 0px));
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.page { max-width: 1268px; margin: 0 auto; padding: 0 24px; }
+.brand { margin: 4px 0 18px 16px; font-size: 21px; font-weight: 700; letter-spacing: -0.01em; }
+.brand a { color: var(--fg); text-decoration: none; }
+.brand a span { color: var(--accent); }
+.layout { display: flex; gap: 40px; align-items: flex-start; }
+.side { width: 250px; flex-shrink: 0; position: sticky; top: 16px; margin-top: 0; max-height: calc(100vh - 32px); overflow-y: auto; }
+.wrap { flex: 1; min-width: 0; margin: 0; }
+.menu { padding: 0; font-size: 15px; }
+.menu summary { list-style: none; cursor: pointer; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu-bar { display: none; justify-content: space-between; align-items: center; min-height: 48px; padding: 0 16px; font-weight: 700; color: var(--fg); font-size: 16px; background: var(--surface); border-radius: 16px; }
+.menu-bar .btn { font-size: 13px; font-weight: 600; color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface)); border-radius: 999px; padding: 5px 14px; }
+.menu-body { display: flex; flex-direction: column; gap: 6px; }
+.menu ul { list-style: none; margin: 0; padding: 0; }
+.grp { border-radius: 16px; }
+.grp[open] { background: var(--surface); }
+.grp > summary { display: flex; justify-content: space-between; align-items: center; min-height: 52px; padding: 0 16px; border-radius: 16px; font-size: 17px; font-weight: 700; color: var(--fg); }
+.grp:not([open]) > summary:hover { background: color-mix(in srgb, var(--surface) 70%, transparent); }
+.grp > summary::after, .sub > summary::after, .yr > summary::after { content: "▸"; font-size: 12px; color: var(--muted); }
+.grp[open] > summary::after, .sub[open] > summary::after, .yr[open] > summary::after { content: "▾"; }
+.grp > ul { margin: 0 8px 10px 12px; padding: 0; }
+.sub > summary { display: flex; justify-content: space-between; align-items: center; min-height: 46px; padding: 0 14px; border-radius: 12px; font-size: 15px; font-weight: 500; color: var(--text2); }
+.sub > summary:hover, .yr > summary:hover { background: var(--tint); }
+.tree { margin: 2px 0 6px 14px; padding: 0; font-size: 14px; }
+.yr > summary { display: flex; justify-content: space-between; align-items: center; min-height: 42px; padding: 0 14px; border-radius: 12px; font-weight: 500; color: var(--text2); }
+.months { margin: 0 0 4px 12px; padding: 0; }
+.menu a { display: flex; align-items: center; justify-content: space-between; min-height: 46px; padding: 0 14px; border-radius: 12px; color: var(--text2); text-decoration: none; font-size: 15px; font-weight: 500; }
+.tree a { min-height: 40px; font-size: 14px; }
+.menu a:hover { background: var(--tint); }
+.menu a.here { font-weight: 700; color: var(--accent); }
+.menu a[aria-current="page"] { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); font-weight: 700; }
+.menu small { font-size: 12px; font-weight: 400; color: var(--muted); }
+.menu-empty { margin: 6px 14px; font-size: 13px; color: var(--muted); }
+h2.sec { margin: 14px 0 0; padding: 0 4px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; color: var(--fg); }
+h2.sec:first-child { margin-top: 0; }
+.mynote.todo { border: 1px dashed var(--line); background: transparent; }
+.mynote code { font-family: var(--font-mono); font-size: 13px; }
+.amonth { padding-bottom: 18px; }
+.auto { margin: 12px 0 0; padding: 14px 18px; background: var(--tint); border-radius: 16px; font-size: 14px; color: var(--muted); }
+.auto p { margin: 0 0 6px; }
+.auto .auto-h { font-weight: 700; color: var(--fg); }
+.auto .auto-h span { margin-left: 8px; font-weight: 400; color: var(--muted); }
+.auto ul { margin: 4px 0 8px; padding-left: 1.1em; }
+.auto li { margin: 0 0 3px; }
+.auto li a { color: var(--fg); text-underline-offset: 3px; }
+.auto summary { cursor: pointer; color: var(--accent); }
+.head { padding: 4px 0 20px; }
+.head-top { display: flex; justify-content: space-between; align-items: center; gap: 8px 16px; flex-wrap: wrap; margin: 0 0 6px; }
+.head-top .date { margin: 0; }
+.fx { position: relative; margin-left: auto; }
+.fx-chips { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.fx-chip { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 12px; border: 0; border-radius: 999px; background: var(--surface); color: var(--text2); font: 600 13px/1.2 var(--font-body); cursor: pointer; white-space: nowrap; }
+.fx-chip b { font-weight: 700; color: var(--fg); }
+.fx-chip small { font-size: 12px; font-weight: 700; }
+.fx-chip:hover, .fx-chip[aria-expanded="true"] { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+.fx .up { color: var(--up); }
+.fx .down { color: var(--down); }
+.fx .flat { color: var(--muted); }
+.fx-panel { position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; width: 320px; padding: 14px 16px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12); }
+.fx-title { margin: 0 0 6px; font-size: 13px; font-weight: 700; color: var(--fg); }
+.fx-title span { font-weight: 500; color: var(--muted); }
+.fx-svg { display: block; width: 100%; height: 90px; }
+.fx-axis { display: flex; justify-content: space-between; margin-top: 4px; font-size: 11.5px; color: var(--muted); }
+.fx-sum { margin: 4px 0 0; font-size: 12.5px; color: var(--text2); }
+.fx-sum b { font-weight: 700; }
+.fx-src { margin: 8px 0 0; font-size: 11px; color: var(--muted); }
+.date { margin: 0 0 6px; font: 500 14px/1.4 var(--font-body); color: var(--muted); }
+h1 { margin: 0 0 8px; font-size: 36px; line-height: 1.3; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+.lede { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.7; }
+.nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+.nav:empty { display: none; }
+.nav a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; background: var(--surface); color: var(--text2); font-size: 14px; font-weight: 600; text-decoration: none; }
+.nav a:hover { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); }
+.src a { color: var(--accent); text-underline-offset: 3px; }
+.filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+.filter button {
+  font: 600 14px/1 var(--font-body); color: var(--text2); background: var(--surface);
+  border: 0; border-radius: 999px; padding: 10px 16px; cursor: pointer;
+}
+.filter button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.sheet { background: var(--surface); border-radius: 24px; padding: 8px 30px; }
+.sheet:has(> .story) { background: none; padding: 0; display: flex; flex-direction: column; gap: 16px; }
+.sheet:has(> .story) > .mynote { background: var(--surface); }
+.story {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 16px 32px;
+  padding: 28px 30px;
+  background: var(--surface);
+  border-radius: 24px;
+}
+.story[hidden] { display: none; }
+.story.solo { grid-template-columns: minmax(0, 1fr); }
+.main, .terms { min-width: 0; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.tag { font-size: 13px; font-weight: 700; color: var(--accent); }
+.chip-tag { font-size: 12px; font-weight: 600; color: var(--text2); background: var(--tint); border-radius: 999px; padding: 2px 10px; }
+.when { margin-left: auto; font: 400 13px/1 var(--font-body); color: var(--muted); white-space: nowrap; }
+h2 { margin: 10px 0 12px; font-size: 23px; line-height: 1.4; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
+h2 a { color: inherit; text-decoration: none; }
+h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.pts { margin: 0; padding-left: 1.1em; max-width: 40em; }
+.pts li { margin: 0 0 8px; font-size: 16px; line-height: 1.75; color: var(--text2); }
+.pts li::marker { color: var(--muted); }
+.t { color: var(--blue); font-weight: 700; }
+.why { margin: 14px 0 0; padding: 14px 18px; background: var(--tint); border-radius: 16px; max-width: 40em; }
+.why p { margin: 0; font-size: 15px; line-height: 1.75; color: var(--text2); }
+.why .why-h { margin-bottom: 4px; font-size: 13px; font-weight: 700; color: var(--accent); }
+.src { margin: 14px 0 0; font-size: 13px; color: var(--muted); line-height: 1.7; }
+.terms { align-self: start; background: var(--tint); border-radius: 16px; padding: 18px 20px 8px; }
+.terms-h { margin: 0 0 12px; font: 600 13px/1 var(--font-body); color: var(--muted); }
+.terms dl { margin: 0; }
+.terms dt { font-size: 15px; font-weight: 700; color: var(--blue); }
+.terms dd { margin: 2px 0 14px; font-size: 14px; line-height: 1.7; color: var(--text2); }
+.empty { margin: 0; padding: 24px 0; color: var(--muted); font-size: 14px; }
+.sheet:has(> .story) > .empty { padding: 24px 30px; background: var(--surface); border-radius: 24px; }
+.month { margin: 0; padding: 22px 0 6px; font: 600 14px/1 var(--font-body); color: var(--muted); border-top: 1px solid var(--line); }
+.month:first-child { border-top: 0; }
+.day { padding: 10px 0 14px; }
+.day h3 { margin: 0 0 4px; font-size: 17px; }
+.day h3 a { color: var(--accent); text-underline-offset: 3px; }
+.day ul { margin: 0; padding-left: 1.1em; color: var(--muted); font-size: 14px; line-height: 1.75; }
+.month a { margin-left: 10px; font-size: 12px; color: var(--accent); text-underline-offset: 3px; }
+.day li { margin: 0 0 4px; }
+.day li a { color: var(--fg); text-underline-offset: 3px; }
+.day li a:hover { color: var(--accent); }
+.counts { margin: 0; padding: 16px 0 4px; font-size: 14px; color: var(--muted); }
+.official { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 18px 0 8px; font-size: 14px; }
+.official b { margin-right: 4px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.official a { padding: 8px 14px; border-radius: 999px; background: var(--tint); color: var(--accent); font-weight: 600; text-decoration: none; }
+.official a:hover { text-decoration: underline; }
+.official + .month { border-top: 0; }
+.jobs-meta { margin: 0 4px; font-size: 13px; color: var(--muted); }
+.mynote { margin: 0 0 8px; padding: 18px 22px; border-radius: 20px; background: var(--tint); }
+.mynote p { margin: 0 0 8px; font-size: 15px; line-height: 1.85; }
+.mynote .mynote-h { font-size: 13px; font-weight: 700; color: var(--accent); }
+.mynote .mynote-h span { margin-left: 8px; font-weight: 400; color: var(--muted); }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.foot { margin: 20px 4px 0; font-size: 13px; color: var(--muted); line-height: 1.7; }
+@media (max-width: 860px) {
+  .page { display: flex; flex-direction: column; padding: 0; }
+  .layout { display: contents; }
+  .brand { display: none; }
+  .side { order: -1; width: 100%; position: static; max-height: none; overflow: visible; margin-bottom: 14px; }
+  .menu-bar { display: flex; }
+  .menu[open] > .menu-bar { margin-bottom: 8px; }
+  .fx { flex-basis: 100%; margin-left: 0; }
+  .fx-chips { justify-content: flex-start; }
+  .fx-panel { position: static; width: 100%; margin-top: 8px; box-shadow: none; }
+}
+@media (max-width: 720px) {
+  .story { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  h1 { font-size: 28px; }
+  h2 { font-size: 19px; }
+  .story { padding: 22px 20px; }
+  .sheet { padding: 4px 18px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="layout">
+    <aside class="side">
+      <p class="brand"><a href="../index.html"><span>경제</span> 뉴스 브리핑 및 분석</a></p>
+<details class="menu" id="menu" open><summary class="menu-bar"><span>경제 뉴스 브리핑·분석</span><span class="btn">메뉴</span></summary><div class="menu-body"><details class="grp"><summary>주요 경제 뉴스</summary><ul><li><a href="../index.html">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="../archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="../archive/month/2026-11.html"><span>11월</span><small>7일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>전북 경제 뉴스</summary><ul><li><a href="../jb/index.html">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="../jb/archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="../jb/month/2026-11.html"><span>11월</span><small>6일</small></a></div></details></div></details></li></ul></details><details class="grp" open><summary>채용 관련 소식</summary><ul><li><a href="../jobs/index.html">전체</a></li><li><a href="../jobs/kb.html">KB국민</a></li><li><a href="../jobs/shinhan.html">신한</a></li><li><a href="../jobs/hana.html">하나</a></li><li><a href="../jobs/woori.html" aria-current="page">우리</a></li><li><a href="../jobs/nh.html">NH농협</a></li><li><a href="../jobs/kakao.html">카카오뱅크</a></li><li><a href="../jobs/kbank.html">케이뱅크</a></li><li><a href="../jobs/toss.html">토스뱅크</a></li><li><a href="../jobs/jb.html">전북은행</a></li><li><a href="../jobs/kj.html">광주은행</a></li></ul></details></div></details>
+    </aside>
+    <div class="wrap">
+      <header class="head">
+        <div class="head-top"><p class="date">최근 소식</p><div class="fx" id="fx"><div class="fx-chips"><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-usd">달러 <b>1,334.9</b><small class="down">▼ 0.73%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-jpy">엔(100엔) <b>836.7</b><small class="down">▼ 0.90%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-eur">유로 <b>1,462.6</b><small class="down">▼ 0.89%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-cny">위안 <b>200.60</b><small class="down">▼ 0.64%</small></button></div><div class="fx-panel" id="fx-usd" hidden><p class="fx-title">달러 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="달러 최근 30일 그래프"><polyline points="0.0,23.3 9.2,26.7 18.5,28.8 27.7,20.7 36.9,18.9 46.1,25.3 55.4,18.8 64.6,4.0 73.8,16.6 83.0,24.9 92.3,27.1 101.5,30.0 110.7,26.8 120.0,29.2 129.2,27.8 138.4,31.9 147.6,36.0 156.9,24.4 166.1,14.4 175.3,19.0 184.5,18.1 193.8,18.9 203.0,29.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 1,358.7 · 최저 1,328.5</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 0.42%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-jpy" hidden><p class="fx-title">엔(100엔) <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="엔(100엔) 최근 30일 그래프"><polyline points="0.0,15.0 9.2,18.0 18.5,14.4 27.7,12.9 36.9,14.1 46.1,18.2 55.4,15.0 64.6,4.0 73.8,10.3 83.0,17.5 92.3,25.4 101.5,30.3 110.7,29.9 120.0,29.1 129.2,26.3 138.4,29.9 147.6,36.0 156.9,20.0 166.1,15.8 175.3,18.9 184.5,19.8 193.8,20.0 203.0,28.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 858.2 · 최저 830.4</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 1.40%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-eur" hidden><p class="fx-title">유로 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="유로 최근 30일 그래프"><polyline points="0.0,17.9 9.2,20.1 18.5,18.2 27.7,10.1 36.9,11.8 46.1,9.0 55.4,8.4 64.6,4.0 73.8,9.4 83.0,12.7 92.3,20.6 101.5,25.8 110.7,26.1 120.0,30.4 129.2,31.4 138.4,35.4 147.6,36.0 156.9,29.3 166.1,27.4 175.3,28.3 184.5,29.8 193.8,27.3 203.0,34.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 1,517.0 · 최저 1,460.2</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 1.99%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-cny" hidden><p class="fx-title">위안 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="위안 최근 30일 그래프"><polyline points="0.0,22.8 9.2,25.2 18.5,25.5 27.7,16.2 36.9,19.6 46.1,26.2 55.4,18.7 64.6,4.0 73.8,17.3 83.0,25.3 92.3,27.7 101.5,30.2 110.7,27.7 120.0,29.0 129.2,27.4 138.4,31.9 147.6,36.0 156.9,26.4 166.1,13.3 175.3,18.0 184.5,19.5 193.8,16.9 203.0,26.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 203.67 · 최저 199.27</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 0.24%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div></div></div>
+        <h1>우리은행 채용 소식</h1>
+        <p class="lede">우리은행의 채용 관련 기사를 최신순으로 모았습니다.<br>제목을 누르면 원문으로 이동합니다.</p>
+        <nav class="nav"></nav>
+      </header>
+
+      <main class="sheet">
+
+    <p class="empty">아직 모인 소식이 없습니다. 채용 기사가 있으면 아침 7:30 이후에 채워집니다.</p>
+      </main>
+      <p class="foot">기사의 저작권은 각 언론사에 있으며, 이 페이지는 제목과 원문 링크만 보여 줍니다. 채용 일정과 자격은 반드시 은행의 공식 채용 페이지 공고로 확인하세요. 기사는 자동으로 검색해 분류하므로 빠지거나 잘못 분류된 것이 있을 수 있고, 특정 은행과 관계없는 개인 학습용 페이지입니다.</p>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var menu = document.getElementById("menu");
+  if (!menu) return;
+  var wide = window.matchMedia("(min-width: 861px)");
+  function sync() { menu.open = wide.matches; }
+  // 지금 보는 위치가 속한 칸은 항상 펼쳐 둡니다(처음, 로드가 끝난 뒤, 뒤로 가기로 돌아왔을 때).
+  function openCurrent() {
+    var cur = menu.querySelector('a[aria-current="page"], a.here');
+    if (!cur) return;
+    var d = cur.parentElement;
+    while (d && d !== menu) { if (d.tagName === "DETAILS") d.open = true; d = d.parentElement; }
+  }
+  sync();
+  openCurrent();
+  menu.querySelector(".menu-bar").addEventListener("click", function (e) { if (wide.matches) e.preventDefault(); });
+  // 사용자가 그룹 제목을 누를 때만, 누른 그룹 말고 다른 그룹을 닫습니다.
+  var groups = menu.querySelectorAll(".grp");
+  groups.forEach(function (g) {
+    g.querySelector("summary").addEventListener("click", function () {
+      if (g.open) return;   // 지금 열려 있던 것을 누르면 닫히는 중이므로 그대로 둡니다.
+      groups.forEach(function (o) { if (o !== g) o.open = false; });
+    });
+  });
+  window.addEventListener("load", openCurrent);
+  window.addEventListener("pageshow", openCurrent);
+  if (wide.addEventListener) wide.addEventListener("change", function () { sync(); openCurrent(); });
+})();
+</script><script>
+(function () {
+  var fx = document.getElementById("fx");
+  if (!fx) return;
+  var btns = fx.querySelectorAll(".fx-chip"), panels = fx.querySelectorAll(".fx-panel");
+  function closeAll() {
+    panels.forEach(function (p) { p.hidden = true; });
+    btns.forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+  }
+  btns.forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var p = document.getElementById(b.getAttribute("aria-controls"));
+      var wasOpen = !p.hidden;
+      closeAll();
+      if (!wasOpen) { p.hidden = false; b.setAttribute("aria-expanded", "true"); }
+    });
+  });
+  document.addEventListener("click", function (e) { if (!fx.contains(e.target)) closeAll(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(); });
+})();
+</script>
+</body>
+</html>
