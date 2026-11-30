@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>하나은행 채용 소식 · 경제 뉴스 브리핑 및 분석</title>
+<title>하나은행 채용 소식 · 금융·경제 소식</title>
 <meta name="description" content="시중은행·인터넷은행·전북은행·광주은행의 채용 관련 기사 모음">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
@@ -91,6 +91,12 @@ body {
 .menu-links-list { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 14px; }
 .menu .menu-links-list a { display: inline-flex; min-height: 30px; padding: 0 12px; border-radius: 999px; background: var(--surface); font-size: 13px; font-weight: 600; color: var(--text2); }
 .menu .menu-links-list a:hover { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); }
+.grp-links { display: none; }
+.links-body { padding: 4px 0 6px; }
+@media (max-width: 860px) {
+  .grp-links { display: block; }
+  .menu-links { display: none; }
+}
 h2.sec { margin: 14px 0 0; padding: 0 4px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; color: var(--fg); }
 h2.sec:first-child { margin-top: 0; }
 .mynote.todo { border: 1px dashed var(--line); background: transparent; }
@@ -223,8 +229,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 <div class="page">
   <div class="layout">
     <aside class="side">
-      <p class="brand"><a href="../index.html"><span>경제</span> 뉴스 브리핑 및 분석</a></p>
-<details class="menu" id="menu" open><summary class="menu-bar"><span>경제 뉴스 브리핑·분석</span><span class="btn">메뉴</span></summary><div class="menu-body"><details class="grp"><summary>주요 경제 뉴스</summary><ul><li><a href="../index.html">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="../archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="../archive/month/2026-11.html"><span>11월</span><small>7일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>전북 경제 뉴스</summary><ul><li><a href="../jb/index.html">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="../jb/archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="../jb/month/2026-11.html"><span>11월</span><small>6일</small></a></div></details></div></details></li></ul></details><details class="grp" open><summary>채용 관련 소식</summary><ul><li><a href="../jobs/index.html">전체</a></li><li><a href="../jobs/kb.html">KB국민</a></li><li><a href="../jobs/shinhan.html">신한</a></li><li><a href="../jobs/hana.html" aria-current="page">하나</a></li><li><a href="../jobs/woori.html">우리</a></li><li><a href="../jobs/nh.html">NH농협</a></li><li><a href="../jobs/kakao.html">카카오뱅크</a></li><li><a href="../jobs/kbank.html">케이뱅크</a></li><li><a href="../jobs/toss.html">토스뱅크</a></li><li><a href="../jobs/jb.html">전북은행</a></li><li><a href="../jobs/kj.html">광주은행</a></li></ul></details><div class="menu-links"><p class="menu-links-h">전북대학교</p><div class="menu-links-list"><a href="https://www.jbnu.ac.kr/web/news/notice/sub01.do" target="_blank" rel="noopener">교내공지</a><a href="https://cbe.jbnu.ac.kr/commerce/index.do" target="_blank" rel="noopener">경상대학</a><a href="https://business.jbnu.ac.kr/business/index.do" target="_blank" rel="noopener">경영학과</a><a href="https://econo.jbnu.ac.kr/econo/index.do" target="_blank" rel="noopener">경제학과</a><a href="https://account.jbnu.ac.kr/account/index.do" target="_blank" rel="noopener">회계학과</a><a href="https://trade.jbnu.ac.kr/trade/index.do" target="_blank" rel="noopener">국제무역학과</a><a href="https://career.jbnu.ac.kr/career/index.do" target="_blank" rel="noopener">취업진로지원과</a><a href="https://fieldwork.jbnu.ac.kr/" target="_blank" rel="noopener">현장실습지원센터</a></div><p class="menu-links-h">대외활동 및 인턴</p><div class="menu-links-list"><a href="https://linkareer.com/" target="_blank" rel="noopener">링커리어</a><a href="https://www.campuspick.com/" target="_blank" rel="noopener">캠퍼스픽</a><a href="https://jasoseol.com/" target="_blank" rel="noopener">자소설닷컴</a><a href="https://www.catch.co.kr/" target="_blank" rel="noopener">캐치</a><a href="https://www.jbintern.or.kr/" target="_blank" rel="noopener">전북청년 직무인턴</a><a href="https://www.2030db.go.kr/user/youthIntern/selectYouthInternList.do" target="_blank" rel="noopener">청년인재DB</a><a href="https://www.work24.go.kr/" target="_blank" rel="noopener">고용24</a></div></div></div></details>
+      <p class="brand"><a href="../index.html"><span>금융·경제</span> 소식</a></p>
+<details class="menu" id="menu" open><summary class="menu-bar"><span>금융·경제 소식</span><span class="btn">메뉴</span></summary><div class="menu-body"><details class="grp"><summary>주요 경제 뉴스</summary><ul><li><a href="../index.html">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="../archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="../archive/month/2026-11.html"><span>11월</span><small>7일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>전북 경제 뉴스</summary><ul><li><a href="../jb/index.html">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="../jb/archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="../jb/month/2026-11.html"><span>11월</span><small>6일</small></a></div></details></div></details></li></ul></details><details class="grp" open><summary>채용 관련 소식</summary><ul><li><a href="../jobs/index.html">전체</a></li><li><a href="../jobs/kb.html">KB국민</a></li><li><a href="../jobs/shinhan.html">신한</a></li><li><a href="../jobs/hana.html" aria-current="page">하나</a></li><li><a href="../jobs/woori.html">우리</a></li><li><a href="../jobs/nh.html">NH농협</a></li><li><a href="../jobs/ibk.html">IBK기업</a></li><li><a href="../jobs/kakao.html">카카오뱅크</a></li><li><a href="../jobs/kbank.html">케이뱅크</a></li><li><a href="../jobs/toss.html">토스뱅크</a></li><li><a href="../jobs/jb.html">전북은행</a></li><li><a href="../jobs/kj.html">광주은행</a></li></ul></details><details class="grp grp-links"><summary>링크 모음</summary><div class="links-body"><p class="menu-links-h">전북대학교</p><div class="menu-links-list"><a href="https://www.jbnu.ac.kr/web/news/notice/sub01.do" target="_blank" rel="noopener">교내공지</a><a href="https://cbe.jbnu.ac.kr/commerce/index.do" target="_blank" rel="noopener">경상대학</a><a href="https://business.jbnu.ac.kr/business/index.do" target="_blank" rel="noopener">경영학과</a><a href="https://econo.jbnu.ac.kr/econo/index.do" target="_blank" rel="noopener">경제학과</a><a href="https://account.jbnu.ac.kr/account/index.do" target="_blank" rel="noopener">회계학과</a><a href="https://trade.jbnu.ac.kr/trade/index.do" target="_blank" rel="noopener">국제무역학과</a><a href="https://career.jbnu.ac.kr/career/index.do" target="_blank" rel="noopener">취업진로지원과</a><a href="https://fieldwork.jbnu.ac.kr/" target="_blank" rel="noopener">현장실습지원센터</a></div><p class="menu-links-h">대외활동 및 인턴</p><div class="menu-links-list"><a href="https://linkareer.com/" target="_blank" rel="noopener">링커리어</a><a href="https://www.campuspick.com/" target="_blank" rel="noopener">캠퍼스픽</a><a href="https://jasoseol.com/" target="_blank" rel="noopener">자소설닷컴</a><a href="https://www.catch.co.kr/" target="_blank" rel="noopener">캐치</a><a href="https://www.jbintern.or.kr/" target="_blank" rel="noopener">전북청년 직무인턴</a><a href="https://www.2030db.go.kr/user/youthIntern/selectYouthInternList.do" target="_blank" rel="noopener">청년인재DB</a><a href="https://www.work24.go.kr/" target="_blank" rel="noopener">고용24</a></div></div></details><div class="menu-links"><p class="menu-links-h">전북대학교</p><div class="menu-links-list"><a href="https://www.jbnu.ac.kr/web/news/notice/sub01.do" target="_blank" rel="noopener">교내공지</a><a href="https://cbe.jbnu.ac.kr/commerce/index.do" target="_blank" rel="noopener">경상대학</a><a href="https://business.jbnu.ac.kr/business/index.do" target="_blank" rel="noopener">경영학과</a><a href="https://econo.jbnu.ac.kr/econo/index.do" target="_blank" rel="noopener">경제학과</a><a href="https://account.jbnu.ac.kr/account/index.do" target="_blank" rel="noopener">회계학과</a><a href="https://trade.jbnu.ac.kr/trade/index.do" target="_blank" rel="noopener">국제무역학과</a><a href="https://career.jbnu.ac.kr/career/index.do" target="_blank" rel="noopener">취업진로지원과</a><a href="https://fieldwork.jbnu.ac.kr/" target="_blank" rel="noopener">현장실습지원센터</a></div><p class="menu-links-h">대외활동 및 인턴</p><div class="menu-links-list"><a href="https://linkareer.com/" target="_blank" rel="noopener">링커리어</a><a href="https://www.campuspick.com/" target="_blank" rel="noopener">캠퍼스픽</a><a href="https://jasoseol.com/" target="_blank" rel="noopener">자소설닷컴</a><a href="https://www.catch.co.kr/" target="_blank" rel="noopener">캐치</a><a href="https://www.jbintern.or.kr/" target="_blank" rel="noopener">전북청년 직무인턴</a><a href="https://www.2030db.go.kr/user/youthIntern/selectYouthInternList.do" target="_blank" rel="noopener">청년인재DB</a><a href="https://www.work24.go.kr/" target="_blank" rel="noopener">고용24</a></div></div></div></details>
     </aside>
     <div class="wrap">
       <header class="head">
@@ -233,7 +239,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
         <p class="lede">하나은행의 채용 관련 기사를 최신순으로 모았습니다.<br>제목을 누르면 원문으로 이동합니다.</p>
         <nav class="nav"></nav>
       </header>
-
+  <div class="filter" role="group" aria-label="분야 고르기"><button type="button" data-tag="" aria-pressed="true">전체</button><button type="button" data-tag="공채 공고" aria-pressed="false">공채 공고 5</button><button type="button" data-tag="전형 소식" aria-pressed="false">전형 소식 3</button><button type="button" data-tag="인턴" aria-pressed="false">인턴 1</button><button type="button" data-tag="그 밖의 채용" aria-pressed="false">그 밖의 채용 5</button></div>
       <main class="sheet">
     <div class="official"><b>공식 채용 페이지</b><a href="https://hanabank.recruiter.co.kr/career/home" target="_blank" rel="noopener">채용 사이트</a></div>
     <h2 class="month">2026년 11월</h2>
@@ -246,6 +252,42 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
       <ul>
         <li data-tags="전형 소식"><a href="https://news.google.com/rss/articles/CBMikwJBVV95cUxOOWpjaFdHTEE4cWM4THZDZjE3eUdOT3dMeDFNd1VzVFNhZkJIT3RZS2FxSUtidTJDZHVKaGxvTkcxMXZxcTNmekkzLVhKNm05TmFsbHdKOUNlTk9XbzVXQlFQb1FfS0Q3N2tBZWI2SVIzZkoyUDlMQ0kzZnRZQVlISG1kWUJVSVBUeW5qaklhbm90YVBSNnM3T1NvQU5lOF9oa2l5TmE2OXlETHFFWlN2ZXlHdy1FTXdtY1lOVDBhdzR4N0pYM0VpVmhuc245ODhmT1NjMmwwLThUaks1VkhfRTVsUzBJOHpGU1dCUDI1eDU5RmlUY3haSWtnNktzVDlRQ1JCZmpsV0dJWEJJNEN2S3ZISQ?oc=5" target="_blank" rel="noopener">하나은행 면접 후기, BEI·PT·최종 면접 질문</a> <span class="jobs-meta">잡플래닛</span> <span class="chip-tag">전형 소식</span></li>
       </ul></section>
+    <h2 class="month">2026년 9월</h2>
+    <section class="day"><h3>2026.09.16 (수)</h3>
+      <ul>
+        <li data-tags="전형 소식"><a href="https://news.google.com/rss/articles/CBMi3wJBVV95cUxOREFIbkJtZWZjX3hzNkNWSmhQQi12Um1uNnVxWE9yam0zZjBxQTBOdVdpeXhHS2d4NHplZnZvdEwzUTNJQ0JmNlJjQ1g5bU96c3JOZE5RYWhidmtGd0pwY3I3anlCVzZZR3FJZFByendOamN2TlctWTJLOVNSRU5aSXpHYTkwNUUxS01nby0xYXpfTTFfbi1ZZGtfSzhmb1BpZU1EdlJyd1pzaEJXd3JjRDhUQU9kdUp4VENsUnBuYzFQS1E3V2FSMTJRRHVGOVlPRURvRU5GejNhdTV2MEZMRDdDakdJS2VmYlkxZlJMd05OS3hSNDE0TVRnbjlHYklNTlFBNnVlYW5rUFl2QjFFNXNLNjA3eDVUOEN1ZllHMWx6ak1PVFNDLXJKQ184bWlxaDAxQTVETjVBQnRoS040V005UFp2bUNpN3pCWHh1enRBZkpzc1JrbFJwcm9jYWc?oc=5" target="_blank" rel="noopener">하나은행 채용, 자소서·인재상·필기시험 후기·연봉은?</a> <span class="jobs-meta">잡플래닛</span> <span class="chip-tag">전형 소식</span></li>
+      </ul></section>
+    <section class="day"><h3>2026.09.14 (월)</h3>
+      <ul>
+        <li data-tags="공채 공고"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BTGE1SUhoTUVQdjVEZFBoS2ZoWEJYRGNNTFBFc1BMSm5nVkhFUnV4UXRoNjNiRklpWm80SlNvX29fcXlRaEhTRTRINkxlUQ?oc=5" target="_blank" rel="noopener">하나은행, 하반기 신입 230명 채용…“지역 살리고 전문성 키운다”</a> <span class="jobs-meta">www.dt.co.kr</span> <span class="chip-tag">공채 공고</span></li>
+        <li data-tags="공채 공고"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jMHVucUpTYnZIWG5mVjVmT3h6SWhaZnFKYmkxZ04xeW1hX0ZNTDFIdFRaWDVWVzNBMHlTc3hqZFF3aDZnaE16T3VCd0VvSlJMaTdJT2JjdWxsMEVESzhRR9IBeEFVX3lxTE9pRF9sSDk0WWVZcEM0LTJER1dGZGl1d0drVTBveWN0dGh4VW5VWVlFLWxndXI4bFExUmRCZjBKNWtwQl8zYmIyTHRCMGw5cHBJMFRXcUpuVnJYZ1FOYzYzY29ycWljazZFdUNJQ1g5M2ZvVWEwRWdGTg?oc=5" target="_blank" rel="noopener">하나은행, 하반기 230명 채용…청라 이전에 &#x27;인천 상생채용&#x27; 신설</a> <span class="jobs-meta">뉴시스</span> <span class="chip-tag">공채 공고</span></li>
+        <li data-tags="공채 공고"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFB0bDk4Q2VGcnRQQ2pLUjRYMVBLX0VnZE9WYXpDVkpZa0JrZmlwSEFVNWJzcFhaYXlYWUtWNFZlOWRzdU5DREFvYnVPT3VWZG1mNVFkdXlUOGlDV3RxQUZBVFR0eDFrdEVselEw?oc=5" target="_blank" rel="noopener">하나은행, 2026년 하반기 공채 착수… 총 230여 명 규모 채용</a> <span class="jobs-meta">서울뉴스통신</span> <span class="chip-tag">공채 공고</span></li>
+        <li data-tags="그 밖의 채용"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE0ySE1aTTY1clFadkhLbGt1VGlLRUhQZVM3Z0UzTVk5NWlQN1JlVy1uSXhMMk01VC1SZHZBMDJoZVlkc2pPcnZiajlFV1hXTmxkQlYzcC1jVGU?oc=5" target="_blank" rel="noopener">하나은행 2026 하반기 신입 채용 소식 기대가 됩니다</a> <span class="jobs-meta">서플 뉴스</span> <span class="chip-tag">그 밖의 채용</span></li>
+      </ul></section>
+    <section class="day"><h3>2026.09.10 (목)</h3>
+      <ul>
+        <li data-tags="공채 공고"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9MUk5ENkpTQm94VnZRbGlueWZPTi1IWWJzeTRvT2N4LUhwc0dtRGhRci1VZGt2ekVBbU9mVUo3bVVreXJCTUkzdzhQOHBEakVUSmZhNGxtbnJGMndMdkNiU0pCTGtJUjFGZ0ZXZkxRSdIBc0FVX3lxTE1GQmJzYU91TUJXend0TUlUTmNEV3VkZ3o2ZmxjdWM2RlBqbEN2S2VaSElQTnN6enowUmdZR1lEaFdWYVh4YklGZkJfRlZDNWpfZ0k0ZXRMOURyM1N5Y3RFRlZvZVFLNG5JZFFqU1RXZ090LUU?oc=5" target="_blank" rel="noopener">하나은행, 충청 금융인재 만났다…신입행원 채용설명회 성황리 개최</a> <span class="jobs-meta">대전일보</span> <span class="chip-tag">공채 공고</span></li>
+        <li data-tags="그 밖의 채용"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PQ0p0RHpxMkdlQkJJTGptU1p5dzNwS2ExVmh5aGVFN3FGOWpQanl0RFRQbndEYVZhVTFIQ3piX09QNHlMeTBPaTh4eVZnLVNfeTFXNmpGRGNUQU9vcmlKNU5HOUM?oc=5" target="_blank" rel="noopener">하나은행 충청하나그룹, 채용설명회 성료... 지역 금융전문가 우수인재 발굴</a> <span class="jobs-meta">중도일보</span> <span class="chip-tag">그 밖의 채용</span></li>
+      </ul></section>
+    <section class="day"><h3>2026.09.09 (수)</h3>
+      <ul>
+        <li data-tags="그 밖의 채용"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9zTE1YSTFxUmRZTFNVTzN3eFBBbkEzM2tnX0dudzA3Nk1kSHRuS0I0SDludjZ1NWpQbVRlSFc0QzF2X3BsYkpZZGFYUWRycENhUzR1TVkxNVVDNTlMSzJnOUk5LVF6dWRyS0Fv?oc=5" target="_blank" rel="noopener">4대 은행, 직원 수·채용 동반 감소…하나은행만 인력 유지</a> <span class="jobs-meta">CEO스코어데일리</span> <span class="chip-tag">그 밖의 채용</span></li>
+      </ul></section>
+    <section class="day"><h3>2026.09.01 (화)</h3>
+      <ul>
+        <li data-tags="그 밖의 채용"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5JZ0V2UkZxRW9ORkRUMDloSVp5VzNoUFB2S09NT0haa05PSzlya3BrUkNUN0RTMHhlWmJ3a2s0ZnVMZ3pWX28yNFkyX0M1azl6bVBVdzZ3WWNOeEtpdjBoT25OUk9Cb3AxbHdlX3hR?oc=5" target="_blank" rel="noopener">하나은행, 충청 청년 대상 채용설명회…내달 4일까지 신청</a> <span class="jobs-meta">충청투데이</span> <span class="chip-tag">그 밖의 채용</span></li>
+      </ul></section>
+    <h2 class="month">2026년 8월</h2>
+    <section class="day"><h3>2026.08.31 (월)</h3>
+      <ul>
+        <li data-tags="그 밖의 채용"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1vNGxXTzJPaUswQUxxR2ZfV2xFcS1lNzI5MkRBeGRuLTRWOERaelFEeklhY01MTUNwNE5DOTU3MUdVYzJ1dTN1WXdZMTh2djdmaTZ5NWFfb3k0OGpJWnAtNFpzNlpPX0pKcERqZlVDSdIBc0FVX3lxTE9kX21fNkRGby1UU3VNQko0b0YxR0NxY1lZTzFsTjlNc1RDQ2M4MS1ENVlmYjBJb0NNRHZCS0Z5ZGVsano4M1ZlekZTRzNjTjBhR1BsaVkyS0hwaHFVcV9BcUdoeUxFVkZUYmRfRzFJQ3p0ZWc?oc=5" target="_blank" rel="noopener">하나은행 충청하나그룹, 지역 청년 금융인재 찾는다…9일 채용설명회</a> <span class="jobs-meta">대전일보</span> <span class="chip-tag">그 밖의 채용</span></li>
+        <li data-tags="공채 공고"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tT2NEV1htcHA2VWdYMjVwR3VmaTNLTEpUSTVYdkdJd1oyMVFHaWx1dTdfM0dwZkR6d25hVnl3TzVlcTNiVmxkeTdIUFhIUEFZRjVVb09uM3FsdUpWLWpPRzJlbEU?oc=5" target="_blank" rel="noopener">하나은행 충청하나그룹, 9월 9일 &#x27;신입행원 채용설명회&#x27; 연다</a> <span class="jobs-meta">중도일보</span> <span class="chip-tag">공채 공고</span></li>
+      </ul></section>
+    <h2 class="month">2026년 6월</h2>
+    <section class="day"><h3>2026.06.05 (금)</h3>
+      <ul>
+        <li data-tags="인턴"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE00MlpfbkZmTDUwSm5fSzJZSHRzNlhuZVg1R2xkS09kdGVkQUc4MXB3Y0pfVW9nQkUwQ25KeFFLdEZZdURvbElGSVJkMFl2bmRiT3pkNWFmYnJFbG_SAWBBVV95cUxNQ0xmR25tZlRzeTM3aDV4UkYxNHlQZ3Z2QUJmblIwWTJ2NlM0Y3NseXdpMDdGMEtmenh0OHdXTjBxS0lvYU0tUEtiV1Z1a3lJOG9qVlJ0eEkyR2FHWERfTVI?oc=5" target="_blank" rel="noopener">[게시판] 하나은행, 채용연계형·체험형 인턴 모집</a> <span class="jobs-meta">연합뉴스</span> <span class="chip-tag">인턴</span></li>
+      </ul></section>
     <p class="empty empty-filter" hidden>이 분류의 소식이 없습니다.</p>
       </main>
       <p class="foot">기사의 저작권은 각 언론사에 있으며, 이 페이지는 제목과 원문 링크만 보여 줍니다. 채용 일정과 자격은 반드시 은행의 공식 채용 페이지 공고로 확인하세요. 기사는 자동으로 검색해 분류하므로 빠지거나 잘못 분류된 것이 있을 수 있고, 특정 은행과 관계없는 개인 학습용 페이지입니다.</p>
@@ -253,6 +295,39 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   </div>
 </div>
 <script>
+(function () {
+  var bar = document.querySelector(".filter");
+  if (!bar) return;
+  function apply(tag) {
+    document.querySelectorAll(".day li").forEach(function (li) {
+      var tags = (li.getAttribute("data-tags") || "").split("|");
+      li.hidden = tag !== "" && tags.indexOf(tag) < 0;
+    });
+    var nodes = document.querySelectorAll(".sheet > .month, .sheet > .day");
+    var visibleAfter = false;
+    for (var i = nodes.length - 1; i >= 0; i--) {
+      var n = nodes[i];
+      if (n.classList.contains("day")) {
+        var any = n.querySelector("li:not([hidden])") !== null;
+        n.hidden = !any;
+        if (any) visibleAfter = true;
+      } else {
+        n.hidden = !visibleAfter;
+        visibleAfter = false;
+      }
+    }
+    var empty = document.querySelector(".empty-filter");
+    if (empty) empty.hidden = !!document.querySelector(".day:not([hidden])");
+    bar.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-tag") === tag));
+    });
+  }
+  bar.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (b) apply(b.getAttribute("data-tag"));
+  });
+})();
+</script><script>
 (function () {
   var menu = document.getElementById("menu");
   if (!menu) return;

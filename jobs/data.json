@@ -1,6 +1,102 @@
 {
- "updated": "2026-11-30T16:09:07.038859+09:00",
+ "updated": "2026-11-30T17:04:03.982320+09:00",
  "articles": [
+  {
+   "bank": "hana",
+   "title": "[게시판] 하나은행, 채용연계형·체험형 인턴 모집",
+   "press": "연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00MlpfbkZmTDUwSm5fSzJZSHRzNlhuZVg1R2xkS09kdGVkQUc4MXB3Y0pfVW9nQkUwQ25KeFFLdEZZdURvbElGSVJkMFl2bmRiT3pkNWFmYnJFbG_SAWBBVV95cUxNQ0xmR25tZlRzeTM3aDV4UkYxNHlQZ3Z2QUJmblIwWTJ2NlM0Y3NseXdpMDdGMEtmenh0OHdXTjBxS0lvYU0tUEtiV1Z1a3lJOG9qVlJ0eEkyR2FHWERfTVI?oc=5",
+   "date": "2026-06-05",
+   "kind": "인턴"
+  },
+  {
+   "bank": "hana",
+   "title": "하나은행 충청하나그룹, 9월 9일 '신입행원 채용설명회' 연다",
+   "press": "중도일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tT2NEV1htcHA2VWdYMjVwR3VmaTNLTEpUSTVYdkdJd1oyMVFHaWx1dTdfM0dwZkR6d25hVnl3TzVlcTNiVmxkeTdIUFhIUEFZRjVVb09uM3FsdUpWLWpPRzJlbEU?oc=5",
+   "date": "2026-08-31",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "hana",
+   "title": "하나은행 충청하나그룹, 지역 청년 금융인재 찾는다…9일 채용설명회",
+   "press": "대전일보",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vNGxXTzJPaUswQUxxR2ZfV2xFcS1lNzI5MkRBeGRuLTRWOERaelFEeklhY01MTUNwNE5DOTU3MUdVYzJ1dTN1WXdZMTh2djdmaTZ5NWFfb3k0OGpJWnAtNFpzNlpPX0pKcERqZlVDSdIBc0FVX3lxTE9kX21fNkRGby1UU3VNQko0b0YxR0NxY1lZTzFsTjlNc1RDQ2M4MS1ENVlmYjBJb0NNRHZCS0Z5ZGVsano4M1ZlekZTRzNjTjBhR1BsaVkyS0hwaHFVcV9BcUdoeUxFVkZUYmRfRzFJQ3p0ZWc?oc=5",
+   "date": "2026-08-31",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "hana",
+   "title": "하나은행, 충청 청년 대상 채용설명회…내달 4일까지 신청",
+   "press": "충청투데이",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JZ0V2UkZxRW9ORkRUMDloSVp5VzNoUFB2S09NT0haa05PSzlya3BrUkNUN0RTMHhlWmJ3a2s0ZnVMZ3pWX28yNFkyX0M1azl6bVBVdzZ3WWNOeEtpdjBoT25OUk9Cb3AxbHdlX3hR?oc=5",
+   "date": "2026-09-01",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "hana",
+   "title": "4대 은행, 직원 수·채용 동반 감소…하나은행만 인력 유지",
+   "press": "CEO스코어데일리",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zTE1YSTFxUmRZTFNVTzN3eFBBbkEzM2tnX0dudzA3Nk1kSHRuS0I0SDludjZ1NWpQbVRlSFc0QzF2X3BsYkpZZGFYUWRycENhUzR1TVkxNVVDNTlMSzJnOUk5LVF6dWRyS0Fv?oc=5",
+   "date": "2026-09-09",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "hana",
+   "title": "하나은행 충청하나그룹, 채용설명회 성료... 지역 금융전문가 우수인재 발굴",
+   "press": "중도일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PQ0p0RHpxMkdlQkJJTGptU1p5dzNwS2ExVmh5aGVFN3FGOWpQanl0RFRQbndEYVZhVTFIQ3piX09QNHlMeTBPaTh4eVZnLVNfeTFXNmpGRGNUQU9vcmlKNU5HOUM?oc=5",
+   "date": "2026-09-10",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "hana",
+   "title": "하나은행, 충청 금융인재 만났다…신입행원 채용설명회 성황리 개최",
+   "press": "대전일보",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MUk5ENkpTQm94VnZRbGlueWZPTi1IWWJzeTRvT2N4LUhwc0dtRGhRci1VZGt2ekVBbU9mVUo3bVVreXJCTUkzdzhQOHBEakVUSmZhNGxtbnJGMndMdkNiU0pCTGtJUjFGZ0ZXZkxRSdIBc0FVX3lxTE1GQmJzYU91TUJXend0TUlUTmNEV3VkZ3o2ZmxjdWM2RlBqbEN2S2VaSElQTnN6enowUmdZR1lEaFdWYVh4YklGZkJfRlZDNWpfZ0k0ZXRMOURyM1N5Y3RFRlZvZVFLNG5JZFFqU1RXZ090LUU?oc=5",
+   "date": "2026-09-10",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "hana",
+   "title": "하나은행 2026 하반기 신입 채용 소식 기대가 됩니다",
+   "press": "서플 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0ySE1aTTY1clFadkhLbGt1VGlLRUhQZVM3Z0UzTVk5NWlQN1JlVy1uSXhMMk01VC1SZHZBMDJoZVlkc2pPcnZiajlFV1hXTmxkQlYzcC1jVGU?oc=5",
+   "date": "2026-09-14",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "hana",
+   "title": "하나은행, 2026년 하반기 공채 착수… 총 230여 명 규모 채용",
+   "press": "서울뉴스통신",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0bDk4Q2VGcnRQQ2pLUjRYMVBLX0VnZE9WYXpDVkpZa0JrZmlwSEFVNWJzcFhaYXlYWUtWNFZlOWRzdU5DREFvYnVPT3VWZG1mNVFkdXlUOGlDV3RxQUZBVFR0eDFrdEVselEw?oc=5",
+   "date": "2026-09-14",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "hana",
+   "title": "하나은행, 하반기 230명 채용…청라 이전에 '인천 상생채용' 신설",
+   "press": "뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jMHVucUpTYnZIWG5mVjVmT3h6SWhaZnFKYmkxZ04xeW1hX0ZNTDFIdFRaWDVWVzNBMHlTc3hqZFF3aDZnaE16T3VCd0VvSlJMaTdJT2JjdWxsMEVESzhRR9IBeEFVX3lxTE9pRF9sSDk0WWVZcEM0LTJER1dGZGl1d0drVTBveWN0dGh4VW5VWVlFLWxndXI4bFExUmRCZjBKNWtwQl8zYmIyTHRCMGw5cHBJMFRXcUpuVnJYZ1FOYzYzY29ycWljazZFdUNJQ1g5M2ZvVWEwRWdGTg?oc=5",
+   "date": "2026-09-14",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "hana",
+   "title": "하나은행, 하반기 신입 230명 채용…“지역 살리고 전문성 키운다”",
+   "press": "www.dt.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BTGE1SUhoTUVQdjVEZFBoS2ZoWEJYRGNNTFBFc1BMSm5nVkhFUnV4UXRoNjNiRklpWm80SlNvX29fcXlRaEhTRTRINkxlUQ?oc=5",
+   "date": "2026-09-14",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "hana",
+   "title": "하나은행 채용, 자소서·인재상·필기시험 후기·연봉은?",
+   "press": "잡플래닛",
+   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOREFIbkJtZWZjX3hzNkNWSmhQQi12Um1uNnVxWE9yam0zZjBxQTBOdVdpeXhHS2d4NHplZnZvdEwzUTNJQ0JmNlJjQ1g5bU96c3JOZE5RYWhidmtGd0pwY3I3anlCVzZZR3FJZFByendOamN2TlctWTJLOVNSRU5aSXpHYTkwNUUxS01nby0xYXpfTTFfbi1ZZGtfSzhmb1BpZU1EdlJyd1pzaEJXd3JjRDhUQU9kdUp4VENsUnBuYzFQS1E3V2FSMTJRRHVGOVlPRURvRU5GejNhdTV2MEZMRDdDakdJS2VmYlkxZlJMd05OS3hSNDE0TVRnbjlHYklNTlFBNnVlYW5rUFl2QjFFNXNLNjA3eDVUOEN1ZllHMWx6ak1PVFNDLXJKQ184bWlxaDAxQTVETjVBQnRoS040V005UFp2bUNpN3pCWHh1enRBZkpzc1JrbFJwcm9jYWc?oc=5",
+   "date": "2026-09-16",
+   "kind": "전형 소식"
+  },
   {
    "bank": "hana",
    "title": "하나은행 면접 후기, BEI·PT·최종 면접 질문",
@@ -18,6 +114,246 @@
    "kind": "전형 소식"
   },
   {
+   "bank": "ibk",
+   "title": "장민영號 기업은행, 인력 채용·기보 협력 강화···TCB 선봉 '굳히기' [은행권 기술금융 점검②]",
+   "press": "한국금융신문",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93cXhaaFBLVzVVSV92Y2FrS1RrZGJHbUg1Y3k1bDlWYm42Q2lkWWlQU3N5SlRYdTZ4Z2ZzRkFaVDVXQVg0R2dhNENWQmNuYkdCY1pmVk5UN0FCNzQ0OEcyQ3J4T1dJRlRSNzlDNmJWajRodmhBVGZwOFRycXM?oc=5",
+   "date": "2026-06-29",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "ibk",
+   "title": "'30세 미만 채용 확대' IBK기업은행...총인건비 규제에 발목",
+   "press": "뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QU0lqcml5andjbXVLeC1MZ2NZUklzTVVoUkxuWlBuNVhwcEJhRVVCUDV4UmpoQXlZNGpFZndSX3o3X0JMUlFQNjZtd2FDLWFNbV81bV8ycHdjd055?oc=5",
+   "date": "2026-06-30",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "ibk",
+   "title": "IBK기업은행,전국과 해외 근무 신입직원 175명 채용",
+   "press": "메트로세종",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hWnl4VUlaZGtNR0UwS1hqV0FaZFJKOXJCT3pPTXJXbXcxc29xcGVSSGpxcHEtdHZocGh3MXRESHdPblFQekVVbTdyaWtFNl9kRzZwWWNEQjEwb3hlMWlrcDc2clItUGpzSU0w0gFvQVVfeXFMTUw0MndLZ01ncDdXNXB3VVNsaVFKNkF2RXgweE80MXhrZm9OUmVScjdYYU5ld042MFd1OWtDN0l6N2tvcmY2QWkzYVVrdDFZN1RjOTc2alQ0U0dESEl0YWFPNXFzQ2FuZzJPMDF3SWU4?oc=5",
+   "date": "2026-08-28",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "ibk",
+   "title": "IBK기업은행, 2026년 하반기 신입 행원 175명 채용",
+   "press": "동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwdHoyZVRoaU9PV29TaEs3TWxjRV95N0xfcUtxZ2xzcHNzMnNIR0VRUTlKVXIyUWtqSnhXVVVQSDdfeU1CNldHZmF0cWlKejVyNGlzUHRMY0JXUkxjRnBMM0hRaWlLcGtKOHppXzA1V0pYWkRvNHfSAWZBVV95cUxNYzRRTmp1dUJaaDdpNXYxV2dQUHd2SmFES0JMLTBMd0t6MzBOS3ZLSjZxT2NoRnVEcF8tN1FiYlhhTndoTDUzZlJfRG5CWHh5V0tYYjNuWHd6VDFmWkVrNXg1T0EtZ0E?oc=5",
+   "date": "2026-08-31",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "ibk",
+   "title": "IBK기업은행, 올해 신입행원 335명 뽑는다…하반기 175명 공채",
+   "press": "리드경제",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rejl3cjRXWHV6dVI0Y2hCdzU5X3V1YzBkYURITFJZV2FhRkFhV04xajh4cFpZTVpiVjRieGhUUmNyNzcxT29rRHhEUzA1STJ5dDhwYzJJNmN1cmpWYVVXbUJNYTVobGEzTy1mak5zOA?oc=5",
+   "date": "2026-08-31",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "ibk",
+   "title": "[채용] IBK기업은행, 2026년 하반기 175명 공개채용..청년인턴 10월말 예정",
+   "press": "인사이드비나",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KRFMyeHczVFZLVkZRUU9hLWVraURqcW0xTmt6b2RDbk9IcDNjTDloeFV5QVRwVWN1SVk1UXVhUF9qRldRbVdkUEQ3Wk9Wb2w1cDJuWjRrdnpobTdOeXBGMW8weFRWczJvRFZUZQ?oc=5",
+   "date": "2026-08-31",
+   "kind": "인턴"
+  },
+  {
+   "bank": "ibk",
+   "title": "기업은행, 하반기 신입행원 175명 채용…내달 14일까지 서류접수 - 머니투데이",
+   "press": "머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pNnN5MlhxcjNfc2wyX1ZqNFVLd0ludEtaRWtlUkFEaFY3ZkxiUHZybHg5WFJLdGI4eTBGU2JQSWNXVGFBUUlmbXRoNDNubVZZRm5SREtJcUVjbG40enFiZEl0U01yUWh5d0s00gFwQVVfeXFMTjRTYUlUck1HQXktWXJhb0tlNXZCUHhIZ2ZVMVcyQjhpWTFrQTJhQ2d2RjVMUF9nMC1vQmFSUEFVWlc2R3oxT2UySzFaNFJiU3NiaTh6V1NIdU13ZXRCSEtYa3FIQ0V0T0NCclZZS2lhSA?oc=5",
+   "date": "2026-08-31",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "ibk",
+   "title": "[현장] 장민영號 기업은행, 신입행원이 합격 노하우 전수…첫 통합설명회로 채용 접점 확대 [은행권 채용 전략]",
+   "press": "한국금융신문",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EQVlYMmJxYmswZ2xqSFQzdE9zN25JTFA3Q1hqZmljMG80VVk0VE5VWVdsODJyNWFBVDAtTTlQN0NvZ2l3Z1dOU19aOUg1VXM5N2w2U0E5RDZsOF8yZ0xYNUk4U1NncDB0bW55RTI5QnBMZlhQVmtqUTdTWjY?oc=5",
+   "date": "2026-09-01",
+   "kind": "전형 소식"
+  },
+  {
+   "bank": "ibk",
+   "title": "2026 하반기 IBK기업은행 채용, 기업은행 NCS 합격 좌우할 ‘금융 특화 유형’ 대비법은?",
+   "press": "피앤피뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rYUtIS0tmX1dQVXBSekJlUVlJTlBodmVGQ19UNnE0cjJVZ19aZm50TmxvMFVXQmkzTzdXTG1SQXROcW5nelBkWFlXMjdDRFdyU3BWQVE4emxyR0ZWV1E?oc=5",
+   "date": "2026-09-03",
+   "kind": "전형 소식"
+  },
+  {
+   "bank": "ibk",
+   "title": "IBK기업은행, 디지털·IT·금융 전문인재 15명 하반기 수시채용",
+   "press": "글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS1RDNDZpTWhQN0xQNF9lb0xmTUMzOVplQTNsdjl3Qmt3NUV3Sk9GbHlacjR2Z08yMVJBcWExcGVjb2hZMm5oNEJKTzJqSmVrb09EeExfOFdFNmNHblhOcG1HUVZWZTZFMmNXR25VMUFObUZxZmZwTVcxbzIydXNNbnVZZ1Y?oc=5",
+   "date": "2026-09-07",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "ibk",
+   "title": "IBK기업은행, 하반기 정규직 15명 수시채용 실시",
+   "press": "Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdmx4TXZhWTNDNlI1U0VLYVlBWF9KeEVFVjdxejczRU1zM2FqUkp4MWtNQ2ptSlE3MmRoUVJIOEZpazAxSDBYWnVMMXlhR2d5dVhjWEZPTHBIVEFNMVE5b3F5YUEzQV9vNU9RMVZTU0E3OGNOVjJia3FobDJzcFREV9IBlAFBVV95cUxPaFN2bHRYUHpvRVFrX1BfRTRUTl9md3didzRsN2VBR3B6bEk3empvY1AxallYVkluaEdrWXJ1QVVNWHA5eGdFZW1Nd1JQYm9iekhSeUJqRkNxMWxEQV9vY2lDSHliQ3NTX2V4ekZqYkIzVWwzd3Z6WG8tRmEtaDZkdWlubE95UXlHbUU3Z1RUc3dSYUwx?oc=5",
+   "date": "2026-09-07",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "ibk",
+   "title": "[대한민국 굿잡스] IBK기업은행, 핵심 사업 이끌 '맞춤형 인재' 수시채용",
+   "press": "뉴스락",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRG05Q2JId0tlMU5HeDJYWkpqeTJhenB3OEdCd050dHF5SDA5dmJYeVRYUXFPT1RzRzZiVC0yLXNYMl83MmVZT1Fzb2xtZm5NWWZlanF4amFUNkh2b05SQzRLdVpKWWJJeF9DMA?oc=5",
+   "date": "2026-09-07",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "ibk",
+   "title": "기업은행, 정규직 15명 수시채용…각 분야별 채용 인원 보니",
+   "press": "이코노미스트",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vZ0VXZTJIUjM1dHlva0hucDRhVC1tdTVxVDYyZllGM1VFZWUzVXZhUElMNFVPOExjZTh6Y3pkS2hqRlFCdnhVRUxSdEhqczlDZlphamNycHB3enF4WkRLVHVn?oc=5",
+   "date": "2026-09-07",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "ibk",
+   "title": "삼성·IBK기업은행 外 하반기 채용시장, 대규모 공채부터 실무형 인재 발굴까지",
+   "press": "데일리팝",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYZWtBWS0zS3BNLWJNUDYxRXpWMUI3WVIybWFWWTA0TEdOVVd4OENRZ2tNZ2lYYlBTUUxxVXRTODNSYmxmakxTZ3VKWGR2eU8xY3dkamFRNFZkUkFKNEhRZzZPVm1icGJra0E?oc=5",
+   "date": "2026-09-07",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "ibk",
+   "title": "삼성전자∙삼성물산 등 삼성그룹 19사 공채, 기업은행 하반기 수시채용 _ 일자리 정보",
+   "press": "자투리경제",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJMlVyTnhFTDQ0TU1NbWluLTFOSHJNZERQTW4wSnl5Q012ek9OcVNkd0JnTEtmZlBpUndzVXBxT3BwRW5HcjY4WEJmNm9uN3E1b1VYalFfc1Z3X190V0pJenNUXzh6Zw?oc=5",
+   "date": "2026-09-07",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "ibk",
+   "title": "기업은행, 2026년 하반기 정규직 수시 채용…21일까지 지원받아",
+   "press": "비즈월드",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51U3VmN1NyZjR5Yk9COUZTbmlRZ2J5V1dJc0hwbzE5N1JMYkRRbkVQbmRjcVdoZVN0dVFkOUVpM29td1EwajZZQlhheEtZZU1fR1EzVm1uTGZTb09MVVlNMUN0bHRsaTY5TFE?oc=5",
+   "date": "2026-09-08",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "ibk",
+   "title": "\"면접부터 채용상담까지\"…기업은행, 대전시와 ‘일자리박람회’ 개최",
+   "press": "더트래커",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CSDJZejAxQVVnZ2FXcGY1SC1Gck9Gd2x5NzYyelJhS3FPcW1tNnRob2RMNXdDOWV2bmpQdjFJaHV3cHNmMjFQWDlDZjFBYzA2SHYyVUZrYlc?oc=5",
+   "date": "2026-10-13",
+   "kind": "전형 소식"
+  },
+  {
+   "bank": "ibk",
+   "title": "IBK기업은행, 대전서 AI·바이오·반도체 인재 채용 지원…60여 개 기업 참여",
+   "press": "리드경제",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mSTc3M1JmYm5DOEUteFAwRU5ZMDAwR2FhZ0hhbG05WVBfajNCUlF3eFdUTS1NakpJakRhZ2NiUnNoMnJKU29KeTN3d3N4Vl9QbnpzZWlwOTZRdGtCTkRrbXJRLWgzNURqZG1XMEExd1o?oc=5",
+   "date": "2026-10-13",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "ibk",
+   "title": "IBK기업은행, 스포츠ESG 이어 지역 채용 지원... 대전 일자리박람회 개최",
+   "press": "STN SPORTS",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CRWktcGRpT3JFYlVMUnJZbmRSVmJTa044REFERkpqeV9Sd1JVci1tYWpuMEF4V3Q5MkFqb05lV3lneGdMQmZzazJzeDd6bk5PX3hEalFjQmlXNzZCVkxSbW9yTWRHNllBTG5NQ3FZTQ?oc=5",
+   "date": "2026-10-13",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "ibk",
+   "title": "[오늘의 금융권 채용정보] IBK기업은행, 2027년 동계 체험형 청년인턴 390명 채용",
+   "press": "아웃소싱타임스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mdDEwQWotUDZTeVN5Yzc1MXB5UFhVSGpMSXdNckd5a2xvRkYxQUtQZ1MzbXozTkN2V1BaaU9NSnVCSDNaa09tSWY2bkI1QXY5ZzJRRkU5a0JvS3VxbkNsTS1uWWNlbzN1U1VvN2t2S3VZZw?oc=5",
+   "date": "2026-11-02",
+   "kind": "인턴"
+  },
+  {
+   "bank": "ibk",
+   "title": "IBK기업은행 동계 인턴 390명 선발…금융일반·디지털 직무 경험",
+   "press": "잡포스트",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84YVZoYVNYdGJhaDN3bVRMamwzNGxnWDZPMzg2ZjYtTUx4NFRJODdYQjBOTE51YkpEVWcxT3psWDZnaWZlU0RnMW9iN2JQQXdFd1pCZDk0NFgxc0JGMU5mcXFZMHJyblNtMTVDZGx30gFyQVVfeXFMT2RTSUtIV05IeEk5dXM2akx5SEJJbGtmd2E2ZkNWR0plN0QyajNjaERIbGdMRG1hSVVUeGRVUEV6LXhwXzBwaDJhemRTRUVrcUFsZ29HQmZ2UVQwSHdRVVJkaGZNVHdkSWJSMmd5NHpXemtR?oc=5",
+   "date": "2026-11-03",
+   "kind": "인턴"
+  },
+  {
+   "bank": "ibk",
+   "title": "[IBK기업은행] 2026년 하반기 2차 시간선택제 준정규직(장애·보훈) 채용 (~11/18 13시)",
+   "press": "에이블뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11MFFYSzNWdWEwTkRjNFJkb1hQOTBTeDBqYTA4bUlNazB3Rm1kXzN2QkNmNk1xM0c3U3ZtZmJIc1JfcHJuTEd5UG9weXVTU1hPLWtwN0NKQWo3bkxHZENTbnJlWDFUNm50a2pzUDRfT3V0WXc?oc=5",
+   "date": "2026-11-09",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "jb",
+   "title": "전주대 새온·전북은행 서포터즈 ‘전진난만’, 효자다리 일대 환경정화",
+   "press": "전북도민일보",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQXBwTVBPSWF2QUR4RkhnVVhIVVptckVwYURsVlNZUnBEeG5kQ3RJRkxWVm1QYTJSamZWUkRIWVpyS2pqazREVGgxSHBGZ0JoenItTEhSU3Znb040dTctSUNBa0pNRmFLYngxOE9Zbk1qOVBYenowWVlnQ1dmUG1McmQ0eVpNTnM?oc=5",
+   "date": "2026-06-14",
+   "kind": "서포터즈"
+  },
+  {
+   "bank": "jb",
+   "title": "JB금융 전북은행, 신입행원 정식 임용…지역인재 채용 비중 70%",
+   "press": "한국금융경제신문",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCS3VBTEMyUVJPLUUwRUo1VHIwZ3RQNjkwNnRJdnY3NEpRaEtzQlF2bk9kenUyRzRySFJWcXJJdk8xc3Q5dXpyLWxoNG8xLUxUaW5ZR0JEcXVZZmoyMWtLNVhycGJGbGhYcFFkUtIBcEFVX3lxTE1UV3NXWk03dF9Cb0xPMjJXMU1qTnhUMEN2dkowcldybTdzYlNKOWduNFNzNjVuQUplX3dVQzM3cGNZMHdXWEJ1OW9kLS1sYkF3NEk3Tjlpd1h5Sk8yZ3l5Vlp3dUZYb0QxdzVQY2l3bU0?oc=5",
+   "date": "2026-07-02",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "jb",
+   "title": "전북은행 신입행원 20명 정식 임용 AI 금융 이끌 인재로 첫발",
+   "press": "전북제일신문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uOUN1dGxkTF8yYjY0aHAwU0w2Wmk2dXNPZS13NS1iNFpzclIwTk84eGVqSVFfcDd1QXRueXRnRHdHZGVIU21Ud1lVRXB2UTdzMk9Gb1p4WkhiTWhxX2ZXZzJyS1BHQm9RRlE?oc=5",
+   "date": "2026-07-02",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "jb",
+   "title": "전북은행, 2026년 대학생 서포터즈 6기 해단식 개최",
+   "press": "투데이안",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkZlh0VnRtQ292YU0xeTl4a1pPOV9YRzV6UVAxTlhGRnpoanhySVNnRmlySU1ZU1F1Q0ZDUE9XSmFoa2ItcUExdF9zWnh2QUREMk1pOGxMLU81Z2xELXhJVFZNakZoQkd1dGc?oc=5",
+   "date": "2026-08-24",
+   "kind": "서포터즈"
+  },
+  {
+   "bank": "jb",
+   "title": "\"채용 인원 70% 지역인재로\"…전북은행, 'UB' 중심 신입행원 공채 18일부터 접수",
+   "press": "프레시안",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LSm9BRGRNU21LclJaTUltQWJnQUpvdEh0a3V6dEtEQkdlNThpZGFZdzZxOE9ZMTFtajF2VV85Wm5RMEJ0TWQ3ZmZRM0xOaGxzTzNBcTBlWWtnQVZhR09rQUVaRVlMTzNDUmRF?oc=5",
+   "date": "2026-09-18",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "jb",
+   "title": "전북은행, 2026년 신입행원 공개채용 실시",
+   "press": "전북투데이",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mVmFIb3hIUlRwWE4yYnE4RGFIZkdXY09mTkRtM2FBcVhQZDdja3FxQ1FfSkhHRTNLa0tVbWRWRzJ6TW8wUEVUdW9pYXZmOEd4S3V6enpxeE1qcDV6Zm00eWI2dXU2Zw?oc=5",
+   "date": "2026-09-18",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "kakao",
+   "title": "현직 PM이 분석한, 카카오뱅크 AI 서비스 기획 인턴",
+   "press": "브런치",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhRFFoMlFUazFLUEx1YVFTSEpZWXJsSkVEbEt3Zk9UNUdmWDh6cVZUN0xCRUk0Zlp6OXR0RkhZWXRNaVdYQ3JTVw?oc=5",
+   "date": "2026-08-15",
+   "kind": "인턴"
+  },
+  {
+   "bank": "kakao",
+   "title": "보험·카드업계, 스타트업 239곳 육성·2026 신입공채 실시·‘카카오뱅크 착붙 신한카드’ 출시",
+   "press": "여성소비자신문",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9faEdsUW1nOWNiYm02Sno1WWF0YTY4ZlZtNzBDRTV3WUktRzhkLXJvZ3NpajhPQmZIdGpuNzFWWEpRMlFqcE1BdTc4RVlGSm5DR0F2UlZWcUVwMjVLdDhCeDExMVItQQ?oc=5",
+   "date": "2026-08-21",
+   "kind": "공채 공고"
+  },
+  {
    "bank": "kakao",
    "title": "현직 PM이 분석한, 카카오뱅크 인증 플랫폼 기획 인턴",
    "press": "브런치",
@@ -32,6 +368,118 @@
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hUm1hLXRDYjFsaUhTdm1GaG1hbUgxcFlyQzQ3U2dxX1lOcjVvSUhrc0xQQjZKMDFFZHVEakJGVzVXMkZsU2tEZQ?oc=5",
    "date": "2026-11-20",
    "kind": "인턴"
+  },
+  {
+   "bank": "kb",
+   "title": "\"공채 지원시 서류전형 면제\"…국민은행, 체험형 인턴 모집 - 머니투데이",
+   "press": "머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zTVM4QjFUcGVxSDlSdzRsbDF2WVlRNzJzZkpyU1lDRzdwVzR4RFRscm9MYlBiZDJuMFFrVHFUbVFJSWRjY1J6bGwySUFwM1RIWTB2WUdDZTR5M1o4SnFlbFRTSjZIaG1Rb1lN0gFwQVVfeXFMTUhPbmtyR2dFLThid2ZlOWkxbGNYX1o4ZmNIODZKWWJfV3E5MlRmamVXMVVYWTkyRi1YMTlkclQ0SlhvYlk5aDlPbEhrSzNDa0dFWEptbTVWNFpVZldURk43Nm1lYnByUXZOQ0hqdThkSQ?oc=5",
+   "date": "2026-06-16",
+   "kind": "인턴"
+  },
+  {
+   "bank": "kb",
+   "title": "KB국민은행, 2026 하계 체험형 인턴 모집...24일까지 디지털·IT·AI 3개 부문",
+   "press": "레디앙",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4OUdxQ3NiTUZnUk1FcE4wb3ZDd2YtbmdFV213OXRRb2FCY05QOG9wZk14Q0haaWVCMlNXUFJzWmwyMkw2a1hTNXVncVp3M1hHMnpUTVRpSmFCbGZDVjVtT0tVcXAzRXlD?oc=5",
+   "date": "2026-06-16",
+   "kind": "인턴"
+  },
+  {
+   "bank": "kb",
+   "title": "국민은행, ‘KB 글로벌 스타 서포터즈’ 모집",
+   "press": "BI KOREA",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0ZFNPWFNjRjBlOE1DRTVsc2E1T0dIYUFYV3VhNjdSdzJlVXFPNGZ4UkZ6cjhDTldsYjFPRXVjOW5Rc3JVWDhWWTZ3dkpLSXFxTW1aSXR4b3U5aXNmY3B0bE1uWjYxZw?oc=5",
+   "date": "2026-07-16",
+   "kind": "서포터즈"
+  },
+  {
+   "bank": "kb",
+   "title": "KB국민은행 'KB 글로벌스타 서포터즈' 출범, 11개 국가 외국인 고객 참여",
+   "press": "비즈니스포스트",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02TTNIZWNWZmtyWm94cmhra2wtTTFtQVF2LTlxcEppYnJfSGhPUl9wZFptSWtlWTN5MnFsdHRnUUlpb1l2VTZIUVZvY3NCdmRhS2hUaXRGckdodkROXzctWUh1b01kazJmWTFlOEItaGVCdDA?oc=5",
+   "date": "2026-08-23",
+   "kind": "서포터즈"
+  },
+  {
+   "bank": "kb",
+   "title": "[금융로드] “278만 외국인 잡아라” KB국민은행, ‘Global Star 서포터즈’ 첫 출범",
+   "press": "뉴스로드",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9selM0VmZhSVZjYTN4Zk1qNllNRDFlay1xVDlkd1pRUmgxWlpfSm9STmR0WkhWaldzTU5DNWJRUndIU3luMjhydWhlTGZqX19BaDZkZlRtZUpZY3lEd3FQekxjX0xSZXQ5cWdN0gFvQVVfeXFMTUhoNHV4YVZOLW92bzJIQnpBV1VVNDNCTzNRN0tFVHhkQ2RsaFJ2Wk1laVpZLTBmZ2Q2aVo0MEpTUkxZUldha3RUTkQ2QTRaZTFFVEJXdDZQcDBFXzJ5cmE2bElZekRBSWxaaVB3VjZr?oc=5",
+   "date": "2026-08-23",
+   "kind": "서포터즈"
+  },
+  {
+   "bank": "kb",
+   "title": "국민은행, ‘KB 글로벌 스타 서포터즈’ 발대식",
+   "press": "BI KOREA",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zanhwMUFHUXFIaEp5SUpSNlVHTlVBcHpGS0ZTaU1DU3pUaDFZVVdLaWdMU0pYQUNLYy1XdGVFalhCYkdDdzRYTzNGUEpCUnA1NGxPc29vZjBPZDVMSjFfZXNGWGt6UQ?oc=5",
+   "date": "2026-08-23",
+   "kind": "서포터즈"
+  },
+  {
+   "bank": "kb",
+   "title": "\"AI·플랫폼 인재 영입\"…KB국민은행, 하반기 180명 채용 문 열어",
+   "press": "글로벌에픽",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WYUxDdDZzVC0td1Atc0lPcVBZNlMzZEVXRFVTRXhNVFdodjY0Y05UZkFpVTVwVE1Wb2pIUEdkVTJieS1UQmFmV0dOS0dzaVpBMXdNNE0xM3ZkaGo1Nl9JaUJkWGJieVlDVllvM2xELVZqV1JjS0tzd0RxYkw?oc=5",
+   "date": "2026-09-01",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "kb",
+   "title": "KB국민은행, 2026년 하반기 신입·경력직 180여 명 채용",
+   "press": "라이센스뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hdUUwSGRHcWZnTkZzSTM5WVl1ZC1zQWVkQ2l5bHNNbEJjYk5ZUy0wR1VGU09XUzI2eTYycEhCSklpR2QtMXJJam1NeVd0cW5QdEViVm5xV21aNnM3NEZzZ2I4UXlTYW5wVkpJ?oc=5",
+   "date": "2026-09-01",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "kb",
+   "title": "KB국민은행, AI·ICT·ESG 등 6개 부문 신입채용…경력직도 20여명",
+   "press": "포춘코리아",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRWp6d1NMRjVYV3Ewak5NM2JpUnFnZmpSaVJWYmlVSm1ScUd0cXROTE93dDJVVG5oYWlVSHhETGJHUUJqckQ3Y0pudkdaNFlubWZ4ZlBKY0gxMlEzajNKR1Brd2FhTm0yTnBhU2JNNHRQd9IBdkFVX3lxTE91VExmS2M5X1E2a2R4Yjh5WE5sTnliUzZHN2pUTUI1Y2R5RWo5Zi15bWQxWXJ5dW9ZYm1nTGdpM2lsemZ2eGd0aTcxRkw3WGdBSUVpZ1Z4REgydUMtcGsyRWEtWUFQakotNVlPM0FOSkZLVkdqckE?oc=5",
+   "date": "2026-09-01",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "kb",
+   "title": "KB국민은행, 올 하반기 180여명 신규·경력 채용",
+   "press": "지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zRGlyVE80ZFFDZml6YjJPTEVYb2JyUTJvOUVXME5SWndhbzNWOGhXaWlFQVFIYmZ5NnpwTG1RcmtPSnNLanV5RGVPdXdEYTFHNjZ0SXZB?oc=5",
+   "date": "2026-09-01",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "kb",
+   "title": "KB국민은행, 하반기 신입행원 및 경력직 채용...총 180명 규모",
+   "press": "조세일보",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuYjF2dHB6SnVUejdPckEzX2tWMGlkUk5vNlFQM3ZrRzNNUFJLUi1mV19QMlVuQkhUM09jbkpvTzRGU2I2V2FlTTN2bUxnYXJWN204QnF4M1N6U3ZRX1pv?oc=5",
+   "date": "2026-09-01",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "kb",
+   "title": "국민은행, 신입행원·경력직원 180명 채용…9일까지 - 머니투데이",
+   "press": "머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FTkJwWjlkdjlLOVg1R0xWaXpnZWdSRmR1QnVVZE9ZU1ZScTBXeEdMOXlIYklNQmMzVWhXa2kyT3JMVWlvRHlFem94UmFLV2NLd1dzU2JNemNyU1hJQ1pSRk5mbDlNeGxJQkVj0gFwQVVfeXFMTzZzVU5sUzEyam5HVHFlRTZPU2NYeHlpTDZ4a0JWUmFTSFA4ZktyOGx6RmFZVy0waUQ4eEsyYTVDb1N4Qk5qZzZhZTFfcFBUNk5PZzh2cnBxQ0hQUnpCd1l0cGItYTEwVU9Nb1I1X05pcw?oc=5",
+   "date": "2026-09-01",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "kb",
+   "title": "채용부터 평가·조직까지..KB국민은행, AI로 '일하는 방식' 판 바꿨다",
+   "press": "한국정경신문",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44NzhnaG5OOU9xR29kNE02bEFqanF4ODNKS1NBOXI0b0tTblNYUzR0TWRnaEFRUENoYmtNQW1XOUJJejdpLWd2NzlLbVRGOE9sblE?oc=5",
+   "date": "2026-09-08",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "kb",
+   "title": "이환주號 국민은행, 채용부터 배치까지 ‘직무형 은행’ 전환…PB·RM·AI 특화 모델 [은행원의 진화]",
+   "press": "한국금융신문",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XSklyUlBDVWE0RGRfU0MwaVJjTENjMWJoaFdxMjRiVFV4MXNOQXI3VWZNT3lmNW9HaVB3bnRNUjZqVzdsT1dEMnYxVW1ta3YyY01hTTI5SEIwektwZVFzWHYzUHEwNjhOTUk0Ui0wT1oyRzg2cVFFZ3J1Ujk?oc=5",
+   "date": "2026-09-15",
+   "kind": "그 밖의 채용"
   },
   {
    "bank": "kb",
@@ -99,6 +547,14 @@
   },
   {
    "bank": "kbank",
+   "title": "BC카드・현대카드, ‘유니온페이 QR 서포터즈’ 운영・‘케이뱅크 BUSINESS 카드’ 공개",
+   "press": "한국증권신문",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyRlJrS0JuLXA0V2d4YXhBUVA4eGlIQjJBU0tnNThURXRKcF95OXc3UHlvbEZBdVZ6SjF5ZUFjeVE0S2dOZHZhQ2VNSVA0dndRUFJKUWZMZG5HQzJFRUJIS2FvTG92dWF1WmVDSg?oc=5",
+   "date": "2026-07-14",
+   "kind": "서포터즈"
+  },
+  {
+   "bank": "kbank",
    "title": "\"AI 인재 찾는다\" 케이뱅크, 채용연계형 인턴 모집",
    "press": "파이낸셜뉴스",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50UVpRNjFCNXFvUDhidkpBdjhVWEEwX09Ld3NCTW9KQzYwdFZvU3dnTlo5QzQ3OHA5UmxyR1FYR1hpRmdKUDAtYV9rWWRtX05YX0JuTDNDTUxQUQ?oc=5",
@@ -128,6 +584,118 @@
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12MS1DR09UY1ZmUThyeXpWNDVYRXRyZDdXWlpoTEdtdmt6a1FUenJzVlRmak5YMEVrVEFJWXJRNWphOUFyS3VCZg?oc=5",
    "date": "2026-10-23",
    "kind": "인턴"
+  },
+  {
+   "bank": "kj",
+   "title": "‘지역인재 77%’ 광주은행 신입행원 26명, 정식 은행원으로 힘찬 새출발",
+   "press": "서울경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEcERJTUtWQ1dLNFlSNWdWSkxSendUQlhtd3pudzVyalZ3RmlDeENBLWg0cHlKUUt5UXItOEF1RFZ6bWQ0UU9HX2kxMGlObm1MWGfSAVNBVV95cUxQdTkzYWlxU29Ka0l2NFBCdDBDa3gzNURvWVRPQXpRWWFiWV9BcHEtaENhTm9xbnJ6UjZpOVl1WlRnOUptSXEzbjVYNkQ1N0dELWh6aw?oc=5",
+   "date": "2026-07-03",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "kj",
+   "title": "정일선 광주은행장, 신입행원 26명에 사령장 수여…“실패 두려워하지 않는 패기 가질 것” 당부",
+   "press": "광주일등뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aMUNCNk95SlVrTGRKT2RaeHhnQnotdGVSOXZWSGlSWlNLODF6SHFDdHFqVHlhRmE3YmpTdldGQTZub3VFNUFHMkxjVTBLay1kdTVpTVhaTTU0QlhjLTN6VmZ4TUxrelnSAWtBVV95cUxPZV9Cc0FxWlBxM2FrakJYSzlNMXRlbVZ5bTZYeWI4VUs1VWNKdk9ubkZhNWVWWUdHWV9GeXpYaVVHVlJLcWFlR21LQlJpRzc0dFFyV2t6aWZmYVljdVRGU3ZUdUM1eDBnTXo3cw?oc=5",
+   "date": "2026-07-03",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "nh",
+   "title": "NH농협은행, 채용연계형 인턴직원 채용 진행",
+   "press": "백세시대",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8ybWI4VDQ4aFp5bGZhaV9GcXJ1OVBvbmdMeklEMXAxMFA1MzNfbGp0THNpRFJoZXJPUzdIUmlEeFd4Q28wOHN1aC1wdTVKM2F1VWJnSUFyZmlfNWFzQ3JOVC1UdmxvM1lGRWc?oc=5",
+   "date": "2026-08-03",
+   "kind": "인턴"
+  },
+  {
+   "bank": "nh",
+   "title": "(단독)농협은행, 부분 블라인드 채용 전환…지원서에 학교·학점 기재",
+   "press": "뉴스토마토",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JNHZQamV2bFJYeDYxa25Tazhwa2tXby1LdEwybHF1bHd5S0wwZ1hRRzI4VVhzcmhrRS0tUm1mME1EM3FNbXItRjZnNENBdmNLV1BpNFNrWWZJdXZfdFpaNw?oc=5",
+   "date": "2026-08-20",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "nh",
+   "title": "NH농협은행, 120명 5급 신규채용",
+   "press": "문화일보",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wSmF4cDRMWTFwVHdkWHdOX3pTX0MzeFAtNkJJaV8wRlk5U1JXakhlVkwtaEU5T21LdHY4QlVEWEhpa3I3M0hHX0hmSFdrOG5V?oc=5",
+   "date": "2026-09-04",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "nh",
+   "title": "NH농협은행, 2026년도 5급 신규직원 120여명 채용",
+   "press": "경제타임스",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wMDA2T0ZhS3BtU2pCTWRScEl0bXgtVzB1VkxfalNsd0o1Vloza2Jlb0VtQ2tCRjZBUWdKQWhjTENfdjRLTk02X0FuQWt5WHZIOVhn?oc=5",
+   "date": "2026-09-04",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "nh",
+   "title": "NH농협은행, 5급 신입 120명 뽑는다…AI·보안 인재 강화",
+   "press": "뉴스퀘스트",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zUEczMFdha2xIVUdMa3B3WUI5anp6MzBUUWxFRUd6bWpRdmhNSWZXQ3hIX0RjaWVaUk15R0x3VWQtVXVlZElNV21nQ1c2N1UxcWdJd1U2QUJBNFdQRm1YdGFhaGE4cTB2V29POXVmUQ?oc=5",
+   "date": "2026-09-04",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "nh",
+   "title": "NH농협은행·GS리테일 外 하반기 인재 확보전 착수…'AI·현장 역량' 강화 맞춤형 채용 활발",
+   "press": "데일리팝",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mVFlCZ2NkNEVGdU1LTHVUd0NoN2R0ZGcwVVJFeEpFQThaQlRXLUQ1UW5XU0Y2R2RkY3F1M0Z5TWtzX3l1V3lhM1BzTHJyRjRKQWt2Z0ltQW5pb3RKYm02NW1GNVpyNU5qNFE?oc=5",
+   "date": "2026-09-05",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "nh",
+   "title": "농협은행, 120여명 신규 채용…17일까지 접수",
+   "press": "농민신문",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GM0dlNHJiMWQyRWdwbHdkdjk0eWNLUkFCaGJRMjgzQ2dhZmtrVWhPcHVsNndEUjAyQkpDTE9QaXZXRTQyemt3eEhkR2VpclJXd01LWFNrUHB2Zw?oc=5",
+   "date": "2026-09-07",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "nh",
+   "title": "NH농협은행, 장애인 재택근무 ‘말벗상담원’ 20명 채용",
+   "press": "이코리아",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDcENmaVY1a0NXRllQQ25sdXZtcHgxaWJvS3ZqSWp4OU9kdFgtanVWM2lYeUJ6X0FlbzlKUWpQZ3JYTjh5dUd5elJGWldIYURFQTg4eUN3NlRSVFhSUFNWTEoyNW5mbmNzOTVPOHR0UQ?oc=5",
+   "date": "2026-09-08",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "nh",
+   "title": "NH농협은행, 장애인 재택근무 ‘말벗상담원’ 채용",
+   "press": "팝콘뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sUE1Xa2dJSmFGZXFqSTBNRWZMS05Vc0JEOUdCS3RITmhwbFkwSTdtaHdMdWNVMjlvVmJCN3ZTTWZWYVhjdHU3dnZFWTZmdzRBcW5QUlhqMEhxTmhCWGR1Ti1JcklzY0FHTE01QXZn0gFyQVVfeXFMUElETjM2UV95RENWWE9kNEt0Q1RkSmhZZlNZbGFITFMzZTZkRnZ5Q2tRUjlyY2dqajh1NDdWTVdMNVZnWnAzbHJERVNKc28wRncwUFpra1YzVk1RNUVHVDBzRTJUNlYxWkhqYjVCdGlxVjhn?oc=5",
+   "date": "2026-09-08",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "nh",
+   "title": "농협은행, ‘말벗상담원’ 20명 신규 채용…직무교육 진행",
+   "press": "서울경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oLWxqQ0VCdGZ2N3FLUFBPZGxmUXo1S1Ztd2dhUWJ0Vmw1djZ1emFOWm9zbXRLUWlRWTk3ZFVmQ0JLenBIVWEwVjh6Z0VKaHhabEwyVmFtc0ljS0E2NzRWQkNwU1Q?oc=5",
+   "date": "2026-09-09",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "nh",
+   "title": "NH농협은행 5급 채용 120여 명, 9월 17일 마감 지원조건은?",
+   "press": "창원특례신문",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01MDNxU1RmMExrTjloQlNEYTJQc1c1Vy11STZhU2lyTzYzV2ZFWFdRTlVGUzdDaFQ5Tkdod0dsbDdQT21lTDd0cXhxMVU0TjJFUHZmdjl4ZzhKaWFRSlJDVmI5RDdmWVHSAWtBVV95cUxPUkd6eEV1QnRFTlJZQkdWQWdNbXFFNHgwNnpxeHdDM01nWFp6a1dpWEhhR2xQYTgtSVhvN2YtYVpJX3FmYTFyV2d6b2tpTlo1eUpMR05oQ2R4Qko5VWhBaTI5bzhJVDlBNWFrbw?oc=5",
+   "date": "2026-09-15",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "nh",
+   "title": "[24하 NH농협은행 6급 채용] 최종합격 자소서 일부",
+   "press": "브런치",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FQ3kxN0pvaGdibk13NHYyUmtMSWV0N1RsV19mWVBYLWIwLXlxd0R5bUc4ZGsyRXhENG5yOVFFeEg4VC0yUWNsekYzWWJxUQ?oc=5",
+   "date": "2026-09-27",
+   "kind": "전형 소식"
   },
   {
    "bank": "nh",
@@ -187,6 +755,110 @@
   },
   {
    "bank": "shinhan",
+   "title": "'채용' 넘어 '육성'…신한은행, 미래 금융인재 키운다",
+   "press": "스트레이트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tYmZvSjVreHdITm1vYi1hTFhxb2g3M2hIQVlkb3B2SlJ3OXZaaWJUc25mRndqQlBsQzRIeFJ6LVRPMlVER2M2anAwcFAzZ1RueTZuMmc3M2lzZExoMU9YQjM3MkFLVnhBZnBnYVYzNHplMEHSAXdBVV95cUxNQUJXZHI2QjJ3SHdKMHZFVUc4V2pfNmMyOXFoOXdoUkJZeUMxNndVZjNDMUdkbFQwRXFVdmVlZ0pkNVFtYTZLdXZCaFlGTjZnT3Fzam9faG1WX0NCWEVzSWpRa0dlajNBVXNYdzFCZWprV3lPZTIxZw?oc=5",
+   "date": "2026-06-15",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "shinhan",
+   "title": "“단순 잡무 인턴은 가라”… 신한은행, 공채 프리패스 걸린 ‘영업 현장형’ 청년인턴 채용",
+   "press": "스마트경제",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fXzRDeS0zOV9vaTRmaW5OMGJHUzhaOGRkLTA1ZWw4M2xPWTlNd2NpYS1XaURMS1pETHVubWpid2hmdm04SjlHemEycGdVcjBUYTNHYWw3LXN1cEh6Z0FRMXZPdDBMd3h6ay02c2ZlSQ?oc=5",
+   "date": "2026-06-15",
+   "kind": "인턴"
+  },
+  {
+   "bank": "shinhan",
+   "title": "신한은행, '하계 체험형 청년 인턴' 50명 모집 시작",
+   "press": "뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LXzFUZnE5UGg0OTFDTmV4dDNxQkp6NjFKa0d0UDhMMXVPNEpkZHJ1UWgtM0ZwdHZLRlVQYnhHajBIdnlWZ1pEajdMd3p0VTBSX19iSjZ1NXE4M1Zl?oc=5",
+   "date": "2026-06-15",
+   "kind": "인턴"
+  },
+  {
+   "bank": "shinhan",
+   "title": "신한은행, 2026년 하계 체험형 청년인턴 채용 실시",
+   "press": "디지털비즈온",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jNk5wdzVrOWNua1gtVWtoWTR5c0xQRExWS2wxUUhtTFdrQnBzdUV2bFhvWUdNV2VaTUc0ZTVHM1VSdmdFR3otUTVYSnI0aTVONmV2ckNXc0ZUTk4yS0ZDQXRROHJfV3YwOHRUMUpSajXSAXRBVV95cUxNaWZnQlhOQVI5c2ZnbmJIUFhmLUs5eGRpUFhzWnN2TktXbzVCWnJ0R3lRNG5KMFpoVHlNZHFSUGtDd3RkM3NKVWVhOTVJQjZPWlJBSHdWRTBaNE8wOEVZQzNZdXRHUUJZVnl0aGVwMGNfVXZxdg?oc=5",
+   "date": "2026-06-15",
+   "kind": "인턴"
+  },
+  {
+   "bank": "shinhan",
+   "title": "신한은행, 발달장애인 음악단 ‘신한 SOL레미오’ 연주자 추가 채용-그룹사 뉴스",
+   "press": "신한금융그룹",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xa3pndHlxcGNZWXpkRDJhekg3a3k1SE5QZ0FJTXdRTWphTlhMd0E3MHp6TzV6MmxNeGE0SVZFbTVsTUNKMzltSHcxWGlQdUpYRDE5eG1ycjFQeUFiY3dNbUxxUEZKekU?oc=5",
+   "date": "2026-08-27",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "shinhan",
+   "title": "\"서류 스펙 대신 직무 적합성 본다\"…신한은행, 채용 체계 개편",
+   "press": "글로벌에픽",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBidWtDMkViWmZMNE01UkNROF9BejNhTUJNSTFHaVBTTFo1ZG01SnZta2dJOEc0S09fZmozaHN1ODkzc3IzUnp3eHk1MXQ1MzFzYzRLR2xXS3hzVzhaTnIxY3hzNVYyc19wS2Nia0FCakNKQTd4MVJKNzViNA?oc=5",
+   "date": "2026-09-09",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "shinhan",
+   "title": "\"자소서 대신 영상면접 \" 신한은행, 신입행원 공개 채용방식 혁신",
+   "press": "아시아에이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yV09PUUxqUEVIZGVHWlRtRTh0eExuWmVSVjhvLTNlUnR6anpKaTJUTWhGaHpDVWUtRnhXYWZSendwZGltN0VtZXJicHQ3REJEZzQ1dUdLUE0tMUxyU0pObUJsR2RTal8xYlHSAW5BVV95cUxQb0J6UkZwMlJIcF9IcFp4R29GQWMtMHowSEt4RGlFNV8wUFp5T285MThjZWh0WFhzQXZpcGplRFZRckFyWXN1UVZwWE41V0dJX2dZUVZOZDJkekRLY3pIZ0VhVF9rODhmc0JOUTJKZw?oc=5",
+   "date": "2026-09-09",
+   "kind": "전형 소식"
+  },
+  {
+   "bank": "shinhan",
+   "title": "[JOB] 신한은행, 하반기 신입행원 130여명 채용…‘자소서 폐지·AI 면접’ 도입",
+   "press": "나눔경제뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1neUo3cFF5Mi1lNm1TNlFCcUZUdjdzb2VCaG44d0VQWXJNUXJQNFBqM3lHM2lxMmJobVpWelZja0s1NWV3MDBHc2ZWbG1tRXc4QzNHSzV6Q1ExaG5HU2NHNU8yTGhvSFpXOWRXMQ?oc=5",
+   "date": "2026-09-09",
+   "kind": "전형 소식"
+  },
+  {
+   "bank": "shinhan",
+   "title": "[게시판] 신한은행 하반기 신입행원 등 130여명 채용",
+   "press": "연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EZDJySTNzcWVFSm10WDNYdF93ZmZSTU1xNGxmOEJfNTlWU2p0RmFzRkpLOEhMY3EwdGFUMWkyaGtCU3NjaVB6ek5nM2tkb3c3MHJTeFBNeXFsNmPSAWBBVV95cUxOblVjdFVSYkpwX1dCaXI1Q2oxNG1Gd1lIbGdWSHhXQUExQ3RXaUxWLVMtc0J2eXVTZkU1WmhoN3N1b2pQczlZY3pWR2ZxSEhPczB3RTdiNm9TRl9sTG1yWnA?oc=5",
+   "date": "2026-09-09",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "shinhan",
+   "title": "신한은행, 하반기 신입행원 공개채용...AI 협업면접으로 역량 검증",
+   "press": "청년일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lQW5saG1UTEV5RDRPbGNXMkxCV0dMYVdLcVBzTG1FVi1vaUI2VTN4eVVESTJvR0lCeExZeTNseVBpZ2NyeUdVd2QxdldydjVqeDl6eGZmNGRaZEZRaEdjQ0h2Um1JVHM?oc=5",
+   "date": "2026-09-09",
+   "kind": "전형 소식"
+  },
+  {
+   "bank": "shinhan",
+   "title": "자소서 없애고 영상 인터뷰…신한은행, 신입행원 130명 뽑는다",
+   "press": "www.dt.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pSUd5Q09YazRfOHF4MU44YV9TY3lHNm0yY3AzOEpMZGQwdEhCb2MzUEpqLXIwUEFidWY5ZkVaZ1cydDgtLTZNOW1wQTNzUQ?oc=5",
+   "date": "2026-09-09",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "shinhan",
+   "title": "은행권 취준생 주목...신한은행, 2026년 하반기 신입행원 뽑는다",
+   "press": "위키트리",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yQlhCOUR5SF9qY3hfbFIzODdrWDhUUmxmaXBvcGQtajlPaHdfNzk2anlScEppaXlEOGozTmgzai1zQVJrRlJUV2FoUlZVSk9VTE9vRnh3?oc=5",
+   "date": "2026-09-10",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "shinhan",
+   "title": "신한은행, 자소서 없앤 채용... 은행권 '조용한 실험'",
+   "press": "프레스맨",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwU2xJVFlCUDdOaW1WQ1M4cWhManVIVXd2XzdxMnBleTd1ZG9TUE8tVlVMemhiM1FvM05sR3ViUU8yMnVLbUZ6Mk5NSWxVNV9tV0ZKdmk1enRxRnlkd2ppVWFhMkVHQlBXX2c?oc=5",
+   "date": "2026-09-22",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "shinhan",
    "title": "[현장:서울시 중장년 일자리박람회 2026①] 현장서 1차 면접, 합격자는 추가 면접…KT CS, 현대그린푸드, 신한은행 등 눈길",
    "press": "뉴스투데이",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44ZFdseVUtMWlPdmx0S2VvdnVCQW1FR05EQnBpSzVDOGNVWWZkdm9KSzdIYVphVmRFTkxTcTN0NUVnUWRGNmNEcy1IOC1LQ0g4QkJ0ZFdwWEZGV24wc3c?oc=5",
@@ -200,6 +872,102 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xY3JGaEFpSFZlR3FLWEhqaVdBc1g0a3psX01mUlZRSW1GaUo3Q3BKdllDbWh1ZUhzRHBFNEQ3Rnl4TEU5OUFPNDFMY3NWb0FrV1M3ajc5SUdEa2hyRTZveHBB?oc=5",
    "date": "2026-11-12",
    "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "toss",
+   "title": "[카드] 토스뱅크, 서버 디벨로퍼 채용연계형 인턴십 모집",
+   "press": "프라임경제",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JeXU3YmJ3N3F0c0RKazc0SGlvZC1uUlFnUEpzR3ZmdFJ2NnJ5WWtaR2FWMUtvXzFVcURQbWh0Y3JhZlZ0U2gzNmM4YThuX1JseV8wMGlfakhSRllXRzBFME1FWVJTS0tyVnJMaGdQaGF0QQ?oc=5",
+   "date": "2026-08-04",
+   "kind": "인턴"
+  },
+  {
+   "bank": "toss",
+   "title": "토스뱅크, 개발자 채용연계형 인턴 모집…우수 인재 정규직 전환 기회",
+   "press": "브릿지경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91TUlpdWdwa0pNT2o1dHZuYTRoTkFsbGtGRzlFVjVJd3RwbjRSYXgtSk05UkVENWFCLWctSkxrdTVSbERFOUJUcks0WU5aaTFzUUx1cVdjV3hzZw?oc=5",
+   "date": "2026-08-04",
+   "kind": "인턴"
+  },
+  {
+   "bank": "toss",
+   "title": "토스뱅크, 서버 개발 인재 충원… 채용연계형 인턴 두 자릿수 선발",
+   "press": "글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVkgxRzIyLUtHUm1rYWI0b25XdXZVeGlfdXp4SldFLWZna3htU2NyYlZJMUJsR2pJbXZDZ0RoSHhTTFZITzZhbmtQandEVHZCWVZpRjNOUE41eW9VdEZWSWJ5cFdncDFmQzZjTWs0b1FFRlVvdFltdTZwMEFvVWQ4ZEY2Z3Y?oc=5",
+   "date": "2026-08-04",
+   "kind": "인턴"
+  },
+  {
+   "bank": "toss",
+   "title": "[8월 12일 고용24 채용정보] 경기테크노파크·기아·토스뱅크·뉴메코·한국항로표지기술원",
+   "press": "뉴스투데이",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UNTBvWlRqRHY2V1JiYmRpV1lTTW1TQ1BZZWd3cy1iQkhuaFdodHQtbkhfS3dDczB0RGludDdhX0pMWkwtYU9xNjIzbGpOSVBYSGpnZDU2bXEzOFEtZHc?oc=5",
+   "date": "2026-08-12",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "woori",
+   "title": "[JOB리포트] 우리은행 신입행원 합격 전략은?…현직자 인터뷰 보면 나온다",
+   "press": "뉴스투데이",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2bHNhRXE1aEI1cFIwTl9Ub3lMRkxjRk4zNl9DbEZNRTVKNjlSZUlZZWVkVjl3SEdPbHR3V0xVXzRucGJHRUMyeXVaOHIzYXFuTzJVNGltNFdFeFU?oc=5",
+   "date": "2026-06-04",
+   "kind": "전형 소식"
+  },
+  {
+   "bank": "woori",
+   "title": "'범용 은행원' 넘어 전문직으로…우리은행, 하반기 신입채용 시작",
+   "press": "https://www.ppss.kr/",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ycTlNTy1iRDVucUc5ai1NWUZVZkp2NHFVV1Q4cnlNMnc3TDBtRUZGbGlqZmpVRGJJNnB0c0dxLXdPYTFiTG9XYTVUNm9FdlAxNVpKSVUxUVRkc2FYVmRHUmc5bXk?oc=5",
+   "date": "2026-08-27",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "woori",
+   "title": "변호사·회계사도 신입행원으로···우리은행 채용 확대",
+   "press": "더리포트",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tUkY5QnZla2FJNkJaQ00yTUktT3ZvNzJRVmwyTUhmdTk5SG1BbTNJMDhaUC1wbWR4OGV1YVBieW1FT1lodktqOUx0SG40NFVGb0FtUW85THVGbXM2TUwydm9BODVtLTBMS0Ixa2h3?oc=5",
+   "date": "2026-08-27",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "woori",
+   "title": "우리은행, 27일부터 2026년 하반기 신입 행원 채용",
+   "press": "동아일보",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZMmhMVHZTdG43cnAxSXptYk1ReU5acDRkMnFCaUgySDN0XzU5UVJ6ak1aTDJLcWh5UTdQb2NPdG1zb1NUMkFBMC1PV3d1aTNCb0lORGo5OVUyazBzNklPWTFjazd5aDdiYk56Rm41NVV4V2JjMUHSAWZBVV95cUxQWUtlZnJDODY5blhheDYzTmlFMERPRG5QdlNSRHdGWWIyQWtsTm1mVFU2anMtdE9WLWlTZDM5N1R1UG85Vk1HQ3VJNURxbEdiSUtfV1Z5TXdOZnFhY25mc2FvekV6aUE?oc=5",
+   "date": "2026-08-27",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "woori",
+   "title": "우리은행, 하반기 신입행원 채용...7개 부문 선발",
+   "press": "조세일보",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fQlVDV2M1UVRqTVNDQUJvemJHMnZycnhRT3BiUzlOeE1lbmV4ekZPT2RzOFlqUUFqZ0NyMnN1b3hSZWkwU2owSmJXb3A5bWVVdkRWSEhCNlc0UDVKWWxR?oc=5",
+   "date": "2026-08-27",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "woori",
+   "title": "좁아진 은행 채용문…우리은행 ‘두 자릿수’로 축소",
+   "press": "뉴스토마토",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaZnM5WWVKRk9wZ212MldwQUg2MDZFazBuZDRRTEQweW80ejZ1aDYzSGNiMm1HM2xCaVR5OVRiUVZTZjZReWhEVUtQSno4ZVFxbmV4a2w0QjhFbGstbzRCbw?oc=5",
+   "date": "2026-08-30",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "woori",
+   "title": "우리은행 채용, 자소서 작성법·AI역량검사 후기",
+   "press": "잡플래닛",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQdWdrZi1ZX1NNUVYzRWdTX0YzRXNyY0FPd3RhNWJXZ1dEZ0hzZ0FPQ2I0M0ZYTkhoSUlJQ09wY0ZZZWJMb1NBQ2wwRmk3X29IMWx4RXpPWFRaT2RFNmlVMi0waWlMVWlPVGRqN0R3aWE1azhHUkVUajR3cS1hZnZsVUltTUgtRFFleS1XWDF2RFZxMkZPdC04M2dZb0VGbzR6NjFZRUxlUGE2M05wb3ZiRGh3RVU4YWh5YkE0LVRaQzBBUjI1YkdiYkNTOGJFU3NzRk4wQ0JoLVM1cWtQSDN4amp6WHhHTEdNVmx5MklfZk5NS1NLbXQzdXF6UGxMcllZTkdNemNBUGZqalM4QnQ3QVpQNkxlSmZDZE9hREVaaVBnTGg3X3RxcXlhUVREYnR3ZTAzY2ZDdFh0SWY1?oc=5",
+   "date": "2026-09-07",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "woori",
+   "title": "우리은행 면접 질문·후기, 1박 2일 합숙면접은 어땠나",
+   "press": "잡플래닛",
+   "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxObHo0Y0ZLM0Z5RVVQejNWSktoV0NQeDNEczdVeEtWM2Z5eVJWQl9PRVJGVVBBaFB0R0piOXVKdEQ1OExQanh5R1VSWlhfUW5OcEY4enRYX013NFg0bW1tNmpWN0Y5MXpHVWRBRVZlZVE3R1VuR2t3NzU2MHo3VzhMYkpCakRUQUZ3Rk9xazJVQXludnJwWGg4LXByU2VsZVBjMEpiTlI1QkNIZ2dCR1AxUkVoX2hxb3FLYXcwZG4tS2U4MkFmRUIwaVRXMFlxUzNQbmtOWEJYQXlkRTEzWi01UGJGTmNoQmVuRk5fSzlzdXBMbnVPQXlMelZ1VkdyTndvY1QwUE5pcWFtVENZbk1CbHgyX1MzZlN2TlpmZHZwVFg4Zl91WXZoQzl5ZElaZmxsVUEtVVlZcmVyaWZkcnFXZzN4MW9NVmZ1T0l4YVpIcUw4QjhYZzRn?oc=5",
+   "date": "2026-09-23",
+   "kind": "전형 소식"
   }
  ]
 }
