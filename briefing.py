@@ -12,7 +12,9 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -63,6 +65,7 @@ JB_DIR = HERE / "jb"
 JB_ARCHIVE = JB_DIR / "archive"
 JB_MONTH = JB_DIR / "month"
 JB_NOTES = JB_DIR / "notes.txt"     # '이달의 분석'을 직접 적는 파일
+SHOW_ANALYSIS = False   # 나의 월간 분석(메뉴, 분석 페이지, 직접 쓴 글)을 보여 줄지. 다시 켜려면 True로 바꾸세요(notes.txt는 그대로 남아 있습니다).
 JB_FEEDS = {
     # 안 열리는 주소는 건너뜁니다. 로그의 [성공]/[실패] 줄로 어떤 주소가 열리는지 확인하세요.
     "전북제일신문": ["https://www.jbjnews.com/rss/allArticle.xml"],
@@ -1019,38 +1022,6 @@ body {
 .menu a[aria-current="page"] { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); font-weight: 700; }
 .menu small { font-size: 12px; font-weight: 400; color: var(--muted); }
 .menu-empty { margin: 6px 14px; font-size: 13px; color: var(--muted); }
-.mk { margin-top: 12px; background: var(--surface); border-radius: 16px; padding: 6px 8px 8px; font-size: 13px; }
-.mk > summary { list-style: none; }
-.mk > summary::-webkit-details-marker { display: none; }
-.mk-head { display: flex; justify-content: space-between; align-items: center; min-height: 34px; padding: 0 6px; font-size: 13px; font-weight: 700; color: var(--fg); cursor: pointer; }
-.mk-head::after { content: "▾"; font-size: 10px; color: var(--muted); font-weight: 400; }
-.mk:not([open]) > .mk-head::after { content: "▸"; }
-.mk-sec > summary { list-style: none; display: flex; justify-content: space-between; align-items: center; min-height: 30px; margin: 2px 4px 0; padding: 4px 0 0; border-top: 1px solid var(--line); font-size: 12px; font-weight: 700; color: var(--blue); cursor: pointer; }
-.mk-sec:first-of-type > summary { border-top: 0; }
-.mk-sec > summary::-webkit-details-marker { display: none; }
-.mk-sec > summary::after { content: "▾"; font-size: 9px; color: var(--muted); font-weight: 400; }
-.mk-sec:not([open]) > summary::after { content: "▸"; }
-.mk-item > summary { list-style: none; cursor: pointer; }
-.mk-item > summary::-webkit-details-marker { display: none; }
-.mk-row { display: flex; justify-content: space-between; align-items: center; gap: 6px; min-height: 34px; padding: 0 4px; border-radius: 8px; white-space: nowrap; }
-.mk-item > summary:hover { background: var(--tint); }
-.mk-item[open] > summary { background: var(--tint); }
-.mk-name { display: flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 600; color: var(--text2); }
-.mk-name i { display: inline-block; width: 7px; font-style: normal; font-size: 9px; color: var(--muted); }
-.mk-item > summary .mk-name i::before { content: "▸"; }
-.mk-item[open] > summary .mk-name i::before { content: "▾"; }
-.mk-val { display: flex; align-items: baseline; gap: 6px; }
-.mk-val b { font-size: 13px; font-weight: 700; color: var(--fg); }
-.mk-val small { font-size: 11.5px; font-weight: 700; color: var(--muted); }
-.mk-row > .mk-val small:not([class]) { font-size: 10.5px; font-weight: 500; }
-.mk .up { color: var(--up); }
-.mk .down { color: var(--down); }
-.mk .flat { color: var(--muted); }
-.mk-graph { padding: 8px 6px 10px; background: var(--tint); border-radius: 0 0 8px 8px; margin-top: -2px; }
-.mk-svg { display: block; width: 100%; height: 70px; }
-.mk-axis { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 2px; }
-.mk-sum { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
-.mk-wait { margin: 0; font-size: 12px; color: var(--muted); }
 h2.sec { margin: 14px 0 0; padding: 0 4px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; color: var(--fg); }
 h2.sec:first-child { margin-top: 0; }
 .mynote.todo { border: 1px dashed var(--line); background: transparent; }
@@ -1065,6 +1036,25 @@ h2.sec:first-child { margin-top: 0; }
 .auto li a { color: var(--fg); text-underline-offset: 3px; }
 .auto summary { cursor: pointer; color: var(--accent); }
 .head { padding: 4px 0 20px; }
+.head-top { display: flex; justify-content: space-between; align-items: center; gap: 8px 16px; flex-wrap: wrap; margin: 0 0 6px; }
+.head-top .date { margin: 0; }
+.fx { position: relative; margin-left: auto; }
+.fx-chips { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.fx-chip { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 12px; border: 0; border-radius: 999px; background: var(--surface); color: var(--text2); font: 600 13px/1.2 var(--font-body); cursor: pointer; white-space: nowrap; }
+.fx-chip b { font-weight: 700; color: var(--fg); }
+.fx-chip small { font-size: 12px; font-weight: 700; }
+.fx-chip:hover, .fx-chip[aria-expanded="true"] { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+.fx .up { color: var(--up); }
+.fx .down { color: var(--down); }
+.fx .flat { color: var(--muted); }
+.fx-panel { position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; width: 320px; padding: 14px 16px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12); }
+.fx-title { margin: 0 0 6px; font-size: 13px; font-weight: 700; color: var(--fg); }
+.fx-title span { font-weight: 500; color: var(--muted); }
+.fx-svg { display: block; width: 100%; height: 90px; }
+.fx-axis { display: flex; justify-content: space-between; margin-top: 4px; font-size: 11.5px; color: var(--muted); }
+.fx-sum { margin: 4px 0 0; font-size: 12.5px; color: var(--text2); }
+.fx-sum b { font-weight: 700; }
+.fx-src { margin: 8px 0 0; font-size: 11px; color: var(--muted); }
 .date { margin: 0 0 6px; font: 500 14px/1.4 var(--font-body); color: var(--muted); }
 h1 { margin: 0 0 8px; font-size: 36px; line-height: 1.3; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
 .lede { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.7; }
@@ -1126,6 +1116,12 @@ h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .day li a { color: var(--fg); text-underline-offset: 3px; }
 .day li a:hover { color: var(--accent); }
 .counts { margin: 0; padding: 16px 0 4px; font-size: 14px; color: var(--muted); }
+.official { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 18px 0 8px; font-size: 14px; }
+.official b { margin-right: 4px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.official a { padding: 8px 14px; border-radius: 999px; background: var(--tint); color: var(--accent); font-weight: 600; text-decoration: none; }
+.official a:hover { text-decoration: underline; }
+.official + .month { border-top: 0; }
+.jobs-meta { margin: 0 4px; font-size: 13px; color: var(--muted); }
 .mynote { margin: 0 0 8px; padding: 18px 22px; border-radius: 20px; background: var(--tint); }
 .mynote p { margin: 0 0 8px; font-size: 15px; line-height: 1.85; }
 .mynote .mynote-h { font-size: 13px; font-weight: 700; color: var(--accent); }
@@ -1139,6 +1135,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .side { order: -1; width: 100%; position: static; max-height: none; overflow: visible; margin-bottom: 14px; }
   .menu-bar { display: flex; }
   .menu[open] > .menu-bar { margin-bottom: 8px; }
+  .fx { flex-basis: 100%; margin-left: 0; }
+  .fx-chips { justify-content: flex-start; }
+  .fx-panel { position: static; width: 100%; margin-top: 8px; box-shadow: none; }
 }
 @media (max-width: 720px) {
   .story { grid-template-columns: minmax(0, 1fr); }
@@ -1157,11 +1156,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
     <aside class="side">
       <p class="brand"><a href="__HOME__"><span>경제</span> 뉴스 브리핑 및 분석</a></p>
 __MENU__
-__MARKET__
     </aside>
     <div class="wrap">
       <header class="head">
-        <p class="date">__DATE__</p>
+        <div class="head-top"><p class="date">__DATE__</p>__FX__</div>
         <h1>__H1__</h1>
         <p class="lede">__LEDE__</p>
         <nav class="nav">__NAV__</nav>
@@ -1315,12 +1313,12 @@ def page_html(records, title, date_label, nav, stories=None, lede=None, site=Non
     note = AI_NOTE if (site["always_note"] or any(r.get("ai") for r in records)) else ""
     foot = (note + " " if note else "") + site["foot"]
     full_title = title if BRAND in title else f"{title} · {BRAND}"
-    return (TEMPLATE.replace("__MENU__", menu_html(depth, active)).replace("__MARKET__", MARKET_CTX["html"]).replace("__HOME__", "../" * depth + "index.html")
+    return (TEMPLATE.replace("__MENU__", menu_html(depth, active)).replace("__FX__", FX_CTX["html"]).replace("__HOME__", "../" * depth + "index.html")
             .replace("__TITLE__", escape(full_title)).replace("__DESC__", escape(site["desc"]))
             .replace("__H1__", escape(site["name"])).replace("__DATE__", escape(date_label))
             .replace("__LEDE__", lede).replace("__NAV__", nav).replace("__FILTER__", filt)
             .replace("__TOP__", top).replace("__STORIES__", stories).replace("__FOOT__", foot)
-            .replace("__SCRIPT__", script + MENU_SCRIPT + (MARKET_SCRIPT if MARKET_CTX["html"] else "")))
+            .replace("__SCRIPT__", script + MENU_SCRIPT + (FX_SCRIPT if FX_CTX["html"] else "")))
 
 
 # ---------- 날짜별 보관 ----------
@@ -1495,44 +1493,29 @@ NOTES_TEMPLATE = """# 나의 월간 분석 (직접 쓰는 글)
 """
 
 
-# ---------- 전일 시장 지표 (왼쪽 메뉴 아래 카드) ----------
-# 매일 사이트를 만들 때 전일 종가를 가져와 market/history.json에 쌓고, 최근 30일 그래프를 그립니다.
-# 어느 지표든 가져오지 못하면 그 줄만 조용히 빠지고, 나머지 페이지는 그대로 만들어집니다.
+# ---------- 오른쪽 위 환율 칩 (달러·엔·유로·위안, 누르면 30일 그래프) ----------
+# 유럽중앙은행(ECB) 기준 일별 환율을 프랑크푸르터에서 한 번에 가져옵니다(키 필요 없음, 평일만 갱신).
+# 못 가져오면 이 영역만 사라지고 나머지 페이지는 그대로 만들어집니다.
 
-MARKET_FILE = HERE / "market" / "history.json"
-MARKET_KEEP_DAYS = 400        # 보관하는 기간(일)
-MARKET_SHOW_DAYS = 30         # 그래프에 그리는 기간(일)
-MARKET_STALE_DAYS = 14        # 마지막 값이 이보다 오래됐으면 그 줄은 숨깁니다.
-ECOS_KEY = os.environ.get("ECOS_API_KEY", "").strip()   # 한국은행 ECOS 키(없어도 됩니다. 기준금리 줄에만 쓰입니다.)
-# ECOS 키가 없을 때 직접 적어 두는 한국 기준금리. 예: (2.50, "2026-10-23")  → 값, 그 값이 된 날짜. 쓰지 않으면 None.
-KR_BASE_RATE_MANUAL = None
-
-# (참고) 야후 기호
-MARKET_YAHOO = {"usdkrw": "KRW=X", "gold": "GC=F", "wti": "CL=F",
-                "kospi": "^KS11", "spx": "^GSPC", "ust10": "^TNX"}
-# 표시 정의: (키, 이름, 값 서식, 변화 방식, 소수 자릿수, 값 단위)
-#   변화 방식 "pct" = 전일 대비 %, "pp" = 전일 대비 %p(금리)
-MARKET_LAYOUT = [
-    ("국제", [("usdkrw", "원/달러", "pct", 1, "원"), ("gold", "금 (국제)", "pct", 1, "달러"),
-              ("wti", "WTI 유가", "pct", 2, "달러")]),
-    ("한국", [("kr3y", "국고채 3년", "pp", 3, "%"), ("kr_base", "기준금리", "base", 2, "%"),
-              ("kospi", "코스피", "pct", 2, "")]),
-    ("미국", [("ust10", "국채 10년", "pp", 2, "%"), ("us_base", "기준금리", "base", 2, "%"),
-              ("spx", "S&amp;P 500", "pct", 2, "")]),
+FX_SHOW_DAYS = 30
+FX_CURRENCIES = [   # (키, 표시 이름, 통화 코드, 원화 환산 배수, 소수 자릿수)
+    ("usd", "달러", "USD", 1, 1),
+    ("jpy", "엔(100엔)", "JPY", 100, 1),
+    ("eur", "유로", "EUR", 1, 1),
+    ("cny", "위안", "CNY", 1, 2),
 ]
+FX_CTX = {"html": ""}
 
 
-def mk_get(url, encoding="utf-8", timeout=30):
-    """주소를 읽어 글로 돌려줍니다. 429(너무 많은 요청)는 잠깐 쉬었다가 한 번 더 시도합니다."""
+def fx_get(url, timeout=30):
     import time
     last = None
     for n in range(3):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-                                                                       "(KHTML, like Gecko) Chrome/120 Safari/537.36",
-                                                       "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9"})
+                                                                       "(KHTML, like Gecko) Chrome/120 Safari/537.36"})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return resp.read().decode(encoding, errors="replace")
+                return resp.read().decode("utf-8", errors="replace")
         except urllib.error.HTTPError as e:
             last = e
             if e.code == 429 and n < 2:
@@ -1545,300 +1528,339 @@ def mk_get(url, encoding="utf-8", timeout=30):
     raise last
 
 
-def mk_yahoo(symbol, today):
-    """야후 일별 종가 {날짜: 값}. 오늘(진행 중) 값은 빼고 전일까지만 씁니다."""
-    from urllib.parse import quote
+def fx_fetch(now):
+    """{통화코드: {날짜: 원화 값}} — 달러 기준 값을 이용해 원화 값(1달러, 100엔, 1유로, 1위안)을 계산합니다."""
+    today = now.strftime("%Y-%m-%d")
+    start = (now - timedelta(days=FX_SHOW_DAYS + 12)).strftime("%Y-%m-%d")
+    codes = ",".join(c for _, _, c, _, _ in FX_CURRENCIES if c != "USD")
+    urls = [f"https://api.frankfurter.dev/v1/{start}..{today}?base=USD&symbols=KRW,{codes}",
+            f"https://api.frankfurter.app/{start}..{today}?from=USD&to=KRW,{codes}"]
     last = None
-    for host in ("query1", "query2"):
+    for url in urls:
         try:
-            raw = mk_get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{quote(symbol)}?range=2mo&interval=1d")
-            res = json.loads(raw)["chart"]["result"][0]
-            off = int(res.get("meta", {}).get("gmtoffset", 0))
-            closes = res["indicators"]["quote"][0]["close"]
-            out = {}
-            for ts, c in zip(res["timestamp"], closes):
-                if c is None:
+            rates = json.loads(fx_get(url))["rates"]
+            out = {c: {} for _, _, c, _, _ in FX_CURRENCIES}
+            for day, r in rates.items():
+                if day >= today or "KRW" not in r:
                     continue
-                day = datetime.fromtimestamp(ts + off, timezone.utc).strftime("%Y-%m-%d")
-                if day < today:
-                    out[day] = float(c)
-            if out:
+                for _, _, code, mult, _ in FX_CURRENCIES:
+                    if code == "USD":
+                        out[code][day] = r["KRW"] * mult
+                    elif r.get(code):
+                        out[code][day] = r["KRW"] / r[code] * mult
+            if any(out.values()):
                 return out
             last = ValueError("값이 비어 있음")
         except Exception as e:   # noqa
             last = e
+            print(f"[환율] {url.split('/')[2]} 실패: {type(e).__name__} {str(e)[:80]}")
     raise last
 
 
-def mk_stooq(symbol, start, today):
-    """스투크 일별 종가 {날짜: 값}(CSV). 키 필요 없음."""
-    from urllib.parse import quote
-    raw = mk_get(f"https://stooq.com/q/d/l/?s={quote(symbol)}&d1={start.replace('-', '')}&d2={today.replace('-', '')}&i=d")
-    out = {}
-    for line in raw.splitlines()[1:]:
-        parts = line.strip().split(",")
-        if len(parts) >= 5 and re.match(r"\d{4}-\d{2}-\d{2}$", parts[0]) and parts[0] < today:
-            try:
-                out[parts[0]] = float(parts[4])
-            except ValueError:
-                pass
-    if not out:
-        raise ValueError("값이 비어 있음: " + raw[:60].replace("\n", " "))
-    return out
-
-
-def mk_frankfurter(start, today):
-    """유럽중앙은행 기준 원/달러(프랑크푸르터). 키 필요 없음."""
-    raw = mk_get(f"https://api.frankfurter.dev/v1/{start}..{today}?base=USD&symbols=KRW")
-    rates = json.loads(raw)["rates"]
-    out = {d: float(v["KRW"]) for d, v in rates.items() if d < today and "KRW" in v}
-    if not out:
-        raise ValueError("값이 비어 있음")
-    return out
-
-
-def mk_ecos(stat, item, start, end):
-    """한국은행 ECOS 일별 통계 {날짜: 값}. 키가 필요합니다."""
-    if not ECOS_KEY:
-        raise ValueError("ECOS_API_KEY 없음")
-    url = (f"https://ecos.bok.or.kr/api/StatisticSearch/{ECOS_KEY}/json/kr/1/1000/{stat}/D/"
-           f"{start.replace('-', '')}/{end.replace('-', '')}/{item}")
-    obj = json.loads(mk_get(url))
-    if "StatisticSearch" not in obj:
-        raise ValueError("ECOS 응답: " + json.dumps(obj, ensure_ascii=False)[:100])
-    out = {}
-    for r in obj["StatisticSearch"]["row"]:
-        t = r["TIME"]
-        try:
-            out[f"{t[:4]}-{t[4:6]}-{t[6:8]}"] = float(r["DATA_VALUE"].replace(",", ""))
-        except ValueError:
-            pass
-    if not out:
-        raise ValueError("값이 비어 있음")
-    return out
-
-
-def mk_fred(series_id, start):
-    """미국 연준(FRED) 일별 값 {날짜: 값}. 키 필요 없음."""
-    raw = mk_get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={start}", timeout=45)
-    out = {}
-    for line in raw.splitlines()[1:]:
-        parts = line.strip().split(",")
-        if len(parts) >= 2 and re.match(r"\d{4}-\d{2}-\d{2}$", parts[0]):
-            try:
-                out[parts[0]] = float(parts[1])
-            except ValueError:
-                pass   # 값이 없는 날은 '.' 입니다.
-    if not out:
-        raise ValueError("값이 비어 있음")
-    return out
-
-
-def mk_last_change(series):
-    """{날짜: 값}에서 현재 값이 된 날짜를 찾습니다(기간 안에 바뀐 적이 없으면 None)."""
-    days = sorted(series)
-    if not days:
-        return None
-    cur = series[days[-1]]
-    since = None
-    for i in range(len(days) - 1, 0, -1):
-        if abs(series[days[i - 1]] - cur) > 1e-9:
-            since = days[i]
-            break
-    return since
-
-
-def load_market():
-    try:
-        d = json.loads(MARKET_FILE.read_text(encoding="utf-8"))
-        d.setdefault("series", {})
-        d.setdefault("base", {})
-        return d
-    except Exception:
-        return {"series": {}, "base": {}}
-
-
-def save_market(d):
-    MARKET_FILE.parent.mkdir(parents=True, exist_ok=True)
-    MARKET_FILE.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-
-
-def market_update(now):
-    """오늘의 값을 가져와 market/history.json에 합칩니다. 지표마다 출처를 차례로 시도하고, 실패 이유를 로그에 적습니다."""
-    import time
-    today = now.strftime("%Y-%m-%d")
-    start60 = (now - timedelta(days=70)).strftime("%Y-%m-%d")
-    hist = load_market()
-    ok, bad = [], []
-
-    def tenth(s):    # 야후 ^TNX가 금리의 10배로 올 때를 대비합니다.
-        return {k: v / 10 for k, v in s.items()} if s and max(s.values()) > 20 else s
-
-    def pre(fn):     # 하루 전까지만, 오늘 값은 뺍니다.
-        return lambda: {k: v for k, v in fn().items() if k < today}
-
-    # 지표별 출처 순서: (이름, 가져오는 함수)
-    chains = {
-        "usdkrw": [("야후", lambda: mk_yahoo("KRW=X", today)), ("ECOS", pre(lambda: mk_ecos("731Y001", "0000001", start60, today))),
-                   ("프랑크푸르터", lambda: mk_frankfurter(start60, today)), ("스투크", lambda: mk_stooq("usdkrw", start60, today))],
-        "gold": [("야후", lambda: mk_yahoo("GC=F", today)), ("스투크", lambda: mk_stooq("xauusd", start60, today))],
-        "wti": [("야후", lambda: mk_yahoo("CL=F", today)), ("스투크", lambda: mk_stooq("cl.f", start60, today)),
-                ("FRED", pre(lambda: mk_fred("DCOILWTICO", start60)))],
-        "kospi": [("ECOS", pre(lambda: mk_ecos("802Y001", "0001000", start60, today))), ("야후", lambda: mk_yahoo("^KS11", today)),
-                  ("스투크", lambda: mk_stooq("^kospi", start60, today))],
-        "spx": [("야후", lambda: mk_yahoo("^GSPC", today)), ("스투크", lambda: mk_stooq("^spx", start60, today)),
-                ("FRED", pre(lambda: mk_fred("SP500", start60)))],
-        "ust10": [("야후", lambda: tenth(mk_yahoo("^TNX", today))), ("스투크", lambda: mk_stooq("10usy.b", start60, today)),
-                  ("FRED", pre(lambda: mk_fred("DGS10", start60)))],
-        "kr3y": [("ECOS", pre(lambda: mk_ecos("817Y002", "010200000", start60, today)))],
-    }
-    for key, chain in chains.items():
-        reasons = []
-        for label, fn in chain:
-            try:
-                series = fn()
-                s = hist["series"].setdefault(key, {})
-                s.update({k: round(v, 4) for k, v in series.items()})
-                cut = (now - timedelta(days=MARKET_KEEP_DAYS)).strftime("%Y-%m-%d")
-                for k in [k for k in s if k < cut]:
-                    del s[k]
-                ok.append(key)
-                print(f"[시장] {key} ← {label} 성공({len(series)}일, 마지막 {max(series)})")
-                break
-            except Exception as e:   # noqa
-                reasons.append(f"{label}: {type(e).__name__} {str(e)[:70]}")
-        else:
-            bad.append(key)
-            print(f"[시장] {key} 실패 — " + " / ".join(reasons))
-        time.sleep(0.7)
-
-    # 기준금리: 값과 '그 값이 된 날짜'를 저장합니다.
-    start = "2023-01-01"
-    try:
-        up = mk_fred("DFEDTARU", start)
-        lo = mk_fred("DFEDTARL", start)
-        hist["base"]["us"] = {"lo": lo[max(lo)], "hi": up[max(up)], "since": mk_last_change(up)}
-        ok.append("us_base")
-        print(f"[시장] us_base ← FRED 성공 ({lo[max(lo)]}~{up[max(up)]})")
-    except Exception as e:   # noqa
-        bad.append("us_base")
-        print(f"[시장] us_base 실패 — FRED: {type(e).__name__} {str(e)[:70]}")
-    try:
-        if ECOS_KEY:
-            s = mk_ecos("722Y001", "0101000", start, today)
-            hist["base"]["kr"] = {"value": s[max(s)], "since": mk_last_change(s)}
-            ok.append("kr_base")
-            print(f"[시장] kr_base ← ECOS 성공 ({s[max(s)]})")
-        elif KR_BASE_RATE_MANUAL:
-            v, since = KR_BASE_RATE_MANUAL
-            hist["base"]["kr"] = {"value": float(v), "since": since}
-            ok.append("kr_base")
-        else:
-            print("[시장] 한국 기준금리: ECOS_API_KEY도 KR_BASE_RATE_MANUAL도 없어 줄을 숨깁니다.")
-    except Exception as e:   # noqa
-        bad.append("kr_base")
-        print(f"[시장] kr_base 실패 — ECOS: {type(e).__name__} {str(e)[:70]}")
-    if not ECOS_KEY:
-        print("[시장] 안내: ECOS_API_KEY가 없어 국고채 3년·한국 기준금리 줄은 나오지 않고, 원/달러·코스피는 다른 출처로만 시도했습니다.")
-
-    save_market(hist)
-    print(f"[시장] 가져옴 {len(ok)}개({', '.join(ok) or '-'}), 실패 {len(bad)}개({', '.join(bad) or '-'})")
-
-
-def mk_fmt(v, dec):
-    return f"{v:,.{dec}f}"
-
-
-def mk_change(cur, prev, kind, dec):
-    """(화살표 글, 색 클래스) — 한국식: 오르면 빨강, 내리면 파랑."""
-    if kind == "pp":
-        diff = cur - prev
-        txt = f"{abs(diff):.{dec}f}%p"
-        flat = abs(diff) < 0.5 * 10 ** -dec
-    else:
-        diff = (cur - prev) / prev * 100 if prev else 0.0
-        txt = f"{abs(diff):.2f}%"
-        flat = abs(diff) < 0.005
-    if flat:
+def fx_change(cur, prev):
+    diff = (cur - prev) / prev * 100 if prev else 0.0
+    txt = f"{abs(diff):.2f}%"
+    if abs(diff) < 0.005:
         return f"– {txt}", "flat"
     return (f"▲ {txt}" if diff > 0 else f"▼ {txt}"), ("up" if diff > 0 else "down")
 
 
-def mk_graph(points, kind, dec):
-    """점 목록 [(날짜, 값)]으로 선 그래프와 요약을 만듭니다."""
-    if len(points) < 2:
-        return f'<p class="mk-wait">값을 쌓는 중입니다 ({len(points)}일)</p>'
-    vals = [v for _, v in points]
-    lo, hi = min(vals), max(vals)
-    span = (hi - lo) or 1.0
-    n = len(vals)
-    pts = " ".join(f"{i * 203 / (n - 1):.1f},{36 - (v - lo) / span * 32:.1f}" for i, v in enumerate(vals))
-    first, last = vals[0], vals[-1]
-    gap = (datetime.strptime(points[-1][0], "%Y-%m-%d") - datetime.strptime(points[0][0], "%Y-%m-%d")).days
-    txt, cls = mk_change(last, first, kind, dec)
-    return (f'<svg class="mk-svg {cls}" viewBox="0 0 203 40" preserveAspectRatio="none" aria-hidden="true">'
-            f'<polyline points="{pts}" fill="none" stroke="currentColor" stroke-width="1.8" '
-            f'stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>'
-            f'<div class="mk-axis"><span>{points[0][0][5:].replace("-", ".")}</span>'
-            f'<span>최고 {mk_fmt(hi, dec)} · 최저 {mk_fmt(lo, dec)}</span><span>{points[-1][0][5:].replace("-", ".")}</span></div>'
-            f'<div class="mk-sum">{gap}일 전 대비 <b class="{cls}">{txt}</b></div>')
-
-
-def market_html(now=None):
-    """저장된 값으로 카드 HTML을 만듭니다. 보여 줄 것이 없으면 빈 글자를 돌려줍니다."""
-    hist = load_market()
-    today = (now or datetime.now(KST)).strftime("%Y-%m-%d")
-    stale_cut = ((now or datetime.now(KST)) - timedelta(days=MARKET_STALE_DAYS)).strftime("%Y-%m-%d")
-    secs = []
-    for title, rows in MARKET_LAYOUT:
-        out = []
-        for key, name, kind, dec, unit in rows:
-            if kind == "base":
-                b = hist["base"].get("us" if key == "us_base" else "kr")
-                if not b:
-                    continue
-                if key == "us_base":
-                    val = f"{b['lo']:.2f}~{b['hi']:.2f}%"
-                else:
-                    val = f"{b['value']:.2f}%"
-                since = b.get("since")
-                note = (since.replace("-", ".") + " 기준") if since else ""
-                out.append(f'<div class="mk-row"><span class="mk-name"><i></i>{name}</span>'
-                           f'<span class="mk-val"><b>{val}</b><small>{note}</small></span></div>')
-                continue
-            s = hist["series"].get(key) or {}
-            days = sorted(d for d in s if d < today)
-            if not days or days[-1] < stale_cut:
-                continue
-            cur = s[days[-1]]
-            prev = s[days[-2]] if len(days) > 1 else cur
-            txt, cls = mk_change(cur, prev, kind, dec)
-            cut = (datetime.strptime(days[-1], "%Y-%m-%d") - timedelta(days=MARKET_SHOW_DAYS)).strftime("%Y-%m-%d")
-            pts = [(d, s[d]) for d in days if d >= cut]
-            val = f"{mk_fmt(cur, dec)}{unit}"
-            out.append(f'<details class="mk-item"><summary class="mk-row"><span class="mk-name"><i></i>{name}</span>'
-                       f'<span class="mk-val"><b>{val}</b><small class="{cls}">{txt}</small></span></summary>'
-                       f'<div class="mk-graph">{mk_graph(pts, kind, dec)}</div></details>')
-        if out:
-            secs.append(f'<details class="mk-sec" open><summary>{title}</summary>{"".join(out)}</details>')
-    if not secs:
+def fx_html(now):
+    """칩 한 줄과 통화별 30일 그래프 패널. 가져오지 못하면 빈 글자."""
+    try:
+        data = fx_fetch(now)
+    except Exception as e:   # noqa
+        print(f"[환율] 가져오지 못해 환율 칩을 숨깁니다: {type(e).__name__} {str(e)[:80]}")
         return ""
-    return ('<details class="mk" id="mk" open><summary class="mk-head"><span>전일 시장 지표</span></summary>'
-            + "".join(secs) + '</details>')
+    chips, panels, shown = [], [], []
+    for key, label, code, _, dec in FX_CURRENCIES:
+        s = data.get(code) or {}
+        days = sorted(s)
+        if len(days) < 2:
+            continue
+        cut = (datetime.strptime(days[-1], "%Y-%m-%d") - timedelta(days=FX_SHOW_DAYS)).strftime("%Y-%m-%d")
+        pts = [(d, s[d]) for d in days if d >= cut]
+        vals = [v for _, v in pts]
+        cur, prev = vals[-1], vals[-2]
+        txt, cls = fx_change(cur, prev)
+        lo, hi = min(vals), max(vals)
+        span = (hi - lo) or 1.0
+        n = len(vals)
+        poly = " ".join(f"{i * 203 / (n - 1):.1f},{36 - (v - lo) / span * 32:.1f}" for i, v in enumerate(vals))
+        gap = (datetime.strptime(pts[-1][0], "%Y-%m-%d") - datetime.strptime(pts[0][0], "%Y-%m-%d")).days
+        ctxt, ccls = fx_change(vals[-1], vals[0])
+        fmt = lambda v: f"{v:,.{dec}f}"
+        pid = f"fx-{key}"
+        chips.append(f'<button type="button" class="fx-chip" aria-expanded="false" aria-controls="{pid}">'
+                     f'{escape(label)} <b>{fmt(cur)}</b><small class="{cls}">{txt}</small></button>')
+        panels.append(
+            f'<div class="fx-panel" id="{pid}" hidden>'
+            f'<p class="fx-title">{escape(label)} <span>· 원 · 최근 {gap}일</span></p>'
+            f'<svg class="fx-svg {ccls}" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" '
+            f'aria-label="{escape(label)} 최근 {gap}일 그래프"><polyline points="{poly}" fill="none" stroke="currentColor" '
+            f'stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>'
+            f'<div class="fx-axis"><span>{pts[0][0][5:].replace("-", ".")}</span>'
+            f'<span>최고 {fmt(hi)} · 최저 {fmt(lo)}</span><span>{pts[-1][0][5:].replace("-", ".")}</span></div>'
+            f'<p class="fx-sum">{gap}일 전 대비 <b class="{ccls}">{ctxt}</b></p>'
+            f'<p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div>')
+        shown.append(code)
+    if not chips:
+        print("[환율] 보여 줄 통화가 없어 환율 칩을 숨깁니다.")
+        return ""
+    print(f"[환율] 환율 칩 {len(chips)}개({', '.join(shown)}), 마지막 날짜 {max(max(data[c]) for c in shown)}")
+    return f'<div class="fx" id="fx"><div class="fx-chips">{"".join(chips)}</div>{"".join(panels)}</div>'
 
 
-MARKET_CTX = {"html": ""}
-
-MARKET_SCRIPT = """<script>
+FX_SCRIPT = """<script>
 (function () {
-  var mk = document.getElementById("mk");
-  if (!mk) return;
-  // 휴대폰(좁은 화면)에서는 카드를 접어 두고, 컴퓨터에서는 펼쳐 둡니다.
-  var wide = window.matchMedia("(min-width: 861px)");
-  mk.open = wide.matches;
-  if (wide.addEventListener) wide.addEventListener("change", function () { mk.open = wide.matches; });
+  var fx = document.getElementById("fx");
+  if (!fx) return;
+  var btns = fx.querySelectorAll(".fx-chip"), panels = fx.querySelectorAll(".fx-panel");
+  function closeAll() {
+    panels.forEach(function (p) { p.hidden = true; });
+    btns.forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+  }
+  btns.forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var p = document.getElementById(b.getAttribute("aria-controls"));
+      var wasOpen = !p.hidden;
+      closeAll();
+      if (!wasOpen) { p.hidden = false; b.setAttribute("aria-expanded", "true"); }
+    });
+  });
+  document.addEventListener("click", function (e) { if (!fx.contains(e.target)) closeAll(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(); });
 })();
 </script>"""
+
+
+# ---------- 채용 관련 소식 (은행별 채용 기사 모음: 제목·언론사·날짜·분류·원문 링크만) ----------
+
+JOBS_DIR = HERE / "jobs"
+JOBS_DATA = JOBS_DIR / "data.json"        # 모은 기사 전체(날마다 쌓입니다)
+JOBS_BACKFILL_DAYS = 60                   # 검색할 때 거슬러 올라갈 기간(일). 처음 실행하면 이만큼 채워집니다.
+JOBS_KINDS = ["공채 공고", "전형 소식", "인턴", "서포터즈", "그 밖의 채용"]
+
+# links: 확인된 공식 채용 페이지만 적습니다(없으면 비워 두고, 화면에도 보이지 않습니다).
+JOBS_BANKS = [
+    {"key": "kb", "name": "KB국민은행", "menu": "KB국민", "words": ["KB국민은행", "국민은행"], "links": []},
+    {"key": "shinhan", "name": "신한은행", "menu": "신한", "words": ["신한은행"],
+     "links": [("채용 사이트", "https://shinhan.recruiter.co.kr/career/home")]},
+    {"key": "hana", "name": "하나은행", "menu": "하나", "words": ["하나은행"],
+     "links": [("채용 사이트", "https://hanabank.recruiter.co.kr/career/home")]},
+    {"key": "woori", "name": "우리은행", "menu": "우리", "words": ["우리은행"], "links": []},
+    {"key": "nh", "name": "NH농협은행", "menu": "NH농협", "words": ["NH농협은행", "농협은행"], "links": []},
+    {"key": "kakao", "name": "카카오뱅크", "menu": "카카오뱅크", "words": ["카카오뱅크"], "links": []},
+    {"key": "kbank", "name": "케이뱅크", "menu": "케이뱅크", "words": ["케이뱅크"], "links": []},
+    {"key": "toss", "name": "토스뱅크", "menu": "토스뱅크", "words": ["토스뱅크"],
+     "links": [("토스 채용 페이지 (토스뱅크 포함)", "https://toss.im/career")]},
+    {"key": "jb", "name": "전북은행", "menu": "전북은행", "words": ["전북은행"],
+     "links": [("채용 사이트", "https://jbbank.recruiter.co.kr/career/home"),
+               ("채용 공고", "https://jbbank.recruiter.co.kr/career/notice")]},
+    {"key": "kj", "name": "광주은행", "menu": "광주은행", "words": ["광주은행"],
+     "links": [("채용 사이트", "https://kjbank.saramin.co.kr/")]},
+]
+
+# 제목에 이 말이 하나는 있어야 채용 기사로 봅니다.
+JOBS_NEED = ["채용", "공채", "인턴", "서포터즈", "신입행원", "신입 행원", "신입", "입행", "면접", "전형", "경력직", "연수생", "앰배서더"]
+# 채용 비리·논란과 관계없는 잡음 기사는 뺍니다.
+JOBS_SKIP = ["비리", "논란", "의혹", "부정", "특혜", "청탁", "불법", "재판", "기소", "수사", "징역", "압수수색", "고발",
+             "혐의", "위반", "갑질", "유죄", "무죄", "검찰", "조작", "사칭",
+             "주가", "실적", "노조", "파업", "임원 인사", "승진", "신상품", "봉사", "후원", "기부", "이벤트", "금리", "대출"]
+JOBS_KIND_KEYS = [   # 위에서부터 먼저 맞는 분류를 씁니다.
+    ("인턴", ["인턴"]),
+    ("서포터즈", ["서포터즈", "앰배서더", "기자단"]),
+    ("전형 소식", ["서류전형", "서류 전형", "면접", "필기", "합격", "인적성", "전형 결과", "전형 일정", "결과 발표", "전형"]),
+    ("공채 공고", ["공채", "공개채용", "공개 채용", "신입행원", "신입 행원", "채용 공고", "모집 공고", "채용 나서", "채용 나선",
+                "채용 실시", "채용 시작", "채용 돌입", "채용 계획", "명 채용", "명 선발", "명 뽑", "뽑는", "접수", "채용에 나"]),
+]
+
+SITE_JOBS = {
+    "key": "jobs", "name": "채용 관련 소식", "all_tags": JOBS_KINDS,
+    "desc": "시중은행·인터넷은행·전북은행·광주은행의 채용 관련 기사 모음",
+    "lede": "", "always_note": False,
+    "foot": ("기사의 저작권은 각 언론사에 있으며, 이 페이지는 제목과 원문 링크만 보여 줍니다. 채용 일정과 자격은 반드시 "
+             "은행의 공식 채용 페이지 공고로 확인하세요. 기사는 자동으로 검색해 분류하므로 빠지거나 잘못 분류된 것이 있을 수 있고, "
+             "특정 은행과 관계없는 개인 학습용 페이지입니다."),
+}
+
+
+def jobs_kind(title):
+    for kind, keys in JOBS_KIND_KEYS:
+        if any(k in title for k in keys):
+            return kind
+    return "그 밖의 채용"
+
+
+def jobs_ok(title, bank):
+    if not any(w in title for w in bank["words"]):
+        return False
+    if not any(w in title for w in JOBS_NEED):
+        return False
+    return not any(w in title for w in JOBS_SKIP)
+
+
+def jobs_read(url):
+    """뉴스 검색 RSS(구글·빙) 하나를 읽어 [{title, link, press, ts}]로 돌려줍니다. 실패하면 None."""
+    last = None
+    for _ in range(2):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                root = ET.fromstring(resp.read())
+            break
+        except Exception as e:
+            last = e
+    else:
+        print(f"[채용 검색 실패] {url[:70]}…: {last}")
+        return None
+    items = []
+    for it in root.iter("item"):
+        title = clean(it.findtext("title"))
+        link = (it.findtext("link") or "").strip()
+        press = ""
+        for ch in it:
+            if ch.tag.split("}")[-1].lower() == "source" and (ch.text or "").strip():
+                press = ch.text.strip()
+        if "bing.com" in link:   # 빙은 중간 주소로 보내므로 진짜 기사 주소를 꺼냅니다.
+            real = urllib.parse.parse_qs(urllib.parse.urlparse(link).query).get("url")
+            if real:
+                link = real[0]
+        if press and title.endswith(" - " + press):
+            title = title[:-(len(press) + 3)].strip()
+        elif not press and " - " in title:
+            title, press = [s.strip() for s in title.rsplit(" - ", 1)]
+        if not title or not link.startswith(("http://", "https://")):
+            continue
+        items.append({"title": title, "link": link, "press": press, "ts": parse_time(it.findtext("pubDate") or "")})
+    return items
+
+
+def jobs_collect(now):
+    """은행마다 뉴스 검색을 하고, 채용 기사만 골라 기록 목록으로 돌려줍니다."""
+    found = []
+    for b in JOBS_BANKS:
+        words = " OR ".join(f'"{w}"' for w in b["words"])
+        google = "https://news.google.com/rss/search?" + urllib.parse.urlencode({
+            "q": f"({words}) (채용 OR 공채 OR 인턴 OR 서포터즈 OR 신입행원) when:{JOBS_BACKFILL_DAYS}d",
+            "hl": "ko", "gl": "KR", "ceid": "KR:ko"})
+        bing = "https://www.bing.com/news/search?" + urllib.parse.urlencode({
+            "q": f"{b['words'][0]} 채용 OR 공채 OR 인턴 OR 서포터즈", "format": "rss", "mkt": "ko-KR"})
+        via = "구글"
+        items = jobs_read(google)
+        if not items:
+            via, items = "빙", jobs_read(bing)
+        kept = 0
+        for it in items or []:
+            ts = it["ts"]
+            if ts is None or ts > now + timedelta(days=1) or not jobs_ok(it["title"], b):
+                continue
+            found.append({"bank": b["key"], "title": it["title"], "press": it["press"], "link": it["link"],
+                          "date": ts.strftime("%Y-%m-%d"), "kind": jobs_kind(it["title"])})
+            kept += 1
+        print(f"[채용] {b['name']}: 검색 {len(items or [])}건 → 채용 기사 {kept}건 ({via})")
+        time.sleep(1)
+    return found
+
+
+def jobs_dedupe(recs):
+    """같은 은행에서 같은 분류의 비슷한 제목이 7일 안에 또 나오면(같은 보도자료) 가장 먼저 나온 것만 남깁니다."""
+    out = []
+    for r in sorted(recs, key=lambda r: (r["bank"], r["date"], r["title"])):
+        dup = next((k for k in out if k["bank"] == r["bank"] and k["kind"] == r["kind"]
+                    and abs((datetime.strptime(r["date"], "%Y-%m-%d") - datetime.strptime(k["date"], "%Y-%m-%d")).days) <= 7
+                    and same_topic(r["title"], k["title"])), None)
+        if dup is not None:
+            print(f"[채용 중복 제외] {r['title'][:40]} ← {dup['title'][:40]}와 같은 소식")
+            continue
+        out.append(r)
+    return out
+
+
+def jobs_load():
+    try:
+        return json.loads(JOBS_DATA.read_text(encoding="utf-8"))["articles"]
+    except Exception:
+        return []
+
+
+def jobs_official_html(entries):
+    """entries: [(이름, 주소)]. 확인된 링크가 없으면 아무것도 보여 주지 않습니다."""
+    if not entries:
+        return ""
+    links = "".join(f'<a href="{escape(u, quote=True)}" target="_blank" rel="noopener">{escape(t)}</a>' for t, u in entries)
+    return f'    <div class="official"><b>공식 채용 페이지</b>{links}</div>'
+
+
+def jobs_list_html(recs, bank_names=None):
+    """날짜별 목록. recs는 {date,title,press,link,kind,banks}. bank_names를 주면 은행 이름표를 붙입니다."""
+    if not recs:
+        return '    <p class="empty">아직 모인 소식이 없습니다. 채용 기사가 있으면 아침 7:30 이후에 채워집니다.</p>'
+    parts, month, day = [], None, None
+    for r in sorted(recs, key=lambda r: (r["date"], r["title"]), reverse=True):
+        if r["date"][:7] != month:
+            if day is not None:
+                parts.append("      </ul></section>")
+                day = None
+            month = r["date"][:7]
+            parts.append(f'    <h2 class="month">{month[:4]}년 {int(month[5:])}월</h2>')
+        if r["date"] != day:
+            if day is not None:
+                parts.append("      </ul></section>")
+            day = r["date"]
+            parts.append(f'    <section class="day"><h3>{pretty_date(day)}</h3>\n      <ul>')
+        bank = "".join(f'<span class="chip-tag">{escape(bank_names[k])}</span> ' for k in r.get("banks", []) if bank_names)
+        press = f'<span class="jobs-meta">{escape(r["press"])}</span> ' if r.get("press") else ""
+        parts.append(f'        <li data-tags="{escape(r["kind"], quote=True)}">'
+                     f'<a href="{escape(r["link"], quote=True)}" target="_blank" rel="noopener">{escape(r["title"])}</a> '
+                     f'{press}{bank}<span class="chip-tag">{escape(r["kind"])}</span></li>')
+    parts.append("      </ul></section>")
+    parts.append('    <p class="empty empty-filter" hidden>이 분류의 소식이 없습니다.</p>')
+    return "\n".join(parts)
+
+
+def rebuild_jobs(now, collect=True):
+    """채용 소식 기사를 모아(collect) 은행별 페이지와 전체 페이지를 다시 만듭니다."""
+    JOBS_DIR.mkdir(exist_ok=True)
+    stored = jobs_load()
+    if collect:
+        merged = {(r["bank"], r["link"]): r for r in stored}
+        for r in jobs_collect(now):
+            merged.setdefault((r["bank"], r["link"]), r)
+        stored = jobs_dedupe(list(merged.values()))
+        JOBS_DATA.write_text(json.dumps({"updated": now.isoformat(), "articles": stored}, ensure_ascii=False, indent=1),
+                             encoding="utf-8")
+    names = {b["key"]: b["name"] for b in JOBS_BANKS}
+
+    def write(key, name, recs, lede, entries, bank_names):
+        counts = {}
+        for r in recs:
+            counts[r["kind"]] = counts.get(r["kind"], 0) + 1
+        latest = max((r["date"] for r in recs), default=None)
+        label = ("최근 소식 " + pretty_date(latest)) if latest else "최근 소식"
+        site = dict(SITE_JOBS, name=name, lede=lede)
+        html = page_html([], f"{name} · {BRAND}", label, "",
+                         stories=jobs_list_html(recs, bank_names), site=site, tag_counts=counts, depth=1,
+                         active=f"jobs-{key}", top=jobs_official_html(entries))
+        (JOBS_DIR / ("index.html" if key == "all" else f"{key}.html")).write_text(html, encoding="utf-8")
+
+    for b in JOBS_BANKS:
+        recs = [dict(r, banks=[b["key"]]) for r in stored if r["bank"] == b["key"]]
+        write(b["key"], f"{b['name']} 채용 소식", recs,
+              f"{b['name']}의 채용 관련 기사를 최신순으로 모았습니다. 제목을 누르면 원문으로 이동합니다.", b["links"], None)
+    by_link = {}
+    for r in stored:
+        e = by_link.setdefault(r["link"], dict(r, banks=[]))
+        e["banks"].append(r["bank"])
+    entries = []
+    for b in JOBS_BANKS:
+        for i, (t, u) in enumerate(b["links"]):
+            entries.append((b["menu"] if i == 0 else f'{b["menu"]} {t}', u))
+    write("all", "채용 관련 소식", list(by_link.values()),
+          "시중 5대 은행, 인터넷은행, 전북은행, 광주은행의 채용 관련 기사를 날짜순으로 모았습니다. 제목을 누르면 원문으로 이동합니다.",
+          entries, names)
+    return len(stored)
 
 
 # ---------- 왼쪽 메뉴 ----------
@@ -1894,15 +1916,24 @@ def menu_html(depth, active):
                 f'<li><details class="sub"{s_open}><summary>지난 뉴스 보기</summary>'
                 f'<div class="tree">{tree(days, prefix, month_href)}</div></details></li></ul></details>')
 
+    j_open = " open" if active.startswith("jobs-") else ""
+    jobs = (f'<details class="grp"{j_open}><summary>채용 관련 소식</summary><ul>'
+            + f'<li>{link("jobs/index.html", "전체", "jobs-all")}</li>'
+            + "".join("<li>" + link("jobs/" + b["key"] + ".html", b["menu"], "jobs-" + b["key"]) + "</li>" for b in JOBS_BANKS)
+            + '</ul></details>')
     a_open = " open" if active.startswith("analysis") else ""
+    analysis = ""
+    if SHOW_ANALYSIS:
+        analysis = (f'<details class="grp"{a_open}><summary>나의 월간 분석</summary><ul>'
+                    f'<li>{link("analysis/economy.html", "경제 분석", "analysis-economy")}</li>'
+                    f'<li>{link("analysis/local.html", "지역 경제 분석", "analysis-local")}</li></ul></details>')
     return ('<details class="menu" id="menu" open>'
             '<summary class="menu-bar"><span>경제 뉴스 브리핑·분석</span><span class="btn">메뉴</span></summary>'
             '<div class="menu-body">'
             + news_group("주요 경제 뉴스", "main", "index.html", MENU_CTX["main"], lambda m: f"archive/month/{m}.html")
             + news_group("전북 경제 뉴스", "jb", "jb/index.html", MENU_CTX["jb"], lambda m: f"jb/month/{m}.html")
-            + f'<details class="grp"{a_open}><summary>나의 월간 분석</summary><ul>'
-              f'<li>{link("analysis/economy.html", "경제 분석", "analysis-economy")}</li>'
-              f'<li>{link("analysis/local.html", "지역 경제 분석", "analysis-local")}</li></ul></details>'
+            + jobs
+            + analysis
             + '</div></details>')
 
 
@@ -1973,9 +2004,9 @@ def rebuild_jb(data=None):
     site = SITE_JB
     JB_DIR.mkdir(exist_ok=True)
     JB_MONTH.mkdir(parents=True, exist_ok=True)
-    if not JB_NOTES.exists():
+    if SHOW_ANALYSIS and not JB_NOTES.exists():
         JB_NOTES.write_text(NOTES_TEMPLATE, encoding="utf-8")
-    notes = {m: t for (m, k), t in load_notes().items() if k == "지역"}
+    notes = {m: t for (m, k), t in load_notes().items() if k == "지역"} if SHOW_ANALYSIS else {}
     days = load_archive(JB_ARCHIVE)
     keys = sorted(days)
     months = sorted({d[:7] for d in keys} | set(notes))
@@ -2000,7 +2031,8 @@ def rebuild_jb(data=None):
             links.append(f'<a href="{months[n + 1]}.html">다음 달 →</a>')
         label = month_label(m)
         html = page_html([], f"{label} 정리 · {site['name']}", f"{label} 월별 정리", "".join(links),
-                         stories="\n".join(parts), lede="그달에 모은 기사와 직접 쓴 분석을 한곳에 모았습니다.",
+                         stories="\n".join(parts),
+                         lede=("그달에 모은 기사와 직접 쓴 분석을 한곳에 모았습니다." if SHOW_ANALYSIS else "그달에 모은 기사를 한곳에 모았습니다."),
                          site=site, tag_counts=counts, depth=2, active=f"jb-month:{m}")
         (JB_MONTH / f"{m}.html").write_text(html, encoding="utf-8")
 
@@ -2067,6 +2099,18 @@ def analysis_block(m, kind, days, note, base):
                  + "".join(auto) + "</div>")
     parts.append("  </section>")
     return "\n".join(parts)
+
+
+def remove_analysis():
+    """월간 분석을 숨길 때, 예전에 만들어진 분석 페이지를 지웁니다(주소로 직접 들어와도 열리지 않게)."""
+    if not ANALYSIS_DIR.exists():
+        return
+    for f in ANALYSIS_DIR.glob("*.html"):
+        f.unlink()
+    try:
+        ANALYSIS_DIR.rmdir()
+    except OSError:
+        pass
 
 
 def rebuild_analysis():
@@ -2226,18 +2270,11 @@ def main():
             print(f"[전북 오류] {e}")
             traceback.print_exc()
 
-    if not rebuild_only:
-        try:
-            market_update(now)
-        except Exception as e:
-            import traceback
-            print(f"[시장 오류] {e}")
-            traceback.print_exc()
     try:
-        MARKET_CTX["html"] = market_html(now)
+        FX_CTX["html"] = fx_html(now)
     except Exception as e:
-        print(f"[시장 화면 오류] {e}")
-        MARKET_CTX["html"] = ""
+        print(f"[환율 화면 오류] {e}")
+        FX_CTX["html"] = ""
 
     refresh_menu()   # 오늘 기록까지 저장된 뒤에 메뉴를 만들어야 새 날짜가 메뉴에 들어갑니다.
     if records is None:   # 다시 만들기: 가장 최근 보관본으로 첫 화면을 만듭니다.
@@ -2262,8 +2299,19 @@ def main():
         print(f"[전북 오류] {e}")
         traceback.print_exc()
     try:
-        rebuild_analysis()
-        print("나의 월간 분석 페이지 생성 완료")
+        n = rebuild_jobs(now, collect=not rebuild_only)
+        print(f"채용 관련 소식 보관 {n}건")
+    except Exception as e:
+        import traceback
+        print(f"[채용 소식 오류] {e}")
+        traceback.print_exc()
+    try:
+        if SHOW_ANALYSIS:
+            rebuild_analysis()
+            print("나의 월간 분석 페이지 생성 완료")
+        else:
+            remove_analysis()
+            print("나의 월간 분석은 숨김 상태입니다(SHOW_ANALYSIS = False).")
     except Exception as e:
         import traceback
         print(f"[월간 분석 오류] {e}")
