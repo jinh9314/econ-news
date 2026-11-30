@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:10:38.801768+09:00",
+ "updated": "2026-12-01T08:29:09.904782+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -379,9 +379,17 @@
   },
   {
    "bank": "kb",
-   "title": "KB국민은행, 2026 하계 체험형 인턴 모집...24일까지 디지털·IT·AI 3개 부문",
-   "press": "레디앙",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4OUdxQ3NiTUZnUk1FcE4wb3ZDd2YtbmdFV213OXRRb2FCY05QOG9wZk14Q0haaWVCMlNXUFJzWmwyMkw2a1hTNXVncVp3M1hHMnpUTVRpSmFCbGZDVjVtT0tVcXAzRXlD?oc=5",
+   "title": "\"서류 면제 혜택까지\"…KB국민은행, 2026 하계 체험형 인턴 채용 시작",
+   "press": "리드경제",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KUGNUTXdmOW1tLW5JY3BHREh2QmFxZTNybFR4eDA0T25QOUxDVVU2Z0o3ZTdBTHJYUGhhbW12SDBTTEV3ZkQ5OHFtWS1NSS03dEYteEFESlliSmFPSjY5cGFKVGo3VFZiZEdhM0J6MA?oc=5",
+   "date": "2026-06-16",
+   "kind": "인턴"
+  },
+  {
+   "bank": "kb",
+   "title": "KB국민은행, 하계 체험형 인턴 모집…디지털·AI 인재 육성 나서",
+   "press": "오피니언뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PUGlPdnNJalNRWmJYRXN6a1NSOEFxSV8xR0ZzNXBrNHNMbzE3QVphTzVvZmtoTUtKSHBMQURNUEYzbTJVdnd1dWZDc0tuMllfUlRVemZiR3Y1eUItVnRHaDFweHM4MHVjX1A0LWpDNTg0Zw?oc=5",
    "date": "2026-06-16",
    "kind": "인턴"
   },
@@ -464,6 +472,14 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FTkJwWjlkdjlLOVg1R0xWaXpnZWdSRmR1QnVVZE9ZU1ZScTBXeEdMOXlIYklNQmMzVWhXa2kyT3JMVWlvRHlFem94UmFLV2NLd1dzU2JNemNyU1hJQ1pSRk5mbDlNeGxJQkVj0gFwQVVfeXFMTzZzVU5sUzEyam5HVHFlRTZPU2NYeHlpTDZ4a0JWUmFTSFA4ZktyOGx6RmFZVy0waUQ4eEsyYTVDb1N4Qk5qZzZhZTFfcFBUNk5PZzh2cnBxQ0hQUnpCd1l0cGItYTEwVU9Nb1I1X05pcw?oc=5",
    "date": "2026-09-01",
    "kind": "공채 공고"
+  },
+  {
+   "bank": "kb",
+   "title": "[JOB리포트]KB국민은행 하반기 UB 합격 전략은?…선배들이 꼽은 '필기·합숙면접' 공략법",
+   "press": "뉴스투데이",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aYTdSd3psSnhmM0N6b01TN0V1VkdrUk5ZVzFvMUw1WWZDLVBaTVQ2aGRQc0ZqX0tpdWk3MXNBSl9sZG1aRFRPZXlsbFAtbTRRZ2xHQzZBNV9oWmM?oc=5",
+   "date": "2026-09-08",
+   "kind": "전형 소식"
   },
   {
    "bank": "kb",
