@@ -86,6 +86,11 @@ body {
 .menu a[aria-current="page"] { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); font-weight: 700; }
 .menu small { font-size: 12px; font-weight: 400; color: var(--muted); }
 .menu-empty { margin: 6px 14px; font-size: 13px; color: var(--muted); }
+.menu-links { margin-top: 10px; padding-top: 14px; border-top: 1px solid var(--line); }
+.menu-links-h { margin: 4px 0 8px; padding: 0 16px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.menu-links-list { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 14px; }
+.menu .menu-links-list a { display: inline-flex; min-height: 30px; padding: 0 12px; border-radius: 999px; background: var(--surface); font-size: 13px; font-weight: 600; color: var(--text2); }
+.menu .menu-links-list a:hover { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); }
 h2.sec { margin: 14px 0 0; padding: 0 4px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; color: var(--fg); }
 h2.sec:first-child { margin-top: 0; }
 .mynote.todo { border: 1px dashed var(--line); background: transparent; }
@@ -219,98 +224,98 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   <div class="layout">
     <aside class="side">
       <p class="brand"><a href="index.html"><span>경제</span> 뉴스 브리핑 및 분석</a></p>
-<details class="menu" id="menu" open><summary class="menu-bar"><span>경제 뉴스 브리핑·분석</span><span class="btn">메뉴</span></summary><div class="menu-body"><details class="grp" open><summary>주요 경제 뉴스</summary><ul><li><a href="index.html" aria-current="page">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="archive/month/2026-11.html"><span>11월</span><small>7일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>전북 경제 뉴스</summary><ul><li><a href="jb/index.html">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="jb/archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="jb/month/2026-11.html"><span>11월</span><small>6일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>채용 관련 소식</summary><ul><li><a href="jobs/index.html">전체</a></li><li><a href="jobs/kb.html">KB국민</a></li><li><a href="jobs/shinhan.html">신한</a></li><li><a href="jobs/hana.html">하나</a></li><li><a href="jobs/woori.html">우리</a></li><li><a href="jobs/nh.html">NH농협</a></li><li><a href="jobs/kakao.html">카카오뱅크</a></li><li><a href="jobs/kbank.html">케이뱅크</a></li><li><a href="jobs/toss.html">토스뱅크</a></li><li><a href="jobs/jb.html">전북은행</a></li><li><a href="jobs/kj.html">광주은행</a></li></ul></details></div></details>
+<details class="menu" id="menu" open><summary class="menu-bar"><span>경제 뉴스 브리핑·분석</span><span class="btn">메뉴</span></summary><div class="menu-body"><details class="grp" open><summary>주요 경제 뉴스</summary><ul><li><a href="index.html" aria-current="page">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="archive/month/2026-11.html"><span>11월</span><small>7일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>전북 경제 뉴스</summary><ul><li><a href="jb/index.html">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="jb/archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="jb/month/2026-11.html"><span>11월</span><small>6일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>채용 관련 소식</summary><ul><li><a href="jobs/index.html">전체</a></li><li><a href="jobs/kb.html">KB국민</a></li><li><a href="jobs/shinhan.html">신한</a></li><li><a href="jobs/hana.html">하나</a></li><li><a href="jobs/woori.html">우리</a></li><li><a href="jobs/nh.html">NH농협</a></li><li><a href="jobs/kakao.html">카카오뱅크</a></li><li><a href="jobs/kbank.html">케이뱅크</a></li><li><a href="jobs/toss.html">토스뱅크</a></li><li><a href="jobs/jb.html">전북은행</a></li><li><a href="jobs/kj.html">광주은행</a></li></ul></details><div class="menu-links"><p class="menu-links-h">전북대학교</p><div class="menu-links-list"><a href="https://www.jbnu.ac.kr/web/news/notice/sub01.do" target="_blank" rel="noopener">교내공지</a><a href="https://cbe.jbnu.ac.kr/commerce/index.do" target="_blank" rel="noopener">경상대학</a><a href="https://business.jbnu.ac.kr/business/index.do" target="_blank" rel="noopener">경영학과</a><a href="https://econo.jbnu.ac.kr/econo/index.do" target="_blank" rel="noopener">경제학과</a><a href="https://account.jbnu.ac.kr/account/index.do" target="_blank" rel="noopener">회계학과</a><a href="https://trade.jbnu.ac.kr/trade/index.do" target="_blank" rel="noopener">국제무역학과</a><a href="https://career.jbnu.ac.kr/career/index.do" target="_blank" rel="noopener">취업진로지원과</a><a href="https://fieldwork.jbnu.ac.kr/" target="_blank" rel="noopener">현장실습지원센터</a></div><p class="menu-links-h">대외활동 및 인턴</p><div class="menu-links-list"><a href="https://linkareer.com/" target="_blank" rel="noopener">링커리어</a><a href="https://www.campuspick.com/" target="_blank" rel="noopener">캠퍼스픽</a><a href="https://jasoseol.com/" target="_blank" rel="noopener">자소설닷컴</a><a href="https://www.catch.co.kr/" target="_blank" rel="noopener">캐치</a><a href="https://www.jbintern.or.kr/" target="_blank" rel="noopener">전북청년 직무인턴</a><a href="https://www.2030db.go.kr/user/youthIntern/selectYouthInternList.do" target="_blank" rel="noopener">청년인재DB</a><a href="https://www.work24.go.kr/" target="_blank" rel="noopener">고용24</a></div></div></div></details>
     </aside>
     <div class="wrap">
       <header class="head">
-        <div class="head-top"><p class="date">갱신 2026.11.30 MON 15:31</p><div class="fx" id="fx"><div class="fx-chips"><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-usd">달러 <b>1,334.9</b><small class="down">▼ 0.73%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-jpy">엔(100엔) <b>836.7</b><small class="down">▼ 0.90%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-eur">유로 <b>1,462.6</b><small class="down">▼ 0.89%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-cny">위안 <b>200.60</b><small class="down">▼ 0.64%</small></button></div><div class="fx-panel" id="fx-usd" hidden><p class="fx-title">달러 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="달러 최근 30일 그래프"><polyline points="0.0,23.3 9.2,26.7 18.5,28.8 27.7,20.7 36.9,18.9 46.1,25.3 55.4,18.8 64.6,4.0 73.8,16.6 83.0,24.9 92.3,27.1 101.5,30.0 110.7,26.8 120.0,29.2 129.2,27.8 138.4,31.9 147.6,36.0 156.9,24.4 166.1,14.4 175.3,19.0 184.5,18.1 193.8,18.9 203.0,29.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 1,358.7 · 최저 1,328.5</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 0.42%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-jpy" hidden><p class="fx-title">엔(100엔) <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="엔(100엔) 최근 30일 그래프"><polyline points="0.0,15.0 9.2,18.0 18.5,14.4 27.7,12.9 36.9,14.1 46.1,18.2 55.4,15.0 64.6,4.0 73.8,10.3 83.0,17.5 92.3,25.4 101.5,30.3 110.7,29.9 120.0,29.1 129.2,26.3 138.4,29.9 147.6,36.0 156.9,20.0 166.1,15.8 175.3,18.9 184.5,19.8 193.8,20.0 203.0,28.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 858.2 · 최저 830.4</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 1.40%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-eur" hidden><p class="fx-title">유로 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="유로 최근 30일 그래프"><polyline points="0.0,17.9 9.2,20.1 18.5,18.2 27.7,10.1 36.9,11.8 46.1,9.0 55.4,8.4 64.6,4.0 73.8,9.4 83.0,12.7 92.3,20.6 101.5,25.8 110.7,26.1 120.0,30.4 129.2,31.4 138.4,35.4 147.6,36.0 156.9,29.3 166.1,27.4 175.3,28.3 184.5,29.8 193.8,27.3 203.0,34.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 1,517.0 · 최저 1,460.2</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 1.99%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-cny" hidden><p class="fx-title">위안 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="위안 최근 30일 그래프"><polyline points="0.0,22.8 9.2,25.2 18.5,25.5 27.7,16.2 36.9,19.6 46.1,26.2 55.4,18.7 64.6,4.0 73.8,17.3 83.0,25.3 92.3,27.7 101.5,30.2 110.7,27.7 120.0,29.0 129.2,27.4 138.4,31.9 147.6,36.0 156.9,26.4 166.1,13.3 175.3,18.0 184.5,19.5 193.8,16.9 203.0,26.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 203.67 · 최저 199.27</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 0.24%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div></div></div>
+        <div class="head-top"><p class="date">갱신 2026.11.30 MON 16:09</p><div class="fx" id="fx"><div class="fx-chips"><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-usd">달러 <b>1,334.9</b><small class="down">▼ 0.73%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-jpy">엔(100엔) <b>836.7</b><small class="down">▼ 0.90%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-eur">유로 <b>1,462.6</b><small class="down">▼ 0.89%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-cny">위안 <b>200.60</b><small class="down">▼ 0.64%</small></button></div><div class="fx-panel" id="fx-usd" hidden><p class="fx-title">달러 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="달러 최근 30일 그래프"><polyline points="0.0,23.3 9.2,26.7 18.5,28.8 27.7,20.7 36.9,18.9 46.1,25.3 55.4,18.8 64.6,4.0 73.8,16.6 83.0,24.9 92.3,27.1 101.5,30.0 110.7,26.8 120.0,29.2 129.2,27.8 138.4,31.9 147.6,36.0 156.9,24.4 166.1,14.4 175.3,19.0 184.5,18.1 193.8,18.9 203.0,29.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 1,358.7 · 최저 1,328.5</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 0.42%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-jpy" hidden><p class="fx-title">엔(100엔) <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="엔(100엔) 최근 30일 그래프"><polyline points="0.0,15.0 9.2,18.0 18.5,14.4 27.7,12.9 36.9,14.1 46.1,18.2 55.4,15.0 64.6,4.0 73.8,10.3 83.0,17.5 92.3,25.4 101.5,30.3 110.7,29.9 120.0,29.1 129.2,26.3 138.4,29.9 147.6,36.0 156.9,20.0 166.1,15.8 175.3,18.9 184.5,19.8 193.8,20.0 203.0,28.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 858.2 · 최저 830.4</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 1.40%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-eur" hidden><p class="fx-title">유로 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="유로 최근 30일 그래프"><polyline points="0.0,17.9 9.2,20.1 18.5,18.2 27.7,10.1 36.9,11.8 46.1,9.0 55.4,8.4 64.6,4.0 73.8,9.4 83.0,12.7 92.3,20.6 101.5,25.8 110.7,26.1 120.0,30.4 129.2,31.4 138.4,35.4 147.6,36.0 156.9,29.3 166.1,27.4 175.3,28.3 184.5,29.8 193.8,27.3 203.0,34.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 1,517.0 · 최저 1,460.2</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 1.99%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-cny" hidden><p class="fx-title">위안 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="위안 최근 30일 그래프"><polyline points="0.0,22.8 9.2,25.2 18.5,25.5 27.7,16.2 36.9,19.6 46.1,26.2 55.4,18.7 64.6,4.0 73.8,17.3 83.0,25.3 92.3,27.7 101.5,30.2 110.7,27.7 120.0,29.0 129.2,27.4 138.4,31.9 147.6,36.0 156.9,26.4 166.1,13.3 175.3,18.0 184.5,19.5 193.8,16.9 203.0,26.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>10.28</span><span>최고 203.67 · 최저 199.27</span><span>11.27</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 0.24%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div></div></div>
         <h1>주요 경제 뉴스</h1>
         <p class="lede">주요 언론사의 금융경제 기사를 매일 아침 4건 골라 정리합니다.</p>
         <nav class="nav"></nav>
       </header>
-  <div class="filter" role="group" aria-label="분야 고르기"><button type="button" data-tag="" aria-pressed="true">전체</button><button type="button" data-tag="무역" aria-pressed="false">무역</button><button type="button" data-tag="기업·산업" aria-pressed="false">기업·산업</button><button type="button" data-tag="금융" aria-pressed="false">금융</button><button type="button" data-tag="경제" aria-pressed="false">경제</button></div>
+  <div class="filter" role="group" aria-label="분야 고르기"><button type="button" data-tag="" aria-pressed="true">전체</button><button type="button" data-tag="증시" aria-pressed="false">증시</button><button type="button" data-tag="기업·산업" aria-pressed="false">기업·산업</button><button type="button" data-tag="금융" aria-pressed="false">금융</button></div>
       <main class="sheet">
 
-    <article class="story" data-tags="금융|기업·산업">
-      <div class="main">
-        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">금융</span><span class="chip-tag">기업·산업</span><span class="when">11.30 15:08</span></div>
-        <h2>신한은행 베트남 법인 해킹 시도로 <span class="t">인터넷뱅킹</span> 일시 중단</h2>
-        <ul class="pts">
-          <li>신한은행 베트남 법인(신한베트남)은 외부의 비정상 접근 시도를 확인해 27일 새벽 인터넷뱅킹을 중단했다가 28일 밤 서비스를 재개했다.</li>
-          <li>국외 점포 보안 관제 점검 과정에서 외부 침입 의심 징후가 탐지되자 서비스를 멈춘 것이며, 고객 정보나 자산이 유출되지 않았음을 확인한 뒤 재개했다.</li>
-          <li>재개 후 접속이 한꺼번에 몰려 일부 기능에 과부하가 걸렸고, 은행은 주말 동안 특별영업을 하며 고객 불편을 줄이려 했다.</li>
-          <li>앞서 신한은행 본점에서도 9월 말 AI 에이전트를 활용한 것으로 보이는 해킹으로 약 2만5천명의 고객 정보가 유출된 바 있다.</li>
-        </ul>
-        <div class="why"><p class="why-h">왜 중요할까요?</p><p>은행 인터넷뱅킹이 멈추면 고객은 송금이나 결제를 하지 못해 생활에 직접적인 불편을 겪게 됩니다. 금융사의 보안 사고는 고객 정보 유출과 신뢰 하락으로 이어질 수 있어, 금융 기관이 보안 투자를 중요하게 다루는 이유입니다.</p></div>
-        <p class="src">연합뉴스 11.30 15:08 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130122800002" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
-      </div>
-      <aside class="terms" aria-label="용어 풀이">
-        <p class="terms-h">용어 풀이</p>
-        <dl>
-          <dt>인터넷뱅킹</dt>
-          <dd>컴퓨터나 스마트폰으로 은행에 가지 않고 조회, 이체, 대출 신청 등을 하는 서비스입니다.</dd>
-        </dl>
-      </aside>
-    </article>
-    <article class="story" data-tags="금융|경제">
-      <div class="main">
-        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">금융</span><span class="chip-tag">경제</span><span class="when">11.30 15:00</span></div>
-        <h2><span class="t">한국은행</span>·부산근현대역사관, 바다와 도시 잇는 기획전 개최</h2>
-        <ul class="pts">
-          <li>한국은행과 부산근현대역사관이 12월 1일부터 내년 3월 28일까지 공동 기획전 &#x27;해시계(海市繼), 바다와 도시를 잇다&#x27;를 부산근현대역사관 금고 미술관에서 연다.</li>
-          <li>이 미술관은 옛 한국은행 부산본부 건물 지하에 있던 금고 시설을 활용해 조성됐으며, 한국은행이 소장한 미술품을 외부에서 처음 선보이는 전시이다.</li>
-          <li>한국은행 소장 미술품과 지역 청년 예술가의 작품 40여 점이 전시되어, 부산의 정체성을 다시 생각해 볼 계기가 될 것으로 기대된다.</li>
-        </ul>
-        <div class="why"><p class="why-h">왜 중요할까요?</p><p>중앙은행이 보유한 미술품을 일반에 공개하는 것은 금융기관이 지역사회와 소통하는 한 방식입니다. 금융 기관의 공간과 역사를 돌아보는 전시를 통해 우리가 살고 있는 도시와 지역의 특성을 생각해 볼 수 있습니다.</p></div>
-        <p class="src">연합뉴스 11.30 15:00 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130077900051" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
-      </div>
-      <aside class="terms" aria-label="용어 풀이">
-        <p class="terms-h">용어 풀이</p>
-        <dl>
-          <dt>한국은행</dt>
-          <dd>우리나라의 중앙은행입니다. 기준금리를 정하고 화폐를 발행하며 물가와 금융의 안정을 지키는 일을 맡습니다.</dd>
-        </dl>
-      </aside>
-    </article>
-    <article class="story solo" data-tags="무역|기업·산업">
-      <div class="main">
-        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">무역</span><span class="chip-tag">기업·산업</span><span class="when">11.30 15:00</span></div>
-        <h2>수출 1조달러 한국, 차세대 성장 전략 논의</h2>
-        <ul class="pts">
-          <li>한국무역협회는 30일 서울 코엑스에서 수출 1조달러 달성을 기념하는 &#x27;2026 KITA 국제 콘퍼런스&#x27;를 열고 미래 산업과 통상 전략을 논의했다.</li>
-          <li>지정학적 경쟁이 심화하고 미국발 관세 장벽이 늘어나는 가운데 주요국들은 새 무역협정을 맺으며 교역 상대를 다변화하고 있다.</li>
-          <li>전문가들은 새 수출 품목을 발굴하고 민관이 역할을 나눠 차세대 산업을 키우며, 미국과 중견국 등과의 협력을 강화해야 한다고 제언했다.</li>
-          <li>이날 행사에는 윤진식 무역협회 회장 등 350여명이 참석했다.</li>
-        </ul>
-        <div class="why"><p class="why-h">왜 중요할까요?</p><p>수출은 기업의 매출과 일자리, 나아가 국가 경제 성장에 직결되므로 교역 상대와 주력 산업이 바뀌는 흐름은 우리 경제 전반에 영향을 줍니다. 관세가 높아지면 수출품의 가격 경쟁력이 떨어질 수 있어, 이 소식은 특정 시장에 기대는 수출 구조의 한계를 생각해 볼 계기가 됩니다.</p></div>
-        <p class="src">연합뉴스 11.30 15:00 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130087800003" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
-      </div>
-    </article>
     <article class="story" data-tags="기업·산업|금융">
       <div class="main">
-        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">기업·산업</span><span class="chip-tag">금융</span><span class="when">11.30 14:42</span></div>
-        <h2>메디콕스, 약 40억원 규모 제3자배정 <span class="t">유상증자</span> 결정</h2>
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">기업·산업</span><span class="chip-tag">금융</span><span class="when">11.30 16:02</span></div>
+        <h2>태영건설, 380억원 규모 제3자배정 증자 결정</h2>
         <ul class="pts">
-          <li><span class="t">코스닥</span> <span class="t">상장</span>사 메디콕스가 약 40억원을 조달하기 위해 제3자배정 유상증자를 결정했다고 30일 공시했다.</li>
-          <li>회사는 운영자금 등을 마련하려는 목적으로 이번 증자를 추진했다.</li>
-          <li>신주는 주당 998원에 <span class="t">보통주</span> 400만8천16주가 발행되며, 배정 대상자는 씨오홀딩스투자조합이다.</li>
+          <li>태영건설은 380억원 조달을 위해 주당 2천310원에 신주 1천646만4천288주를 발행하는 제3자배정 <span class="t">유상증자</span>를 결정했다고 30일 공시했다.</li>
+          <li>증자 대상자는 신한투자증권(367만7천534주)과 DB증권(273만8천955주) 등 <span class="t">금융채</span>권기관이다.</li>
+          <li>회사 측은 <span class="t">출자전환</span>을 통해 재무구조를 개선하는 것이 증자의 목적이라고 밝혔다.</li>
         </ul>
-        <div class="why"><p class="why-h">왜 중요할까요?</p><p>기업이 유상증자를 하면 새 주식이 발행되어 기존 주주의 지분 비율이 달라질 수 있습니다. 투자자는 이런 공시를 통해 기업이 자금을 어떻게 마련하는지 살펴볼 수 있어 기업 상황을 이해하는 데 도움이 됩니다.</p></div>
-        <p class="src">연합뉴스 11.30 14:42 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130111900008" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>출자전환은 빌려준 돈을 주식으로 바꾸는 방식이라 회사의 빚 부담은 줄어들지만, 새 주식이 늘어나 기존 주주의 지분 비율은 낮아질 수 있습니다. 기업의 재무 건전성은 거래처와 채권자, 주주의 판단에 영향을 주므로 이런 자금 조달 소식은 경제 흐름을 이해하는 데 중요합니다.</p></div>
+        <p class="src">연합뉴스 11.30 16:02 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130136700008" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
       </div>
       <aside class="terms" aria-label="용어 풀이">
         <p class="terms-h">용어 풀이</p>
         <dl>
           <dt>유상증자</dt>
           <dd>기업이 새 주식을 발행해 투자자에게 돈을 받고 파는 것입니다. 회사에 자금이 들어오지만 주식 수가 늘어 기존 주주의 지분 비율은 낮아질 수 있습니다.</dd>
-          <dt>주가지수</dt>
-          <dd>여러 종목 주가를 하나로 묶어 시장 전체의 흐름을 보여주는 수치입니다. 코스피가 대표적입니다.</dd>
-          <dt>상장</dt>
-          <dd>기업의 주식이 거래소에서 누구나 사고팔 수 있도록 등록되는 것입니다. 기업은 이를 통해 일반 투자자에게서 자금을 모을 수 있습니다.</dd>
-          <dt>보통주</dt>
-          <dd>우리가 흔히 거래하는 일반적인 주식입니다. 주주총회에서 의결권을 행사할 수 있고, 이익이 나면 배당을 받을 수 있습니다.</dd>
+          <dt>금융채</dt>
+          <dd>은행 같은 금융회사가 대출 등에 쓸 돈을 마련하려고 발행하는 채권입니다.</dd>
+          <dt>대출금 출자전환</dt>
+          <dd>기업이 갚지 못하는 대출금을 채권자인 금융회사가 그 기업의 주식으로 바꿔 받아 채무를 줄여 주는 일입니다.</dd>
         </dl>
       </aside>
+    </article>
+    <article class="story" data-tags="증시|금융">
+      <div class="main">
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">증시</span><span class="chip-tag">금융</span><span class="when">11.30 15:47</span></div>
+        <h2><span class="t">증안펀드</span> 확대 기대에 증권주 2거래일 연속 강세</h2>
+        <ul class="pts">
+          <li>30일 유가증권시장에서 주요 증권주가 일제히 강세로 마감했으며, 한국<span class="t">금융지주</span>는 11.89% 올라 상승폭이 가장 컸다.</li>
+          <li>증안펀드 규모 확대 논의로 증시 반등 기대가 커진 가운데, 금융권은 기존 약정액 10조7천600억원에 대한 출자금 납입을 즉시 시작하기로 결정했다.</li>
+          <li>증안펀드가 가동되어 증시가 반등하고 <span class="t">거래대금</span>이 늘면 증권사 실적도 개선될 가능성이 있으나, 실제 자금 집행까지는 시간이 걸릴 수 있다는 분석이다.</li>
+          <li>인공지능(AI) 관련 불확실성과 <span class="t">기준금리 인상</span>에 따른 금리 변동성이 남아 있어 증권주에는 선별적 접근이 필요하다는 의견이다.</li>
+        </ul>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>증권사의 수익은 거래량과 주가 흐름에 따라 크게 달라지므로, 증시 변동은 증권사 실적과 주식 투자자의 수익에 직접 영향을 줍니다. 금리가 오르면 채권 가격이 떨어지고 증권사의 운용 손익도 흔들릴 수 있다는 점을 함께 알아두면 좋습니다.</p></div>
+        <p class="src">연합뉴스 11.30 15:47 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130033851008" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
+      </div>
+      <aside class="terms" aria-label="용어 풀이">
+        <p class="terms-h">용어 풀이</p>
+        <dl>
+          <dt>증안펀드</dt>
+          <dd>주식시장이 급격히 불안해질 때 시장을 안정시키기 위해 금융권이 돈을 모아 조성하는 펀드입니다. 증권시장안정펀드의 줄임말입니다.</dd>
+          <dt>금융지주회사</dt>
+          <dd>은행, 증권, 보험 같은 여러 금융회사를 자회사로 거느리며 경영을 총괄하는 모회사를 말합니다.</dd>
+          <dt>거래대금</dt>
+          <dd>일정 기간 동안 거래된 주식의 금액을 모두 합한 값입니다. 주식 수가 아닌 돈의 규모라서 시장의 열기를 가늠하는 데 쓰입니다.</dd>
+          <dt>금리 인상</dt>
+          <dd>중앙은행이 기준이 되는 금리를 올리는 일입니다. 대출 이자 부담이 커지고 소비와 투자가 줄어 물가 상승세를 누르는 효과가 있습니다.</dd>
+        </dl>
+      </aside>
+    </article>
+    <article class="story" data-tags="증시|금융">
+      <div class="main">
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">증시</span><span class="chip-tag">금융</span><span class="when">11.30 15:37</span></div>
+        <h2><span class="t">코스피</span>, 증안펀드 기대감에 4거래일 만에 5,000선 회복</h2>
+        <ul class="pts">
+          <li>코스피가 30일 전장 대비 6.21% 뛰어 5,221.17로 마감하며 4거래일 만에 5,000선을 다시 웃돌았다.</li>
+          <li>증권시장안정<span class="t">펀드</span>(증안펀드) 도입에 대한 시장의 기대감이 매수세를 끌어올린 배경으로 작용했다.</li>
+          <li>3거래일 연속 상승세를 이어가는 가운데 코스닥도 27.56포인트(3.89%) 올라 736.55로 장을 닫았다.</li>
+        </ul>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>주가지수는 주식시장 전체의 분위기를 보여 주는 지표입니다. 따라서 지수의 등락은 개인 투자자의 자산 가치와 기업의 자금 조달 여건에 영향을 줍니다.</p></div>
+        <p class="src">연합뉴스 11.30 15:37 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261130129300008" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
+      </div>
+      <aside class="terms" aria-label="용어 풀이">
+        <p class="terms-h">용어 풀이</p>
+        <dl>
+          <dt>주가지수</dt>
+          <dd>여러 종목 주가를 하나로 묶어 시장 전체의 흐름을 보여주는 수치입니다. 코스피가 대표적입니다.</dd>
+          <dt>펀드</dt>
+          <dd>여러 사람에게서 모은 돈을 전문가가 주식, 채권 등에 투자하고 그 성과를 투자한 몫에 따라 나누는 상품입니다.</dd>
+        </dl>
+      </aside>
+    </article>
+    <article class="story solo" data-tags="증시">
+      <div class="main">
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">증시</span><span class="when">11.30 15:34</span></div>
+        <h2><a href="https://www.yna.co.kr/view/AKR20261130128500008" target="_blank" rel="noopener">[속보] 코스피, 6.2% 급등해 5,221…코스닥 3.8%↑</a></h2>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>주가는 기업의 실적과 경제 전망을 반영해 움직입니다. 주가 변동은 투자자의 자산뿐 아니라 기업의 자금 조달과 경기 분위기에도 영향을 줍니다.</p></div>
+        <p class="src">연합뉴스 11.30 15:34 기사에서 가져온 문장이며, 전체 내용은 <a href="https://www.yna.co.kr/view/AKR20261130128500008" target="_blank" rel="noopener">원문</a>에서 볼 수 있습니다.</p>
+      </div>
     </article>
       </main>
       <p class="foot">'AI가 새로 쓴 요약'이라고 표시된 기사의 헤드라인과 요약, 해설은 AI가 언론사 기사를 참고해 사실만 새로 쓴 것이라 틀린 내용이 있을 수 있습니다. 중요한 내용은 원문으로 확인하세요. 기사 문장의 저작권은 각 언론사에 있습니다. 용어 풀이는 한국은행 경제금융용어 700선의 용어를 바탕으로 쉬운 말로 새로 쓴 것이라 정확한 정의는 한국은행 자료를 확인하세요. 투자 조언이 아닙니다.</p>
