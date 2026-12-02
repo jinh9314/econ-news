@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:29:09.904782+09:00",
+ "updated": "2026-12-02T09:03:03.100208+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -7,6 +7,14 @@
    "press": "연합뉴스",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00MlpfbkZmTDUwSm5fSzJZSHRzNlhuZVg1R2xkS09kdGVkQUc4MXB3Y0pfVW9nQkUwQ25KeFFLdEZZdURvbElGSVJkMFl2bmRiT3pkNWFmYnJFbG_SAWBBVV95cUxNQ0xmR25tZlRzeTM3aDV4UkYxNHlQZ3Z2QUJmblIwWTJ2NlM0Y3NseXdpMDdGMEtmenh0OHdXTjBxS0lvYU0tUEtiV1Z1a3lJOG9qVlJ0eEkyR2FHWERfTVI?oc=5",
    "date": "2026-06-05",
+   "kind": "인턴"
+  },
+  {
+   "bank": "hana",
+   "title": "대구소프트웨어마이스터고 3학년 신지윤 학생, 하나은행 채용연계형 인턴 최종 합격!",
+   "press": "영남신문",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxTmlDcmlVSlFGbkdTSEFwckJTbGVhMGZRX0lTRl9tdlZMYm8xam9LZGNvRFAtSGk0NHhmLTdBZFI5R0lXYVRpYXFQVVVGY3UtN2lFd0JjZDREQV9wOXdObjVrMWRaUmRRazlwZkln?oc=5",
+   "date": "2026-08-24",
    "kind": "인턴"
   },
   {
@@ -39,6 +47,14 @@
    "press": "CEO스코어데일리",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zTE1YSTFxUmRZTFNVTzN3eFBBbkEzM2tnX0dudzA3Nk1kSHRuS0I0SDludjZ1NWpQbVRlSFc0QzF2X3BsYkpZZGFYUWRycENhUzR1TVkxNVVDNTlMSzJnOUk5LVF6dWRyS0Fv?oc=5",
    "date": "2026-09-09",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "hana",
+   "title": "고신대학교 대학일자리플러스센터(고교생 맞춤형 고용서비스), 하나은행 현직자와 함께하는 「채용 매칭데이 Working GO」 개최",
+   "press": "국제신문",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUktGN0FlTFhrUmR5X2tJVjVMVEZadE5xSktoWkpBUVpTRENDMy0yelk0ZS0zQnhZVXJvMlJBRWpfQ0xsWXIwNUQxcVQxQzhBTUFSdUU1djJ4RDFzRlRDcE5wRUktbHVFUlpDTWFaQlUxMDczeElPbVZ1eTVjZ1FyTEhDT29xZ2JJeFQxanhn?oc=5",
+   "date": "2026-09-10",
    "kind": "그 밖의 채용"
   },
   {
@@ -411,9 +427,9 @@
   },
   {
    "bank": "kb",
-   "title": "[금융로드] “278만 외국인 잡아라” KB국민은행, ‘Global Star 서포터즈’ 첫 출범",
-   "press": "뉴스로드",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9selM0VmZhSVZjYTN4Zk1qNllNRDFlay1xVDlkd1pRUmgxWlpfSm9STmR0WkhWaldzTU5DNWJRUndIU3luMjhydWhlTGZqX19BaDZkZlRtZUpZY3lEd3FQekxjX0xSZXQ5cWdN0gFvQVVfeXFMTUhoNHV4YVZOLW92bzJIQnpBV1VVNDNCTzNRN0tFVHhkQ2RsaFJ2Wk1laVpZLTBmZ2Q2aVo0MEpTUkxZUldha3RUTkQ2QTRaZTFFVEJXdDZQcDBFXzJ5cmE2bElZekRBSWxaaVB3VjZr?oc=5",
+   "title": "KB국민은행 외국인 고객패널 ‘Global Star 서포터즈’ 가동",
+   "press": "인더뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TWHlTY0lwRldBcURELWxGM25STTJfT3BvakVmbWFJOElKUjhRbGpMdVA3bWFkdXp1YXNNanJ0SVVSYm1hNHo2bHZ2MDVPRmJCaWxoV2ZkdWk4Y25zOE5IeWdJWGo?oc=5",
    "date": "2026-08-23",
    "kind": "서포터즈"
   },
@@ -435,9 +451,17 @@
   },
   {
    "bank": "kb",
-   "title": "KB국민은행, 2026년 하반기 신입·경력직 180여 명 채용",
-   "press": "라이센스뉴스",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hdUUwSGRHcWZnTkZzSTM5WVl1ZC1zQWVkQ2l5bHNNbEJjYk5ZUy0wR1VGU09XUzI2eTYycEhCSklpR2QtMXJJam1NeVd0cW5QdEViVm5xV21aNnM3NEZzZ2I4UXlTYW5wVkpJ?oc=5",
+   "title": "KB국민은행, '26년 하반기 신입·경력 180명 채용…ICT·ESG 등 6개 부문 선발",
+   "press": "금융계",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zQms2VGxGeDItR2x2OFlNa0NkTUVfUTIzbl9FakpadTBtNUd5QVhXQXZYdTFieUhoUW13OVN2YlhXV0l3OWh0Y0hsX3NYYWF1cnlTNVRwbEhRTEQyWWpCWFdLNFJ4YzTSAWtBVV95cUxOMnZaZDd5RWUwSWltVmJvV3huekR6U1Q1dGhOX0JXdTktWDNDNzdNX250MnE5T0tKNnRsSW40emFxREF1c2ZZTEhucEpJRm5BX0hUVFBlQXhIMy1Xd0kzUjEzN0Izbm5FN1RRdw?oc=5",
+   "date": "2026-09-01",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "kb",
+   "title": "KB국민은행, 2026년 하반기 신입행원 및 경력직 채용 실시",
+   "press": "kjtimes",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpOVhFNDVxR1RQMWhVOExkWWo5SXktVTJURjMzd1d3RjkwSVpod2FYUWE4eEI1NmRSZEJONnNsTWc1VF9fdHpUd0VTOVUycDNpOXN6V2lkZXVYZG5OQVY4?oc=5",
    "date": "2026-09-01",
    "kind": "공채 공고"
   },
@@ -456,14 +480,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zRGlyVE80ZFFDZml6YjJPTEVYb2JyUTJvOUVXME5SWndhbzNWOGhXaWlFQVFIYmZ5NnpwTG1RcmtPSnNLanV5RGVPdXdEYTFHNjZ0SXZB?oc=5",
    "date": "2026-09-01",
    "kind": "그 밖의 채용"
-  },
-  {
-   "bank": "kb",
-   "title": "KB국민은행, 하반기 신입행원 및 경력직 채용...총 180명 규모",
-   "press": "조세일보",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuYjF2dHB6SnVUejdPckEzX2tWMGlkUk5vNlFQM3ZrRzNNUFJLUi1mV19QMlVuQkhUM09jbkpvTzRGU2I2V2FlTTN2bUxnYXJWN204QnF4M1N6U3ZRX1pv?oc=5",
-   "date": "2026-09-01",
-   "kind": "공채 공고"
   },
   {
    "bank": "kb",
@@ -495,6 +511,14 @@
    "press": "한국금융신문",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XSklyUlBDVWE0RGRfU0MwaVJjTENjMWJoaFdxMjRiVFV4MXNOQXI3VWZNT3lmNW9HaVB3bnRNUjZqVzdsT1dEMnYxVW1ta3YyY01hTTI5SEIwektwZVFzWHYzUHEwNjhOTUk0Ui0wT1oyRzg2cVFFZ3J1Ujk?oc=5",
    "date": "2026-09-15",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "kb",
+   "title": "KB국민은행 신입 25% '지역인재'로...지방 영업망 재정비 한다",
+   "press": "인사이트코리아",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YOHBGaVRYX3NBSkpEaWNmR2NzeTRzQXJtTDM3SGMxcjZIb0hBenZaSGNuaEJrLUdJamNja3paWlFsTW15bnJla0NaRElDV3pMYlFRWUx2UnhxNFl4LVBMeWVlSTlCQjBjU2poNzNLd29pb1nSAXdBVV95cUxPcVV2LUVGeFdTTEFnaW9vZzVBZVZIYTc4YkszV2FEeTg2cmpDQzg3ei1aLU02V3g4OEI5T0FOc0k4MU82ZmFoNXhiakppclFYR3E3NHdaNmZ5RkdKTU94ejdUdUVRNmpJUURyQkQ5bVRBY2REZGNGYw?oc=5",
+   "date": "2026-09-23",
    "kind": "그 밖의 채용"
   },
   {
