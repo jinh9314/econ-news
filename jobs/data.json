@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:03:03.100208+09:00",
+ "updated": "2026-12-03T09:23:04.922012+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -459,6 +459,14 @@
   },
   {
    "bank": "kb",
+   "title": "KB국민은행, 2026 하반기 공채 개시…지역균형·사회적 배려 전형 확대",
+   "press": "뉴스드림",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82R2EyYTlucWhIY1BoRWU3SjQ4b2VmX0xmS0Y3NlJoSkZ5VWhIak44aTZfYWl1ZHZCSU4wQ0F4UG5VU2R0cnRSMnFDUTJLR1REMFpJY2gwbVBkRVVuUG5Hbkw3cGJCekNDVWln0gFuQVVfeXFMTUc0OFVCVEdtN0VlLWlyWW16Q2lmQmt0dFNfOG8wWGp6dXlROVdxcDdWZDBvdWFURUpNQXlEMXo2Ykg3WG9XVmcwT3pXOVFhcWJpZFZWWkZNNVV5V1dtLXp5c1VHUXV4dVBSbFZDaUE?oc=5",
+   "date": "2026-09-01",
+   "kind": "전형 소식"
+  },
+  {
+   "bank": "kb",
    "title": "KB국민은행, 2026년 하반기 신입행원 및 경력직 채용 실시",
    "press": "kjtimes",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpOVhFNDVxR1RQMWhVOExkWWo5SXktVTJURjMzd1d3RjkwSVpod2FYUWE4eEI1NmRSZEJONnNsTWc1VF9fdHpUd0VTOVUycDNpOXN6V2lkZXVYZG5OQVY4?oc=5",
@@ -811,18 +819,18 @@
   },
   {
    "bank": "shinhan",
-   "title": "신한은행, '하계 체험형 청년 인턴' 50명 모집 시작",
-   "press": "뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LXzFUZnE5UGg0OTFDTmV4dDNxQkp6NjFKa0d0UDhMMXVPNEpkZHJ1UWgtM0ZwdHZLRlVQYnhHajBIdnlWZ1pEajdMd3p0VTBSX19iSjZ1NXE4M1Zl?oc=5",
+   "title": "신한은행, '2026년 하계 체험형 청년인턴' 50명 모집",
+   "press": "오피니언뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15NFpfOGZJTWdlb2FhdWtmQmd6YWYxVEZBU3hnSkRVQ3VJSV9ickZVYy1XYXNuY1h0cGlBd2VleXBzYldfbFdfUHAtYVN4M1d1QjVkcWM0YzJhSUZNR3VjV3hjRFF3eVpzSnIyak1HdU5sdw?oc=5",
    "date": "2026-06-15",
    "kind": "인턴"
   },
   {
    "bank": "shinhan",
-   "title": "신한은행, 2026년 하계 체험형 청년인턴 채용 실시",
-   "press": "디지털비즈온",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jNk5wdzVrOWNua1gtVWtoWTR5c0xQRExWS2wxUUhtTFdrQnBzdUV2bFhvWUdNV2VaTUc0ZTVHM1VSdmdFR3otUTVYSnI0aTVONmV2ckNXc0ZUTk4yS0ZDQXRROHJfV3YwOHRUMUpSajXSAXRBVV95cUxNaWZnQlhOQVI5c2ZnbmJIUFhmLUs5eGRpUFhzWnN2TktXbzVCWnJ0R3lRNG5KMFpoVHlNZHFSUGtDd3RkM3NKVWVhOTVJQjZPWlJBSHdWRTBaNE8wOEVZQzNZdXRHUUJZVnl0aGVwMGNfVXZxdg?oc=5",
-   "date": "2026-06-15",
+   "title": "KB국민·신한은행 00명 규모 하계 체험형 인턴 선발",
+   "press": "지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yOURQVUVlbkNJZGthMS00S3dyX2xiR0VwWGNaVHE2ajVoU0VheE5WSUZadzdPdVc1Q2hLUGxKdEk3bWZ1UkZQeWl3WXlBTlc2M0ZMNkJB?oc=5",
+   "date": "2026-06-16",
    "kind": "인턴"
   },
   {
@@ -931,25 +939,17 @@
   },
   {
    "bank": "toss",
-   "title": "[카드] 토스뱅크, 서버 디벨로퍼 채용연계형 인턴십 모집",
-   "press": "프라임경제",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JeXU3YmJ3N3F0c0RKazc0SGlvZC1uUlFnUEpzR3ZmdFJ2NnJ5WWtaR2FWMUtvXzFVcURQbWh0Y3JhZlZ0U2gzNmM4YThuX1JseV8wMGlfakhSRllXRzBFME1FWVJTS0tyVnJMaGdQaGF0QQ?oc=5",
+   "title": "[게시판] 토스뱅크, 서버 개발자 채용연계형 인턴 모집",
+   "press": "연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JY0VNcE1QVzR5MTlzdVdrdFJSOGVidGdaUFdrN1VHZXdGbEhpVHpTZ3FZREhFNGNINUpCMVRUSEx1Q1BSbTl0emRSSl94cnc3dGJWeUpqQ1U3WE3SAWBBVV95cUxQbWFtT01wSHhtb3JMTHVodGgwazcwNHpnZ25INmpUZUF3a0RhTXJPenFIVkNhNGp0MWJENkxmendRVkw5NnNVNzJicXUtQTFadk9JRFA2QnZtX0hvblVzOEE?oc=5",
    "date": "2026-08-04",
    "kind": "인턴"
   },
   {
    "bank": "toss",
-   "title": "토스뱅크, 개발자 채용연계형 인턴 모집…우수 인재 정규직 전환 기회",
-   "press": "브릿지경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91TUlpdWdwa0pNT2o1dHZuYTRoTkFsbGtGRzlFVjVJd3RwbjRSYXgtSk05UkVENWFCLWctSkxrdTVSbERFOUJUcks0WU5aaTFzUUx1cVdjV3hzZw?oc=5",
-   "date": "2026-08-04",
-   "kind": "인턴"
-  },
-  {
-   "bank": "toss",
-   "title": "토스뱅크, 서버 개발 인재 충원… 채용연계형 인턴 두 자릿수 선발",
-   "press": "글로벌이코노믹",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVkgxRzIyLUtHUm1rYWI0b25XdXZVeGlfdXp4SldFLWZna3htU2NyYlZJMUJsR2pJbXZDZ0RoSHhTTFZITzZhbmtQandEVHZCWVZpRjNOUE41eW9VdEZWSWJ5cFdncDFmQzZjTWs0b1FFRlVvdFltdTZwMEFvVWQ4ZEY2Z3Y?oc=5",
+   "title": "토스뱅크, 두 자릿수 ‘채용 연계형’ 인턴십 모집",
+   "press": "매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRd0NDOUtnbVpMUmNQclVnc1dzeGFlU1dZNmxWUVFoVEtEMmVlZEsydFl6NUFvSU5SNnVPS0JFOEJKOWwwWkNFWTMyRmp0WW54Y1lsTw?oc=5",
    "date": "2026-08-04",
    "kind": "인턴"
   },
