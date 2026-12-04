@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:23:04.922012+09:00",
+ "updated": "2026-12-04T09:12:16.001162+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -328,6 +328,14 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uOUN1dGxkTF8yYjY0aHAwU0w2Wmk2dXNPZS13NS1iNFpzclIwTk84eGVqSVFfcDd1QXRueXRnRHdHZGVIU21Ud1lVRXB2UTdzMk9Gb1p4WkhiTWhxX2ZXZzJyS1BHQm9RRlE?oc=5",
    "date": "2026-07-02",
    "kind": "공채 공고"
+  },
+  {
+   "bank": "jb",
+   "title": "전북은행 서포터즈 6기, '벽화그리기'로 지역 사랑 실천",
+   "press": "전라일보",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVEV1RDBNdC16bzFpM3hBZ250NHZPRzZiX2ZJWHhtd2JZUi1NMDYwRHFMSDdjZDNBRERrSzhKTldnUXVud2EydUJfSWFXYjV4QnNnSUpkTFZjY3FRNFVhMi1oeGRTalpKeW1JcdIBcEFVX3lxTE9fUG50dk9UeDlBNnFfM1lzQk5jUE8ycUtmTXNKbnJIdkc5WmdJai1HbVNUVEdiUlJrSk82SFlobnVZdDlFUk1PTzB4U05IS256S3plemFRTFFJYTcxNkdITGhtdXRpNHNqR2loVEl5QVk?oc=5",
+   "date": "2026-07-15",
+   "kind": "서포터즈"
   },
   {
    "bank": "jb",
@@ -686,6 +694,14 @@
    "title": "NH농협은행, 5급 신입 120명 뽑는다…AI·보안 인재 강화",
    "press": "뉴스퀘스트",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zUEczMFdha2xIVUdMa3B3WUI5anp6MzBUUWxFRUd6bWpRdmhNSWZXQ3hIX0RjaWVaUk15R0x3VWQtVXVlZElNV21nQ1c2N1UxcWdJd1U2QUJBNFdQRm1YdGFhaGE4cTB2V29POXVmUQ?oc=5",
+   "date": "2026-09-04",
+   "kind": "공채 공고"
+  },
+  {
+   "bank": "nh",
+   "title": "농협은행, 5급 신입 120명 채용…나이·전공 불문 ‘열린 채용’",
+   "press": "www.dt.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JZDQxOC1iSWRRSlpaelR4WWZIb0xPMGZSRGFBNG9BNElZc0UxUUNQVE1oeUFVaUVOYTVIbTNqUVRhNDB1WHRvQzV5S28tUQ?oc=5",
    "date": "2026-09-04",
    "kind": "공채 공고"
   },
