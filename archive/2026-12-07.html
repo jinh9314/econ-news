@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026.12.07 (월) 주요 경제 뉴스 · 금융·경제 소식</title>
+<meta name="description" content="매일 아침 갱신되는 주요 금융·경제 뉴스 4건과 쉬운 용어 풀이">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f2f4f6;
+  --surface: #ffffff;
+  --tint: #f2f4f6;
+  --fg: #191f28;
+  --text2: #4e5968;
+  --muted: #6b7684;
+  --line: #e5e8eb;
+  --accent: #1b64da;
+  --blue: #1b64da;
+  --up: #d92d20;
+  --down: #1b64da;
+  --font-body: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #000000;
+    --surface: #121212;
+    --tint: #1c1c1c;
+    --fg: #f2f2f2;
+    --text2: #cfcfcf;
+    --muted: #a6a6a6;
+    --line: #333333;
+    --accent: #ffffff;
+    --blue: #ffffff;
+    --up: #ff6b5e;
+    --down: #6ea8ff;
+    --mark: #4a4a4a;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  padding: 28px max(16px, env(safe-area-inset-right, 0px)) 48px max(16px, env(safe-area-inset-left, 0px));
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.page { max-width: 1268px; margin: 0 auto; padding: 0 24px; }
+.brand { margin: 4px 0 18px 16px; font-size: 21px; font-weight: 700; letter-spacing: -0.01em; }
+.brand a { color: var(--fg); text-decoration: none; }
+.brand a span { color: var(--accent); }
+.layout { display: flex; gap: 40px; align-items: flex-start; }
+.side { width: 250px; flex-shrink: 0; position: sticky; top: 16px; margin-top: 0; max-height: calc(100vh - 32px); overflow-y: auto; }
+.wrap { flex: 1; min-width: 0; margin: 0; }
+.menu { padding: 0; font-size: 15px; }
+.menu summary { list-style: none; cursor: pointer; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu-bar { display: none; justify-content: space-between; align-items: center; min-height: 48px; padding: 0 16px; font-weight: 700; color: var(--fg); font-size: 16px; background: var(--surface); border-radius: 16px; }
+.menu-bar .btn { font-size: 13px; font-weight: 600; color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface)); border-radius: 999px; padding: 5px 14px; }
+.menu-body { display: flex; flex-direction: column; gap: 6px; }
+.menu ul { list-style: none; margin: 0; padding: 0; }
+.grp { border-radius: 16px; }
+.grp[open] { background: var(--surface); }
+.grp > summary { display: flex; justify-content: space-between; align-items: center; min-height: 52px; padding: 0 16px; border-radius: 16px; font-size: 17px; font-weight: 700; color: var(--fg); }
+.grp:not([open]) > summary:hover { background: color-mix(in srgb, var(--surface) 70%, transparent); }
+.grp > summary::after, .sub > summary::after, .yr > summary::after { content: "▸"; font-size: 12px; color: var(--muted); }
+.grp[open] > summary::after, .sub[open] > summary::after, .yr[open] > summary::after { content: "▾"; }
+.grp > ul { margin: 0 8px 10px 12px; padding: 0; }
+.sub > summary { display: flex; justify-content: space-between; align-items: center; min-height: 46px; padding: 0 14px; border-radius: 12px; font-size: 15px; font-weight: 500; color: var(--text2); }
+.sub > summary:hover, .yr > summary:hover { background: var(--tint); }
+.tree { margin: 2px 0 6px 14px; padding: 0; font-size: 14px; }
+.yr > summary { display: flex; justify-content: space-between; align-items: center; min-height: 42px; padding: 0 14px; border-radius: 12px; font-weight: 500; color: var(--text2); }
+.months { margin: 0 0 4px 12px; padding: 0; }
+.menu a { display: flex; align-items: center; justify-content: space-between; min-height: 46px; padding: 0 14px; border-radius: 12px; color: var(--text2); text-decoration: none; font-size: 15px; font-weight: 500; }
+.tree a { min-height: 40px; font-size: 14px; }
+.menu a:hover { background: var(--tint); }
+.menu a.here { font-weight: 700; color: var(--accent); }
+.menu a[aria-current="page"] { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); font-weight: 700; }
+.menu small { font-size: 12px; font-weight: 400; color: var(--muted); }
+.menu-empty { margin: 6px 14px; font-size: 13px; color: var(--muted); }
+.menu-links { margin-top: 10px; padding-top: 14px; border-top: 1px solid var(--line); }
+.menu-links-h { margin: 4px 0 8px; padding: 0 16px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.menu-links-list { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 14px; }
+.menu .menu-links-list a { display: inline-flex; min-height: 30px; padding: 0 12px; border-radius: 999px; background: var(--surface); font-size: 13px; font-weight: 600; color: var(--text2); }
+.menu .menu-links-list a:hover { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); }
+.grp-links { display: none; }
+.links-body { padding: 4px 0 6px; }
+@media (max-width: 860px) {
+  .grp-links { display: block; }
+  .menu-links { display: none; }
+}
+h2.sec { margin: 14px 0 0; padding: 0 4px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; color: var(--fg); }
+h2.sec:first-child { margin-top: 0; }
+.mynote.todo { border: 1px dashed var(--line); background: transparent; }
+.mynote code { font-family: var(--font-mono); font-size: 13px; }
+.amonth { padding-bottom: 18px; }
+.auto { margin: 12px 0 0; padding: 14px 18px; background: var(--tint); border-radius: 16px; font-size: 14px; color: var(--muted); }
+.auto p { margin: 0 0 6px; }
+.auto .auto-h { font-weight: 700; color: var(--fg); }
+.auto .auto-h span { margin-left: 8px; font-weight: 400; color: var(--muted); }
+.auto ul { margin: 4px 0 8px; padding-left: 1.1em; }
+.auto li { margin: 0 0 3px; }
+.auto li a { color: var(--fg); text-underline-offset: 3px; }
+.auto summary { cursor: pointer; color: var(--accent); }
+.head { padding: 4px 0 20px; }
+.head-top { display: flex; justify-content: space-between; align-items: center; gap: 8px 16px; flex-wrap: wrap; margin: 0 0 6px; }
+.head-top .date { margin: 0; }
+.fx { position: relative; margin-left: auto; }
+.fx-chips { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.fx-chip { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 12px; border: 0; border-radius: 999px; background: var(--surface); color: var(--text2); font: 600 13px/1.2 var(--font-body); cursor: pointer; white-space: nowrap; }
+.fx-chip b { font-weight: 700; color: var(--fg); }
+.fx-chip small { font-size: 12px; font-weight: 700; }
+.fx-chip:hover, .fx-chip[aria-expanded="true"] { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+.fx .up { color: var(--up); }
+.fx .down { color: var(--down); }
+.fx .flat { color: var(--muted); }
+.fx-panel { position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; width: 320px; padding: 14px 16px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12); }
+.fx-title { margin: 0 0 6px; font-size: 13px; font-weight: 700; color: var(--fg); }
+.fx-title span { font-weight: 500; color: var(--muted); }
+.fx-svg { display: block; width: 100%; height: 90px; }
+.fx-axis { display: flex; justify-content: space-between; margin-top: 4px; font-size: 11.5px; color: var(--muted); }
+.fx-sum { margin: 4px 0 0; font-size: 12.5px; color: var(--text2); }
+.fx-sum b { font-weight: 700; }
+.fx-src { margin: 8px 0 0; font-size: 11px; color: var(--muted); }
+.date { margin: 0 0 6px; font: 500 14px/1.4 var(--font-body); color: var(--muted); }
+h1 { margin: 0 0 8px; font-size: 36px; line-height: 1.3; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+.lede { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.7; }
+.nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+.nav:empty { display: none; }
+.nav a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border-radius: 999px; background: var(--surface); color: var(--text2); font-size: 14px; font-weight: 600; text-decoration: none; }
+.nav a:hover { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); color: var(--accent); }
+.src a { color: var(--accent); text-underline-offset: 3px; }
+.filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+.filter button {
+  font: 600 14px/1 var(--font-body); color: var(--text2); background: var(--surface);
+  border: 0; border-radius: 999px; padding: 10px 16px; cursor: pointer;
+}
+.filter button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.sheet { background: var(--surface); border-radius: 24px; padding: 8px 30px; }
+.sheet:has(> .story) { background: none; padding: 0; display: flex; flex-direction: column; gap: 16px; }
+.sheet:has(> .story) > .mynote { background: var(--surface); }
+.story {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 16px 32px;
+  padding: 28px 30px;
+  background: var(--surface);
+  border-radius: 24px;
+}
+.story[hidden] { display: none; }
+.story.solo { grid-template-columns: minmax(0, 1fr); }
+.main, .terms { min-width: 0; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.tag { font-size: 13px; font-weight: 700; color: var(--accent); }
+.chip-tag { font-size: 12px; font-weight: 600; color: var(--text2); background: var(--tint); border-radius: 999px; padding: 2px 10px; }
+.when { margin-left: auto; font: 400 13px/1 var(--font-body); color: var(--muted); white-space: nowrap; }
+h2 { margin: 10px 0 12px; font-size: 23px; line-height: 1.4; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
+h2 a { color: inherit; text-decoration: none; }
+h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.pts { margin: 0; padding-left: 1.1em; max-width: 40em; }
+.pts li { margin: 0 0 8px; font-size: 16px; line-height: 1.75; color: var(--text2); }
+.pts li::marker { color: var(--muted); }
+.t { color: var(--blue); font-weight: 700; }
+.why { margin: 14px 0 0; padding: 14px 18px; background: var(--tint); border-radius: 16px; max-width: 40em; }
+.why p { margin: 0; font-size: 15px; line-height: 1.75; color: var(--text2); }
+.why .why-h { margin-bottom: 4px; font-size: 13px; font-weight: 700; color: var(--accent); }
+.src { margin: 14px 0 0; font-size: 13px; color: var(--muted); line-height: 1.7; }
+.terms { align-self: start; background: var(--tint); border-radius: 16px; padding: 18px 20px 8px; }
+.terms-h { margin: 0 0 12px; font: 600 13px/1 var(--font-body); color: var(--muted); }
+.terms dl { margin: 0; }
+.terms dt { font-size: 15px; font-weight: 700; color: var(--blue); }
+.terms dd { margin: 2px 0 14px; font-size: 14px; line-height: 1.7; color: var(--text2); }
+.empty { margin: 0; padding: 24px 0; color: var(--muted); font-size: 14px; }
+.sheet:has(> .story) > .empty { padding: 24px 30px; background: var(--surface); border-radius: 24px; }
+.month { margin: 0; padding: 22px 0 6px; font: 600 14px/1 var(--font-body); color: var(--muted); border-top: 1px solid var(--line); }
+.month:first-child { border-top: 0; }
+.day { padding: 10px 0 14px; }
+.day h3 { margin: 0 0 4px; font-size: 17px; }
+.day h3 a { color: var(--accent); text-underline-offset: 3px; }
+.day ul { margin: 0; padding-left: 1.1em; color: var(--muted); font-size: 14px; line-height: 1.75; }
+.month a { margin-left: 10px; font-size: 12px; color: var(--accent); text-underline-offset: 3px; }
+.day li { margin: 0 0 4px; }
+.day li a { color: var(--fg); text-underline-offset: 3px; }
+.day li a:hover { color: var(--accent); }
+.counts { margin: 0; padding: 16px 0 4px; font-size: 14px; color: var(--muted); }
+.official { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 18px 0 8px; font-size: 14px; }
+.official b { margin-right: 4px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.official a { padding: 8px 14px; border-radius: 999px; background: var(--tint); color: var(--accent); font-weight: 600; text-decoration: none; }
+.official a:hover { text-decoration: underline; }
+.official + .month { border-top: 0; }
+.jobs-meta { margin: 0 4px; font-size: 13px; color: var(--muted); }
+.mynote { margin: 0 0 8px; padding: 18px 22px; border-radius: 20px; background: var(--tint); }
+.mynote p { margin: 0 0 8px; font-size: 15px; line-height: 1.85; }
+.mynote .mynote-h { font-size: 13px; font-weight: 700; color: var(--accent); }
+.mynote .mynote-h span { margin-left: 8px; font-weight: 400; color: var(--muted); }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.foot { margin: 20px 4px 0; font-size: 13px; color: var(--muted); line-height: 1.7; }
+@media (max-width: 860px) {
+  .page { display: flex; flex-direction: column; padding: 0; }
+  .layout { display: contents; }
+  .brand { display: none; }
+  .side { order: -1; width: 100%; position: static; max-height: none; overflow: visible; margin-bottom: 14px; }
+  .menu-bar { display: flex; }
+  .menu[open] > .menu-bar { margin-bottom: 8px; }
+  .fx { flex-basis: 100%; margin-left: 0; }
+  .fx-chips { justify-content: flex-start; }
+  .fx-panel { position: static; width: 100%; margin-top: 8px; box-shadow: none; }
+}
+@media (max-width: 720px) {
+  .story { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  h1 { font-size: 28px; }
+  h2 { font-size: 19px; }
+  .story { padding: 22px 20px; }
+  .sheet { padding: 4px 18px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="layout">
+    <aside class="side">
+      <p class="brand"><a href="../index.html"><span>금융·경제</span> 소식</a></p>
+<details class="menu" id="menu" open><summary class="menu-bar"><span>금융·경제 소식</span><span class="btn">메뉴</span></summary><div class="menu-body"><details class="grp" open><summary>주요 경제 뉴스</summary><ul><li><a href="../index.html">오늘의 뉴스</a></li><li><details class="sub" open><summary>지난 뉴스 보기</summary><div class="tree"><a href="../archive/index.html">전체 목록</a><details class="yr" open><summary>2026년</summary><div class="months"><a href="../archive/month/2026-12.html" class="here"><span>12월</span><small>7일</small></a><a href="../archive/month/2026-11.html"><span>11월</span><small>7일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>전북 경제 뉴스</summary><ul><li><a href="../jb/index.html">오늘의 뉴스</a></li><li><details class="sub"><summary>지난 뉴스 보기</summary><div class="tree"><a href="../jb/archive/index.html">전체 목록</a><details class="yr"><summary>2026년</summary><div class="months"><a href="../jb/month/2026-12.html"><span>12월</span><small>7일</small></a><a href="../jb/month/2026-11.html"><span>11월</span><small>6일</small></a></div></details></div></details></li></ul></details><details class="grp"><summary>채용 관련 소식</summary><ul><li><a href="../jobs/index.html">전체</a></li><li><a href="../jobs/kb.html">KB국민</a></li><li><a href="../jobs/shinhan.html">신한</a></li><li><a href="../jobs/hana.html">하나</a></li><li><a href="../jobs/woori.html">우리</a></li><li><a href="../jobs/nh.html">NH농협</a></li><li><a href="../jobs/ibk.html">IBK기업</a></li><li><a href="../jobs/kakao.html">카카오뱅크</a></li><li><a href="../jobs/kbank.html">케이뱅크</a></li><li><a href="../jobs/toss.html">토스뱅크</a></li><li><a href="../jobs/jb.html">전북은행</a></li><li><a href="../jobs/kj.html">광주은행</a></li></ul></details><details class="grp grp-links"><summary>링크 모음</summary><div class="links-body"><p class="menu-links-h">전북대학교</p><div class="menu-links-list"><a href="https://www.jbnu.ac.kr/web/news/notice/sub01.do" target="_blank" rel="noopener">교내공지</a><a href="https://cbe.jbnu.ac.kr/commerce/index.do" target="_blank" rel="noopener">경상대학</a><a href="https://business.jbnu.ac.kr/business/index.do" target="_blank" rel="noopener">경영학과</a><a href="https://econo.jbnu.ac.kr/econo/index.do" target="_blank" rel="noopener">경제학과</a><a href="https://account.jbnu.ac.kr/account/index.do" target="_blank" rel="noopener">회계학과</a><a href="https://trade.jbnu.ac.kr/trade/index.do" target="_blank" rel="noopener">국제무역학과</a><a href="https://career.jbnu.ac.kr/career/index.do" target="_blank" rel="noopener">취업진로지원과</a><a href="https://fieldwork.jbnu.ac.kr/" target="_blank" rel="noopener">현장실습지원센터</a></div><p class="menu-links-h">대외활동 및 인턴</p><div class="menu-links-list"><a href="https://linkareer.com/" target="_blank" rel="noopener">링커리어</a><a href="https://www.campuspick.com/" target="_blank" rel="noopener">캠퍼스픽</a><a href="https://jasoseol.com/" target="_blank" rel="noopener">자소설닷컴</a><a href="https://www.catch.co.kr/" target="_blank" rel="noopener">캐치</a><a href="https://www.jbintern.or.kr/" target="_blank" rel="noopener">전북청년 직무인턴</a><a href="https://www.2030db.go.kr/user/youthIntern/selectYouthInternList.do" target="_blank" rel="noopener">청년인재DB</a><a href="https://www.work24.go.kr/" target="_blank" rel="noopener">고용24</a></div></div></details><div class="menu-links"><p class="menu-links-h">전북대학교</p><div class="menu-links-list"><a href="https://www.jbnu.ac.kr/web/news/notice/sub01.do" target="_blank" rel="noopener">교내공지</a><a href="https://cbe.jbnu.ac.kr/commerce/index.do" target="_blank" rel="noopener">경상대학</a><a href="https://business.jbnu.ac.kr/business/index.do" target="_blank" rel="noopener">경영학과</a><a href="https://econo.jbnu.ac.kr/econo/index.do" target="_blank" rel="noopener">경제학과</a><a href="https://account.jbnu.ac.kr/account/index.do" target="_blank" rel="noopener">회계학과</a><a href="https://trade.jbnu.ac.kr/trade/index.do" target="_blank" rel="noopener">국제무역학과</a><a href="https://career.jbnu.ac.kr/career/index.do" target="_blank" rel="noopener">취업진로지원과</a><a href="https://fieldwork.jbnu.ac.kr/" target="_blank" rel="noopener">현장실습지원센터</a></div><p class="menu-links-h">대외활동 및 인턴</p><div class="menu-links-list"><a href="https://linkareer.com/" target="_blank" rel="noopener">링커리어</a><a href="https://www.campuspick.com/" target="_blank" rel="noopener">캠퍼스픽</a><a href="https://jasoseol.com/" target="_blank" rel="noopener">자소설닷컴</a><a href="https://www.catch.co.kr/" target="_blank" rel="noopener">캐치</a><a href="https://www.jbintern.or.kr/" target="_blank" rel="noopener">전북청년 직무인턴</a><a href="https://www.2030db.go.kr/user/youthIntern/selectYouthInternList.do" target="_blank" rel="noopener">청년인재DB</a><a href="https://www.work24.go.kr/" target="_blank" rel="noopener">고용24</a></div></div></div></details>
+    </aside>
+    <div class="wrap">
+      <header class="head">
+        <div class="head-top"><p class="date">2026.12.07 (월) 정리</p><div class="fx" id="fx"><div class="fx-chips"><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-usd">달러 <b>1,319.8</b><small class="down">▼ 0.12%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-jpy">엔(100엔) <b>819.5</b><small class="down">▼ 0.56%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-eur">유로 <b>1,425.6</b><small class="down">▼ 0.36%</small></button><button type="button" class="fx-chip" aria-expanded="false" aria-controls="fx-cny">위안 <b>197.86</b><small class="down">▼ 0.30%</small></button></div><div class="fx-panel" id="fx-usd" hidden><p class="fx-title">달러 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="달러 최근 30일 그래프"><polyline points="0.0,20.6 9.2,15.6 18.5,4.0 27.7,13.8 36.9,20.2 46.1,22.0 55.4,24.3 64.6,21.8 73.8,23.6 83.0,22.5 92.3,25.7 101.5,28.9 110.7,19.9 120.0,12.1 129.2,15.7 138.4,15.0 147.6,15.6 156.9,23.6 166.1,26.9 175.3,29.7 184.5,29.8 193.8,34.6 203.0,36.0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>11.04</span><span>최고 1,358.7 · 최저 1,319.8</span><span>12.04</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 1.40%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-jpy" hidden><p class="fx-title">엔(100엔) <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="엔(100엔) 최근 30일 그래프"><polyline points="0.0,14.2 9.2,11.9 18.5,4.0 27.7,8.6 36.9,13.7 46.1,19.4 55.4,22.9 64.6,22.6 73.8,22.0 83.0,20.0 92.3,22.6 101.5,27.0 110.7,15.5 120.0,12.5 129.2,14.7 138.4,15.3 147.6,15.5 156.9,21.8 166.1,24.3 175.3,27.1 184.5,33.4 193.8,32.2 203.0,36.0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>11.04</span><span>최고 858.2 · 최저 819.5</span><span>12.04</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 3.11%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-eur" hidden><p class="fx-title">유로 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="유로 최근 30일 그래프"><polyline points="0.0,7.1 9.2,6.7 18.5,4.0 27.7,7.3 36.9,9.4 46.1,14.3 55.4,17.5 64.6,17.7 73.8,20.4 83.0,21.0 92.3,23.5 101.5,23.9 110.7,19.7 120.0,18.5 129.2,19.1 138.4,20.0 147.6,18.4 156.9,23.0 166.1,27.5 175.3,28.2 184.5,30.6 193.8,34.2 203.0,36.0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>11.04</span><span>최고 1,517.0 · 최저 1,425.6</span><span>12.04</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 5.48%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div><div class="fx-panel" id="fx-cny" hidden><p class="fx-title">위안 <span>· 원 · 최근 30일</span></p><svg class="fx-svg down" viewBox="0 0 203 40" preserveAspectRatio="none" role="img" aria-label="위안 최근 30일 그래프"><polyline points="0.0,20.8 9.2,15.1 18.5,4.0 27.7,14.1 36.9,20.1 46.1,21.9 55.4,23.8 64.6,21.9 73.8,22.9 83.0,21.7 92.3,25.1 101.5,28.3 110.7,21.0 120.0,11.1 129.2,14.6 138.4,15.7 147.6,13.8 156.9,20.9 166.1,23.9 175.3,28.7 184.5,28.1 193.8,32.7 203.0,36.0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><div class="fx-axis"><span>11.04</span><span>최고 203.67 · 최저 197.86</span><span>12.04</span></div><p class="fx-sum">30일 전 대비 <b class="down">▼ 1.37%</b></p><p class="fx-src">유럽중앙은행 기준 환율 · 평일 갱신</p></div></div></div>
+        <h1>주요 경제 뉴스</h1>
+        <p class="lede">주요 언론사의 금융경제 기사를 매일 아침 4건 골라 정리합니다.</p>
+        <nav class="nav"><a href="2026-12-06.html">← 이전 날</a></nav>
+      </header>
+  <div class="filter" role="group" aria-label="분야 고르기"><button type="button" data-tag="" aria-pressed="true">전체</button><button type="button" data-tag="금리" aria-pressed="false">금리</button><button type="button" data-tag="증시" aria-pressed="false">증시</button><button type="button" data-tag="물가" aria-pressed="false">물가</button><button type="button" data-tag="기업·산업" aria-pressed="false">기업·산업</button><button type="button" data-tag="금융" aria-pressed="false">금융</button></div>
+      <main class="sheet">
+
+    <article class="story" data-tags="증시|기업·산업">
+      <div class="main">
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">증시</span><span class="chip-tag">기업·산업</span><span class="when">12.07 08:05</span></div>
+        <h2><span class="t">코스피</span> 5% 급락…AI 수익성 우려에 외국인 매도</h2>
+        <ul class="pts">
+          <li>코스피는 지난 4일 전장보다 5.01% 하락한 5,241.55로 마감했으며, 오전 상승세와 달리 오후 급락 반전해 매도 <span class="t">사이드카</span>가 발동됐다.</li>
+          <li>월스트리트저널이 오픈AI의 매출 성장세가 둔화했다고 보도하면서 AI 투자 수익성 우려가 커졌고, 여기에 엔비디아 실적보고서 연기 악재가 겹쳐 미국 증시와 반도체주가 동반 급락했다.</li>
+          <li>외국인은 이날 유가증권시장에서 9,811억원을 <span class="t">순매도</span>하며 하락을 주도했다.</li>
+          <li>증권가는 6거래일 연속 급반등 뒤의 자연스러운 조정으로 보고 반등 추세가 훼손됐다고 보기는 이르다고 진단했으며, 시장은 연준이 8~9일 회의에서 0.25%포인트 <span class="t">금리</span>를 인상할 것으로 보고 있다.</li>
+        </ul>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>금리가 오르면 대출 이자 부담이 커지고 주식 같은 위험자산의 매력이 떨어지는 경우가 많습니다. 또한 주식시장이 크게 흔들리면 연금이나 펀드 등 투자 자산의 평가액이 줄어들 수 있어 개인의 자산 관리에도 영향을 줍니다.</p></div>
+        <p class="src">연합뉴스 12.07 08:05 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261207015000008" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
+      </div>
+      <aside class="terms" aria-label="용어 풀이">
+        <p class="terms-h">용어 풀이</p>
+        <dl>
+          <dt>주가지수</dt>
+          <dd>여러 종목 주가를 하나로 묶어 시장 전체의 흐름을 보여주는 수치입니다. 코스피가 대표적입니다.</dd>
+          <dt>사이드카</dt>
+          <dd>선물 가격이 갑자기 크게 움직일 때 프로그램 매매 호가 효력을 잠시 멈추게 하는 제도입니다. 시장 충격을 줄이려는 안전장치이며 보통 5분간 적용됩니다.</dd>
+          <dt>순매수·순매도</dt>
+          <dd>일정 기간 산 금액에서 판 금액을 뺀 값입니다. 산 쪽이 많으면 순매수, 판 쪽이 많으면 순매도라고 하며 투자자별 동향을 볼 때 쓰입니다.</dd>
+          <dt>금리</dt>
+          <dd>돈을 빌리거나 맡길 때 붙는 이자의 비율입니다. 예를 들어 100만 원을 연 3%로 빌리면 1년 이자는 3만 원입니다.</dd>
+        </dl>
+      </aside>
+    </article>
+    <article class="story" data-tags="금리|금융">
+      <div class="main">
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">금리</span><span class="chip-tag">금융</span><span class="when">12.07 06:13</span></div>
+        <h2>5대 은행 중소기업 대출의 <span class="t">변동금리</span> 비중 76.7%로 확대</h2>
+        <ul class="pts">
+          <li>5대 시중은행의 중소기업 대출 중 변동금리 비중은 올해 10월 말 76.7%로, 1년 전보다 13.9%p 높아졌다.</li>
+          <li>중소기업 대출은 운전자금 중심으로 늘었으며, 은행 관계자는 단기 자금 수요가 많아 당장의 이자 부담을 줄이려고 변동금리를 택하는 경우가 많다고 설명했다.</li>
+          <li>10월 말 중소기업 운전자금 대출금리는 4.59%로 1년 전보다 0.32%p 올라, 금리 상승기에 중소기업의 이자 부담이 커질 수 있다는 우려가 나온다.</li>
+        </ul>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>금리가 오르면 변동금리 대출을 쓰는 사람과 기업의 이자 부담이 바로 커집니다. 중소기업의 자금 조달 비용이 늘면 영업활동이 위축될 수 있어 일자리와 소비 등 우리 생활에도 간접적으로 영향을 줍니다.</p></div>
+        <p class="src">연합뉴스 12.07 06:13 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261206038500002" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
+      </div>
+      <aside class="terms" aria-label="용어 풀이">
+        <p class="terms-h">용어 풀이</p>
+        <dl>
+          <dt>변동금리</dt>
+          <dd>시장 금리의 변화에 따라 대출이나 예금의 이자율이 중간에 바뀌는 방식입니다. 고정금리와 대비됩니다.</dd>
+        </dl>
+      </aside>
+    </article>
+    <article class="story" data-tags="증시|금융">
+      <div class="main">
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">증시</span><span class="chip-tag">금융</span><span class="when">12.07 06:00</span></div>
+        <h2>3분기 자산운용사 <span class="t">순이익</span> 93.5% 급감, 적자 확대</h2>
+        <ul class="pts">
+          <li>금융감독원이 7일 발표한 잠정 실적에 따르면 3분기 국내 자산운용사의 당기순이익은 1,740억원으로 전분기보다 93.5% 줄었고, 전체 518사 중 62.0%인 321사가 적자를 냈다.</li>
+          <li>국내 증시 조정으로 고유자산의 증권과 <span class="t">펀드</span> 투자에서 손실이 생겼고, 펀드 순자산이 줄어 운용보수도 감소한 것이 실적 악화의 원인으로 분석된다.</li>
+          <li>금감원은 건전성이 취약한 운용사에 대한 모니터링을 강화하고, 대외충격에 대비해 시장 안정을 위한 노력을 이어 가겠다고 밝혔다.</li>
+        </ul>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>자산운용사는 고객의 돈을 주식과 펀드에 투자하고 그 규모에 따라 수수료를 받기 때문에, 증시가 떨어지면 수익과 실적이 함께 나빠집니다. 펀드에 가입한 개인의 평가 손실로도 이어질 수 있어, 금융시장의 흐름을 함께 살펴볼 필요가 있습니다.</p></div>
+        <p class="src">연합뉴스 12.07 06:00 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261205051200002" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
+      </div>
+      <aside class="terms" aria-label="용어 풀이">
+        <p class="terms-h">용어 풀이</p>
+        <dl>
+          <dt>당기순이익</dt>
+          <dd>기업이 한 해나 분기에 벌어들인 모든 수익에서 비용과 세금까지 모두 뺀 후 최종적으로 남은 이익을 말합니다.</dd>
+          <dt>펀드</dt>
+          <dd>여러 사람에게서 모은 돈을 전문가가 주식, 채권 등에 투자하고 그 성과를 투자한 몫에 따라 나누는 상품입니다.</dd>
+        </dl>
+      </aside>
+    </article>
+    <article class="story" data-tags="금리|물가">
+      <div class="main">
+        <div class="meta"><span class="tag">연합뉴스</span><span class="chip-tag">금리</span><span class="chip-tag">물가</span><span class="when">12.07 01:38</span></div>
+        <h2>트럼프, 연준 금리 대폭 인하 촉구…시장은 인상 전망</h2>
+        <ul class="pts">
+          <li>트럼프 미국 대통령은 6일(현지시간) <span class="t">연방준비제도</span>(연준)의 올해 마지막 <span class="t">기준금리</span> 결정을 앞두고 금리를 대폭 내려야 한다고 거듭 촉구했다.</li>
+          <li>그는 미국 금리가 너무 높으며 이는 연준의 잘못이라고 주장했고, 주택 시장이 연준 때문에 무너졌다고 비판했다. 연준이 <span class="t">인플레이션</span>을 과도하게 우려한다는 점도 문제로 지적했다.</li>
+          <li>그러나 CME 페드워치에 따르면 금리 <span class="t">선물시장</span>은 이번 회의에서 연준이 기준금리를 인상할 확률을 100%로 반영하고 있으며, 0.25%포인트 인상 확률은 95.6%다.</li>
+        </ul>
+        <div class="why"><p class="why-h">왜 중요할까요?</p><p>기준금리는 대출 이자와 예금 금리 등에 영향을 주어 가계와 기업이 돈을 빌리고 쓰는 비용을 바꿉니다. 일반적으로 금리가 오르면 대출 이자 부담이 커지고, 금리가 내리면 대출과 투자가 늘어날 여지가 생기는 것이 기본 원리입니다.</p></div>
+        <p class="src">연합뉴스 12.07 01:38 기사를 참고해 AI가 새로 쓴 요약입니다. 틀린 내용이 있을 수 있으니 <a href="https://www.yna.co.kr/view/AKR20261207001500071" target="_blank" rel="noopener">원문</a>을 확인하세요.</p>
+      </div>
+      <aside class="terms" aria-label="용어 풀이">
+        <p class="terms-h">용어 풀이</p>
+        <dl>
+          <dt>연방준비제도(Fed)</dt>
+          <dd>미국의 중앙은행 체계입니다. 워싱턴의 이사회와 지역 연방준비은행들로 이뤄져 통화정책을 맡습니다.</dd>
+          <dt>기준금리</dt>
+          <dd>중앙은행이 정하는 정책 금리로, 시중 대출 금리와 예금 금리를 비롯한 여러 금리의 기준이 됩니다.</dd>
+          <dt>인플레이션</dt>
+          <dd>물가가 지속해서 오르는 현상입니다. 같은 돈으로 살 수 있는 물건이 줄어 돈의 가치가 떨어집니다.</dd>
+          <dt>선물거래</dt>
+          <dd>미래의 정해진 날에 정해진 가격으로 사고팔기로 지금 약속하는 거래입니다. 가격 변동 위험을 피하는 데 쓰입니다.</dd>
+        </dl>
+      </aside>
+    </article>
+      </main>
+      <p class="foot">'AI가 새로 쓴 요약'이라고 표시된 기사의 헤드라인과 요약, 해설은 AI가 언론사 기사를 참고해 사실만 새로 쓴 것이라 틀린 내용이 있을 수 있습니다. 중요한 내용은 원문으로 확인하세요. 기사 문장의 저작권은 각 언론사에 있습니다. 용어 풀이는 한국은행 경제금융용어 700선의 용어를 바탕으로 쉬운 말로 새로 쓴 것이라 정확한 정의는 한국은행 자료를 확인하세요. 투자 조언이 아닙니다.</p>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var bar = document.querySelector(".filter");
+  if (!bar) return;
+  var stories = document.querySelectorAll(".story");
+  function apply(tag) {
+    stories.forEach(function (s) {
+      var tags = (s.getAttribute("data-tags") || "").split("|");
+      s.hidden = tag !== "" && tags.indexOf(tag) < 0;
+    });
+    bar.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-tag") === tag));
+    });
+  }
+  bar.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (b) apply(b.getAttribute("data-tag"));
+  });
+})();
+</script><script>
+(function () {
+  var menu = document.getElementById("menu");
+  if (!menu) return;
+  var wide = window.matchMedia("(min-width: 861px)");
+  function sync() { menu.open = wide.matches; }
+  // 지금 보는 위치가 속한 칸은 항상 펼쳐 둡니다(처음, 로드가 끝난 뒤, 뒤로 가기로 돌아왔을 때).
+  function openCurrent() {
+    var cur = menu.querySelector('a[aria-current="page"], a.here');
+    if (!cur) return;
+    var d = cur.parentElement;
+    while (d && d !== menu) { if (d.tagName === "DETAILS") d.open = true; d = d.parentElement; }
+  }
+  sync();
+  openCurrent();
+  menu.querySelector(".menu-bar").addEventListener("click", function (e) { if (wide.matches) e.preventDefault(); });
+  // 사용자가 그룹 제목을 누를 때만, 누른 그룹 말고 다른 그룹을 닫습니다.
+  var groups = menu.querySelectorAll(".grp");
+  groups.forEach(function (g) {
+    g.querySelector("summary").addEventListener("click", function () {
+      if (g.open) return;   // 지금 열려 있던 것을 누르면 닫히는 중이므로 그대로 둡니다.
+      groups.forEach(function (o) { if (o !== g) o.open = false; });
+    });
+  });
+  window.addEventListener("load", openCurrent);
+  window.addEventListener("pageshow", openCurrent);
+  if (wide.addEventListener) wide.addEventListener("change", function () { sync(); openCurrent(); });
+})();
+</script><script>
+(function () {
+  var fx = document.getElementById("fx");
+  if (!fx) return;
+  var btns = fx.querySelectorAll(".fx-chip"), panels = fx.querySelectorAll(".fx-panel");
+  function closeAll() {
+    panels.forEach(function (p) { p.hidden = true; });
+    btns.forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+  }
+  btns.forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var p = document.getElementById(b.getAttribute("aria-controls"));
+      var wasOpen = !p.hidden;
+      closeAll();
+      if (!wasOpen) { p.hidden = false; b.setAttribute("aria-expanded", "true"); }
+    });
+  });
+  document.addEventListener("click", function (e) { if (!fx.contains(e.target)) closeAll(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(); });
+})();
+</script>
+</body>
+</html>

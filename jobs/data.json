@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:08:45.329857+09:00",
+ "updated": "2026-12-07T08:11:26.284655+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -104,6 +104,14 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BTGE1SUhoTUVQdjVEZFBoS2ZoWEJYRGNNTFBFc1BMSm5nVkhFUnV4UXRoNjNiRklpWm80SlNvX29fcXlRaEhTRTRINkxlUQ?oc=5",
    "date": "2026-09-14",
    "kind": "공채 공고"
+  },
+  {
+   "bank": "hana",
+   "title": "하나은행, 하반기 신입행원 230명 채용…전문직무·인천 전형 신설",
+   "press": "컨슈머타임스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSamJPUkRWZjR4QVA2ZmktRXVrQ3prTlI5N0t2cS1ZY1VxOWtyQ21YY3EtUGI2NXJhNXp1VWZJYVhQcy1jSF9HeTVWQk1FcENBYnllcU5IdXdxcHkzZVc1Y25BdHpkUE9kelE?oc=5",
+   "date": "2026-09-15",
+   "kind": "전형 소식"
   },
   {
    "bank": "hana",
