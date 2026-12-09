@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:26:27.722784+09:00",
+ "updated": "2026-12-10T08:32:50.820991+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -235,9 +235,9 @@
   },
   {
    "bank": "ibk",
-   "title": "기업은행, 정규직 15명 수시채용…각 분야별 채용 인원 보니",
-   "press": "이코노미스트",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vZ0VXZTJIUjM1dHlva0hucDRhVC1tdTVxVDYyZllGM1VFZWUzVXZhUElMNFVPOExjZTh6Y3pkS2hqRlFCdnhVRUxSdEhqczlDZlphamNycHB3enF4WkRLVHVn?oc=5",
+   "title": "기업은행, 2026년 하반기 정규직 수시채용",
+   "press": "뉴스프리존",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VZ3liSXRRWGtjSVpYeGlPQ3h2Z1daZ2hPdk1tX293WmVTbjY3QjRVVVZxZXNJb1RlTkJpbkdTdEdxblpLZmdDRm9YbHBjcTY1TmlkTHlmcXdYNGQ3d3I2RmR5TWZ6cjRxTmJzOWl5NnVnSzDSAXdBVV95cUxPUlhPUG00ZlVEWGFDWUVUY1laN3U5THdUOEhhZlpTN3FZZGxZQm13U01ic1RkdE5ERGtlZHB6RGhfUmEydFVoRnZpc1NsMG9ZbHo0d0hKQURKb1ZYWDA3dnA3bkdNVkk5eFJBSXV1X0phY1cwVkJTWQ?oc=5",
    "date": "2026-09-07",
    "kind": "그 밖의 채용"
   },
@@ -256,14 +256,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJMlVyTnhFTDQ0TU1NbWluLTFOSHJNZERQTW4wSnl5Q012ek9OcVNkd0JnTEtmZlBpUndzVXBxT3BwRW5HcjY4WEJmNm9uN3E1b1VYalFfc1Z3X190V0pJenNUXzh6Zw?oc=5",
    "date": "2026-09-07",
    "kind": "공채 공고"
-  },
-  {
-   "bank": "ibk",
-   "title": "기업은행, 2026년 하반기 정규직 수시 채용…21일까지 지원받아",
-   "press": "비즈월드",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51U3VmN1NyZjR5Yk9COUZTbmlRZ2J5V1dJc0hwbzE5N1JMYkRRbkVQbmRjcVdoZVN0dVFkOUVpM29td1EwajZZQlhheEtZZU1fR1EzVm1uTGZTb09MVVlNMUN0bHRsaTY5TFE?oc=5",
-   "date": "2026-09-08",
-   "kind": "그 밖의 채용"
   },
   {
    "bank": "ibk",
@@ -707,6 +699,14 @@
   },
   {
    "bank": "nh",
+   "title": "농협은행, 5급 신규직원 채용…회계·보안·AI·디지털 인재 선발",
+   "press": "파이낸셜신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83MFAxU1p3QjlpZzFGRzYxVFJqTlBEemhrNURrTWFSM19ZMnRfMWgyQkxnNzhERmFENTNDMWFQanR6R00zLUhaczd0ZG1iZEZVaS1YcElrTU1Fd2J6TmZHaDlJc1phbUhHYkd3?oc=5",
+   "date": "2026-09-04",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "nh",
    "title": "농협은행, 5급 신입 120명 채용…나이·전공 불문 ‘열린 채용’",
    "press": "www.dt.co.kr",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JZDQxOC1iSWRRSlpaelR4WWZIb0xPMGZSRGFBNG9BNElZc0UxUUNQVE1oeUFVaUVOYTVIbTNqUVRhNDB1WHRvQzV5S28tUQ?oc=5",
@@ -823,6 +823,14 @@
    "press": "파이낸셜신문",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tU0lZNGhGdzkzR3N2c2FZVnJwZWM2QS11WVBLQk8wU05XSHQ4Rng3bWt5TGpJNXdhYkNxUHl6UGUzZkhQVUZPUWs0VHhyeUZRbHM5LVZLa1BCcjV4Tlk5TUhDbGRNZy1nT0hn?oc=5",
    "date": "2026-11-10",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "nh",
+   "title": "[단독] KB국민·NH농협은행, 정년 초과 퇴직자 재채용 제한",
+   "press": "신아일보",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDcS01MFhrT0s1ZFpHTHQzdjlpTVhwQURrZHhSTFBCZFAyak02MnI5NTFKbVM2b0NKd2dhWUxyRVNaR3hXZVNCamlCNmlfZ0RWQ0VRQkZQbE0tNnJQYnlEVFBiekROalpLQmFrMW9RTXA?oc=5",
+   "date": "2026-12-10",
    "kind": "그 밖의 채용"
   },
   {
