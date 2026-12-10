@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:32:50.820991+09:00",
+ "updated": "2026-12-11T08:43:51.954983+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -187,9 +187,9 @@
   },
   {
    "bank": "ibk",
-   "title": "기업은행, 하반기 신입행원 175명 채용…내달 14일까지 서류접수 - 머니투데이",
-   "press": "머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pNnN5MlhxcjNfc2wyX1ZqNFVLd0ludEtaRWtlUkFEaFY3ZkxiUHZybHg5WFJLdGI4eTBGU2JQSWNXVGFBUUlmbXRoNDNubVZZRm5SREtJcUVjbG40enFiZEl0U01yUWh5d0s00gFwQVVfeXFMTjRTYUlUck1HQXktWXJhb0tlNXZCUHhIZ2ZVMVcyQjhpWTFrQTJhQ2d2RjVMUF9nMC1vQmFSUEFVWlc2R3oxT2UySzFaNFJiU3NiaTh6V1NIdU13ZXRCSEtYa3FIQ0V0T0NCclZZS2lhSA?oc=5",
+   "title": "기업은행, 하반기 175명 공개채용…올해 355명 선발",
+   "press": "한스경제",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lVndhbHYxMnVUTkw3MjRRZ05rQ1Rqc0dUZ2diWkdERTFKMzZ5WXlYVFF2WUhZeTlJdF9oRTczbXQwa01jSTgwWXJ6ZTNWeEhwdWlrWGlPQ1p5bjY1c0Q2SzBWSG9UOWVfS1dV0gFvQVVfeXFMT0syREJ0dmlIeHQ5bUR4eURWd3ZWNkxfS1Z6WXhVNE9DazdCeTVCaFJoNkxzTDU0Z18xVFRmMC1FR0N5VzNxdG9SR1NlUDRIRkRGeXd5YzVmTlBrMV9XSTU2M0N5dXBmYXRDaTdJbzc4?oc=5",
    "date": "2026-08-31",
    "kind": "공채 공고"
   },
@@ -864,6 +864,14 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yOURQVUVlbkNJZGthMS00S3dyX2xiR0VwWGNaVHE2ajVoU0VheE5WSUZadzdPdVc1Q2hLUGxKdEk3bWZ1UkZQeWl3WXlBTlc2M0ZMNkJB?oc=5",
    "date": "2026-06-16",
    "kind": "인턴"
+  },
+  {
+   "bank": "shinhan",
+   "title": "얼어붙은 고졸 채용 뚫는다… 신한은행, 직업계고 474명에 ‘취업 사다리’",
+   "press": "Daum",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KTk1iLVlEM1lySmJ0QVBwSDVENEVsc1pXX0lDclhTSlMtZk40aUM5cTJfdHF3MXlxX1g0U2RBUkFhWGd0bi1TWmVuYw?oc=5",
+   "date": "2026-08-10",
+   "kind": "그 밖의 채용"
   },
   {
    "bank": "shinhan",
