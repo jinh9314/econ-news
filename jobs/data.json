@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:43:51.954983+09:00",
+ "updated": "2026-12-12T08:30:25.037773+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -306,6 +306,14 @@
    "kind": "그 밖의 채용"
   },
   {
+   "bank": "ibk",
+   "title": "IBK기업은행 홍콩지점, 영어·광둥어 가능한 금융계 경력·신입 채용",
+   "press": "데일리홍콩",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNM29ydTF5SG9CeWVjdjBJcUZoVHhORFowT3JVZlJJR3JfZld4MklBMEJ0YVN0VkV4WXJmZ2ZhYnA5akNCZGFsd0xGVlJicnNiMjdSVmNDQWNjMnNPckpEMFhhY1JrTzlqQV90SzhmeFVWWVR5ZTJ4Q0FNbF8xOWk1b0VhaF9BSW04QjRNOHRRNmFnOWMtTjFlOWc0U1VIcUxST1ViZFcxSjZneExWdFM0WUd5VTU3ZFAyVF9yLUpRMVJnNlpRenFFT2xjU0RyODYyWjJZRHhoZDRPYUNEQnJrNGxXVFZGdkRuVDA0eFVBSGlmZmFQd3NCaHl6ajFrNWJoQ0RKbnNyNUFSc3BLN3g0MFVDeVk2UVU?oc=5",
+   "date": "2026-12-12",
+   "kind": "그 밖의 채용"
+  },
+  {
    "bank": "jb",
    "title": "전주대 새온·전북은행 서포터즈 ‘전진난만’, 효자다리 일대 환경정화",
    "press": "전북도민일보",
@@ -438,6 +446,14 @@
    "title": "KB국민은행 외국인 고객패널 ‘Global Star 서포터즈’ 가동",
    "press": "인더뉴스",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TWHlTY0lwRldBcURELWxGM25STTJfT3BvakVmbWFJOElKUjhRbGpMdVA3bWFkdXp1YXNNanJ0SVVSYm1hNHo2bHZ2MDVPRmJCaWxoV2ZkdWk4Y25zOE5IeWdJWGo?oc=5",
+   "date": "2026-08-23",
+   "kind": "서포터즈"
+  },
+  {
+   "bank": "kb",
+   "title": "KB국민은행, 외국인 고객 12명 서포터즈 위촉…서비스 개선에 의견 반영",
+   "press": "브릿지경제",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WaGFxNlY3d3dBNFlxYTB6VVNqZTF1TnZuS1JVbEdKcllCczVYZERsNzcwZndZNGlGRTRMZVFOMjNQWHQ3YmYwZ21xb3lnSEFqN29saGZZaw?oc=5",
    "date": "2026-08-23",
    "kind": "서포터즈"
   },
