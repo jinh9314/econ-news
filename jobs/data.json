@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:42:36.822787+09:00",
+ "updated": "2026-12-17T07:57:04.279225+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -539,6 +539,14 @@
   },
   {
    "bank": "kb",
+   "title": "삼성·LG·현대차·KB국민은행까지… 재계ㆍ금융 하반기 채용문 활짝",
+   "press": "뉴스W",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54M1VGNUkwTWo2Mncybjg1N2VJTGFCdWR5MWVlbTRXYkEwYmZtTHhET3JrVWtkRHNZY3B5SFNqLURDWWFiTHp3S1lfd3ZjVlFJeDZzZXFKVldVTWlvNHFMRjNfYnVFcVlx0gFsQVVfeXFMTzdMc0F0MGl2UUpET1N0czc2YmVlVVJkUjlQaUc2bTdJMzNVR1ZZRzNXaFJTZmhSb1h3X3dLNUZYbkVUQkZlWDRpZGtVczh4MEhIeFlINmVhalJ3cVhpM2lPUjBiVzNwOVB5d0hq?oc=5",
+   "date": "2026-09-02",
+   "kind": "그 밖의 채용"
+  },
+  {
+   "bank": "kb",
    "title": "[JOB리포트]KB국민은행 하반기 UB 합격 전략은?…선배들이 꼽은 '필기·합숙면접' 공략법",
    "press": "뉴스투데이",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aYTdSd3psSnhmM0N6b01TN0V1VkdrUk5ZVzFvMUw1WWZDLVBaTVQ2aGRQc0ZqX0tpdWk3MXNBSl9sZG1aRFRPZXlsbFAtbTRRZ2xHQzZBNV9oWmM?oc=5",
@@ -1043,11 +1051,35 @@
   },
   {
    "bank": "shinhan",
+   "title": "지역 인재·외국인 유학생 아우른다…신한은행, 현장 중심 동계 청년인턴십 가동",
+   "press": "열린뉴스통신",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1M0h0V1VkZlQxd213cWZwVGtfTTI2cGt5MjBxRTJGZDFBQTI2Q0NGbE8xNm5TZWJvb01NSUJGM0ZVMHE0UTFLTzFDSW9sOVFWWWd4c3hYejhYZnNoemZpbUgxaDhwUQ?oc=5",
+   "date": "2026-12-04",
+   "kind": "인턴"
+  },
+  {
+   "bank": "shinhan",
    "title": "[신한은행 소식] 3조7000억원 힐튼호텔 개발 금융주선 완료…동계 청년인턴 채용 진행",
    "press": "데일리팝",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZekUzSExvcGFoM1dfTEhWbWE4X25Fa29xY1F1NEhuVFFNMy1VQy1yNk52cW5sRFllTXhOQUo0NFpGTDBQT3VUa3VLNGVBZEhOaXItejJKUHVDTVBtTDRBdWVycFhvU0hT?oc=5",
    "date": "2026-12-05",
    "kind": "인턴"
+  },
+  {
+   "bank": "shinhan",
+   "title": "[데이터로 읽는 채용] SK하이닉스 반나절 심층면접·신한은행 AI 협업면접, 자소서 폐지 이후",
+   "press": "한국데이터경제신문",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXQkNlY0UyS1FBYjU5N2pqbEh4aTNqbU1tSm1uVHVYaHMxb1RXYk9hY3ZzUmxOOGF6Z0hpcU91U1piUTA1SDBOUzBlRGVCZ1pkRG9rQ2lBLW5WTnpIUWU0QTd0eFFNSDEzZkxsMHk3ZzPSAXRBVV95cUxPVkNGd2YwY1N5MXpPTTZ6clBwRUlyU2FmWW15bkMyNlV2SUxydzItRG9mU0o3WE9NN0Zpel9aazlYemR1M0JYNGhHejBJM2MxbWo1NkVzbV80VFQ5M0N1Uzc3dUhUUTNENTJPcVJSWEs0am0teQ?oc=5",
+   "date": "2026-12-15",
+   "kind": "전형 소식"
+  },
+  {
+   "bank": "shinhan",
+   "title": "신한은행 보안 6개 분야 경력 채용…시중은행, 화이트해커 확보 확대",
+   "press": "알파경제",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BczlsdFJfN1hhVUpnbG9FdzdZU2NwRzRHZ2IyQ0N2Z1dRdU91bnZ2RWFReWdWZlkxbHAwdnFIMVlrbG92TlUwa1R4bEJqOGdWRWNnMGlxSjJfUzhsM0xfNWRHTzZtY1R1cmN1WnFR?oc=5",
+   "date": "2026-12-16",
+   "kind": "그 밖의 채용"
   },
   {
    "bank": "toss",
@@ -1152,6 +1184,14 @@
    "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxObHo0Y0ZLM0Z5RVVQejNWSktoV0NQeDNEczdVeEtWM2Z5eVJWQl9PRVJGVVBBaFB0R0piOXVKdEQ1OExQanh5R1VSWlhfUW5OcEY4enRYX013NFg0bW1tNmpWN0Y5MXpHVWRBRVZlZVE3R1VuR2t3NzU2MHo3VzhMYkpCakRUQUZ3Rk9xazJVQXludnJwWGg4LXByU2VsZVBjMEpiTlI1QkNIZ2dCR1AxUkVoX2hxb3FLYXcwZG4tS2U4MkFmRUIwaVRXMFlxUzNQbmtOWEJYQXlkRTEzWi01UGJGTmNoQmVuRk5fSzlzdXBMbnVPQXlMelZ1VkdyTndvY1QwUE5pcWFtVENZbk1CbHgyX1MzZlN2TlpmZHZwVFg4Zl91WXZoQzl5ZElaZmxsVUEtVVlZcmVyaWZkcnFXZzN4MW9NVmZ1T0l4YVpIcUw4QjhYZzRn?oc=5",
    "date": "2026-09-23",
    "kind": "전형 소식"
+  },
+  {
+   "bank": "woori",
+   "title": "[은행] 신한금융그룹, 융 특화 화이트해커 육성·채용 연계…우리은행, 대한민국역사박물관과 협력…하나금융그룹, 청년 창업가 6550명 육성",
+   "press": "웹이코노미",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtZnpFa291TVotWWYzRmliSUEtWVVaalJRTHNCUmxTeC1OX0VVZG9VTXpWSWlNUjFMUFBfY05VT2dIbnBrVmJFYl9fVnEzSkFBYUVDcDV4LXk2SVJfTXdEVTNqOTNRUWJJaHdSaFVsQW5wdw?oc=5",
+   "date": "2026-12-16",
+   "kind": "그 밖의 채용"
   }
  ]
 }
