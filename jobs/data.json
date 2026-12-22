@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:59:55.665644+09:00",
+ "updated": "2026-12-23T07:57:50.751762+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -232,6 +232,14 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdmx4TXZhWTNDNlI1U0VLYVlBWF9KeEVFVjdxejczRU1zM2FqUkp4MWtNQ2ptSlE3MmRoUVJIOEZpazAxSDBYWnVMMXlhR2d5dVhjWEZPTHBIVEFNMVE5b3F5YUEzQV9vNU9RMVZTU0E3OGNOVjJia3FobDJzcFREV9IBlAFBVV95cUxPaFN2bHRYUHpvRVFrX1BfRTRUTl9md3didzRsN2VBR3B6bEk3empvY1AxallYVkluaEdrWXJ1QVVNWHA5eGdFZW1Nd1JQYm9iekhSeUJqRkNxMWxEQV9vY2lDSHliQ3NTX2V4ekZqYkIzVWwzd3Z6WG8tRmEtaDZkdWlubE95UXlHbUU3Z1RUc3dSYUwx?oc=5",
    "date": "2026-09-07",
    "kind": "공채 공고"
+  },
+  {
+   "bank": "ibk",
+   "title": "[게시판] IBK기업은행 하반기 정규직 15명 추가 채용",
+   "press": "매일경제 마켓",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DN1ktUW5qd1hOaUkzZ0lYVjctNDBVZXhLR0V0UWotbTkzYVRJak1tSzBSY0dLSks3c0VvUDl5bV8xeF9BMG5XM05tbm95SE5hUVE?oc=5",
+   "date": "2026-09-07",
+   "kind": "그 밖의 채용"
   },
   {
    "bank": "ibk",
@@ -1136,6 +1144,14 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JY0VNcE1QVzR5MTlzdVdrdFJSOGVidGdaUFdrN1VHZXdGbEhpVHpTZ3FZREhFNGNINUpCMVRUSEx1Q1BSbTl0emRSSl94cnc3dGJWeUpqQ1U3WE3SAWBBVV95cUxQbWFtT01wSHhtb3JMTHVodGgwazcwNHpnZ25INmpUZUF3a0RhTXJPenFIVkNhNGp0MWJENkxmendRVkw5NnNVNzJicXUtQTFadk9JRFA2QnZtX0hvblVzOEE?oc=5",
    "date": "2026-08-04",
    "kind": "인턴"
+  },
+  {
+   "bank": "toss",
+   "title": "토스뱅크, AI 금융 경쟁력 키운다…서버 개발자 두 자릿수 채용",
+   "press": "이코노미사이언스",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uNTNlaDhYZXBHOUJvTmJXbDlaQ20yVVBqejg3UWRwTDZxUWptOXJwX2VpRUhvX1hjV0prdkxGb3c3YXAzWHZ3SlV6aU9WMFE1NFNpVnR5LXRTYUJGay1zQ3Y0azFPSGY1RzRKY05RRQ?oc=5",
+   "date": "2026-08-04",
+   "kind": "그 밖의 채용"
   },
   {
    "bank": "toss",
