@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:57:50.751762+09:00",
+ "updated": "2026-12-24T08:01:30.638510+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -402,6 +402,14 @@
    "kind": "공채 공고"
   },
   {
+   "bank": "jb",
+   "title": "전북은행, 신입행원과 함께 여는 나눔의 첫 장",
+   "press": "전주일보",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTT3BGM2Y1WmpJb05icl9ScDd1NzNtTmwtTnJvUXVmZjF4R3VUSUJrb1pIVWRFOE9sdWdmeEt3Q1BNM3BReE91dGdTd0hLVnBONE1MQVNTRXVUUlU2MmFNaG9CX1Z2dE53S2xV?oc=5",
+   "date": "2026-12-21",
+   "kind": "공채 공고"
+  },
+  {
    "bank": "kakao",
    "title": "현직 PM이 분석한, 카카오뱅크 AI 서비스 기획 인턴",
    "press": "브런치",
@@ -472,6 +480,14 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0ZFNPWFNjRjBlOE1DRTVsc2E1T0dIYUFYV3VhNjdSdzJlVXFPNGZ4UkZ6cjhDTldsYjFPRXVjOW5Rc3JVWDhWWTZ3dkpLSXFxTW1aSXR4b3U5aXNmY3B0bE1uWjYxZw?oc=5",
    "date": "2026-07-16",
    "kind": "서포터즈"
+  },
+  {
+   "bank": "kb",
+   "title": "KB국민은행, 10월 부산서 ‘KB굿잡’ 채용박람회",
+   "press": "더리포트",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjeTQ2U1lHWnBiSnJxQlpqTjBDWm9FYjNHb0JOMC1jeHVQYnNmbEpHc1FEOG9qSVBJQ0pZcE1fNWh4QWFGOExuMHFrTWRhYXdKcDNEUzZsdFdlNTRLcDM1RHQ3elg1UXplV0p1Y3ln?oc=5",
+   "date": "2026-08-20",
+   "kind": "그 밖의 채용"
   },
   {
    "bank": "kb",
