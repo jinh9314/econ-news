@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:18:13.762985+09:00",
+ "updated": "2026-12-30T11:52:47.999943+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -475,10 +475,10 @@
   },
   {
    "bank": "kb",
-   "title": "국민은행, ‘KB 글로벌 스타 서포터즈’ 모집",
-   "press": "BI KOREA",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0ZFNPWFNjRjBlOE1DRTVsc2E1T0dIYUFYV3VhNjdSdzJlVXFPNGZ4UkZ6cjhDTldsYjFPRXVjOW5Rc3JVWDhWWTZ3dkpLSXFxTW1aSXR4b3U5aXNmY3B0bE1uWjYxZw?oc=5",
-   "date": "2026-07-16",
+   "title": "KB국민은행, 외국인고객 패널 'KB Global Star 서포터즈' 모집",
+   "press": "파이낸셜신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmdXN4MkJ4UDF6c2Y1dEFROUFUakVHSFcwOXFlSVczanVUY09YdFNQdDJPOWhHdFo5Z25IaThqRzUtV1lEQmVHclljX0JIOW01TnJxM2YybHZmSmdVZDNHaHN5ZWdDMWFsbFJv?oc=5",
+   "date": "2026-07-15",
    "kind": "서포터즈"
   },
   {
@@ -720,6 +720,14 @@
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12MS1DR09UY1ZmUThyeXpWNDVYRXRyZDdXWlpoTEdtdmt6a1FUenJzVlRmak5YMEVrVEFJWXJRNWphOUFyS3VCZg?oc=5",
    "date": "2026-10-23",
    "kind": "인턴"
+  },
+  {
+   "bank": "kbank",
+   "title": "[12월 30일 고용24 채용정보] 케이뱅크·메리츠증권·유라·푸본현대생명보험·과학기술인공제회",
+   "press": "뉴스투데이",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55SFVUQ1R0c3puaUFrcVVVUnB0YXZZOUFvdC0zeGI0ZWZtNDlQWmR2UkRYYUNLVGNlTHVTMExqYnQyaHJiZU0yRGhSaWRiOFhILWtmMjItZGQ5S0JCRWc?oc=5",
+   "date": "2026-12-30",
+   "kind": "그 밖의 채용"
   },
   {
    "bank": "kj",
