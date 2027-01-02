@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:58:59.478978+09:00",
+ "updated": "2027-01-02T11:47:36.896227+09:00",
  "articles": [
   {
    "bank": "hana",
@@ -152,6 +152,14 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nNm5WUUlYXzhUMVNQZEJ2eDBTWnRRc0dSY1B2VXNjcWZNaGc5U3hockcxN2pENXExalRMMkYwTTFUTVNBRUdLaTJwYllTV0hMVVRvSjRnT21CSlE5azUyUVp2OXdvenlB?oc=5",
    "date": "2026-12-30",
    "kind": "인턴"
+  },
+  {
+   "bank": "hana",
+   "title": "[포토] 정미년 새해 소망 띄웠다…하나은행 신입행원들의 비행",
+   "press": "한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9maHRMaGdzNlBoalN1cEE0Mnk4YWlZbHVSMG56VHZxTnRGdTBwaVdyMG1jRkh4MFZPMlVfbldLVUptandxbHVCSjVJbTVyaVJ5YV9vTVU4bzlDdw?oc=5",
+   "date": "2027-01-01",
+   "kind": "공채 공고"
   },
   {
    "bank": "ibk",
